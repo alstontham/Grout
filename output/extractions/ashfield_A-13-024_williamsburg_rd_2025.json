@@ -1,0 +1,117 @@
+{
+ "source_file": "data/bridges/docs/PUBLIC_inspection_reports/ashfield_A-13-024_williamsburg_rd_2025.pdf",
+ "source_label": "PUBLIC",
+ "source_sha256": "385c94ad984600c720f80eb6347eafde4f6dfe9ee756359901b391f1f688a508",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:55:28+00:00",
+ "usage": {
+  "prompt_tokens": 4739,
+  "completion_tokens": 559,
+  "total_tokens": 20967,
+  "prompt_tokens_details": {
+   "text_tokens": 4739,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 4736
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15669,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 997420000
+ },
+ "est_cost_usd": 0.01283,
+ "result": {
+  "bridge": {
+   "bdept": "A-13-024",
+   "bin": "0EF",
+   "structure_number": "A13024-0EF-MUN-NBI",
+   "town": "ASHFIELD",
+   "facility_carried": "HWY WILLIAMSBURG"
+  },
+  "inspection": {
+   "date": "2025-07-08",
+   "type": "other"
+  },
+  "ratings": {
+   "deck": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "superstructure": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "substructure": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "channel": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "culvert": {
+    "value": null,
+    "page": null,
+    "quote": null
+   }
+  },
+  "findings": [
+   {
+    "component": "substructure",
+    "element": "Pedestals, south abutment",
+    "description": "South abutment pedestals are cracked and spalled, with up to 90% loss of bearing area at the beam 2 bearing. Item 60.1.a is coded S-A.",
+    "quantity": "up to 90% loss of bearing area (beam 2 bearing)",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "At the south abutment, the pedestals are cracked and spalled, with up to 90% loss of bearing area (beam 2 bearing).",
+    "page": 2
+   },
+   {
+    "component": "superstructure",
+    "element": "Bearing devices, south abutment",
+    "description": "Along the south abutment, the bearings are severely undermined, with deteriorated pedestals.",
+    "quantity": null,
+    "severity": "severe",
+    "urgency": "not_stated",
+    "quote": "Along the south abutment, the bearings are severely undermined, with deteriorated pedestals.",
+    "page": 2
+   },
+   {
+    "component": "substructure",
+    "element": "Pedestals, north abutment",
+    "description": "North abutment pedestals have minor to moderate cracking and isolated minor spalls.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "At the north abutment, the pedestals have minor to moderate cracking, and isolated minor spalls.",
+    "page": 2
+   }
+  ],
+  "recommendations": [],
+  "document_is_synthetic": false,
+  "notes": "Page 3 is blank. Digit groups (6 4 6; 7 7; N) are not clearly tied to NBI 58-62, so ratings are null. Item 60.1.a Pedestals is coded S-A on page 1. Mar 21, 2025 is the prior report date cited for Sketch 3, not this inspection (Jul 8, 2025)."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "LOCATION OF CORROSION, SECTION LOSS (%), CRACKS,\nCOLLISION DAMAGE, STRESS CONCENTRATION, ETC.MEMBER\nSigns In Place\nLegibility/\nVisibility\nAt  bridge Advance\n(Y=Yes,N=No,\nNR=Not Required)\nPREVIOUS\nWEIGHT POSTING\nF.C.(1)7-96\nNot Applicable\nCRACK\n(Y/N):\nWELD'S\nCONDITION\n(0-9)\nList of field tests performed:\nCONDITION\nPRESENT Deficiencies\nINV. RATING OF MEMBER\nFROM RATING ANALYSIS\nI-59 I-60\nB\nA\nC\nD\nE\n(0-9) (0-9)\nRecommend for Rating or Rerating (Y/N):\nREASON:\nRATING\nRating Report (Y/N): Date:\nIf YES please give priority:\nI-58 I-62\n(Overall Previous Condition)\n(Overall Current Condition)\n2-DIST B.I.N. BR. DEPT. NO.\nPAGE OF\nCITY/TOWN 8.-STRUCTURE NO. 90-ROUTINE INSP. DATE\nMEMORIAL NAME/LOCAL NAME 27-YR BUILT 106-YR REBUILT *YR REHAB'D (NON 106)\n06-FEATURES INTERSECTED 26-FUNCTIONAL CLASS\n43-STRUCTURE TYPE 22-OWNER 21-MAINTAINER\nWEATHER TEMP. (air)\nTEAM LEADER\n07-FACILITY CARRIED\nTEAM MEMBERS107-DECK TYPE\nS= Severe/Major Deficiency -\nC-S= Critical Structural Deficiency -\nM= Minor Deficiency -\nCATEGORIES OF DEFICIENCIES:\nURGENCY OF REPAIR:\nDEFICIENCY:\nI = Immediate-\nA = ASAP-\nP = Prioritize-\nDeficiencies which are more extensive in nature and need more planning and effort to repair. Examples include but are not limited to: Moderate to major deterioration in concrete, Exposed and\ncorroded rebars, Considerable settlement, Considerable scouring or undermining, Moderate to extensive corrosion to structural steel with measurable loss of section, etc.\nDeficiencies which are minor in nature, generally do not impact the structural integrity of the bridge and could easily be repaired. Examples include but are not limited to: Spalled concrete, Minor pot\nholes, Minor corrosion of steel, Minor scouring, Clogged drainage, etc.\nA defect in a structure that requires corrective action.\n [Shall be prioritized by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) and repairs made when funds and/or manpower is available].\n [Action/Repair should be initiated by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) upon receipt of the Inspection Report].\nA deficiency in a structural element of a bridge that poses an extreme unsafe condition due to the failure or imminent failure of the element which will affect the structural integrity\nof the bridge.\nC-H= Critical Hazard Deficiency - A deficiency in a component or element of a bridge that poses an extreme hazard or unsafe condition to the public, but does not impair the structural integrity of the bridge. Examples include but are not limited to: Loose concrete hanging down over traffic or pedestrians, A hole in a sidewalk that may cause injuries to pedestrians, Missing section of bridge railing,\netc.\n [Inspector(s) immediately contact District Bridge Inspection Engineer (DBIE) to report the Deficiency and to receive further instruction from him/her].\nX=UNKNOWN N=NOT APPLICABLE H=HIDDEN/INACCESSIBLE R=REMOVED\nI-61\nInspection data at time of existing rating\nI 58: I 59: I 60: Date :I 62:\nActual Posting\nRecommended Posting\nWaived Date: EJDMT Date:\nPLANS\n(V.C.R.)\nTAPE#:\n(Y/N):\n(Y/N):\n)HIGH ( LOW  (MEDIUM ( ))\nDIST. BRIDGE INSPECTION ENGINEER\nH 3 3S2 Single\nH-20 3 3S2\nSTRUCTURES INSPECTION FIELD REPORT\nMEMBER(S):\n0000\nN\nY\nY\nN\nItem 60.1.a -\nPedestals\nSee remarks in comments section.N N 4 2 S-A\n01 0EF\nA13024-0EF-MUN-NBI Mar 21, 2025 Jul 8, 2025\nHWY   WILLIAMSBURG 1938 0000\nWATER CREAMERY BROOK Major Collector\nTown Agency Town Agency\nE. GEMINDER1 : Concrete Cast-in-Place Cloudy 25\u00b0C\n9\n08/01/2004\nM. P.E. McCabe\nR. Mancari\nASHFIELD\nE W E W\nINSPECTION DATE\nNot Rated\nOTHER INSPECTION\n1\n6 4 6\n6 4 6\n-\n-\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION\n7 7 - -\nA-13-024\n6\n6\n11 13 21 N\n11 13 21 N\n00/00/0000 00/00/0000\n00/00/0000\n302 : Steel Stringer/Girder\n000.000\n11-Kilo. POINT",
+  "2": "PAGE\nREM.(2)7-96\nREMARKS\n0EF A13024-0EF-MUN-NBI\n2 9\nASHFIELD JUL 8, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-024\nBRIDGE ORIENTATION\nWilliamsburg Road travels north and south.  Creamery Brook flows from west to east.  This single span\nstructure consists of six steel beams, supporting a concrete deck, with an asphalt wearing surface.  The\nbeams and bays are numbered from west to east, upstream to downstream, in accordance with the 2004\nRating Report. See Sketch 1 & Photos 1 & 2.\nGENERAL REMARKS\nThis inspection was performed to document the placement of roadway barriers, and to assess the condition\nof the bearing pedestals.\nITEM 59 - SUPERSTRUCTURE\nItem 59.9 - Bearing Devices\nAlong the south abutment, the bearings are severely undermined, with deteriorated pedestals.  Refer to Item\n60.1.a - Pedestals.\nITEM 60 - SUBSTRUCTURE\nItem 60.1 - Abutments\nItem 60.1.a - Pedestals\nAt the south abutment, the pedestals are cracked and spalled, with up to 90% loss of bearing area (beam 2\nbearing). See Sketch 3 and Photos 3 \u2013 7.\nAt the north abutment, the pedestals have minor to moderate cracking, and isolated minor spalls.\nSketch / Photo Log\nSketch 1 : Framing plan.\nSketch 2 : Horizontal clearance.\nSketch 3 : Bearings 1 \u2013 5, south abutment.  From Routine & Special Member Report, dated 3/21/25.\nPhoto 1 : General topside, looking north.\nPhoto 2 : General underside, looking south.\nPhoto 3 : South bridge seat, with deteriorated pedestals and bearings.\nPhoto 4 : South abutment, beam 1 bearing.\nPhoto 5 : South abutment, beam 2 bearing.\nPhoto 6 : South abutment, beam 4 bearing.\nPhoto 7 : South abutment, beam 6 bearing.",
+  "3": "",
+  "4": "REM.(2)7-96\nSKETCHES\nHorizontal clearance.Sketch 2:\nJUL 8, 2025ASHFIELD 0EF A13024-0EF-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF4 9\nA-13-024",
+  "5": "REM.(2)7-96\nSKETCHES\nBearings 1 \u2013 5, south abutment.  From Routine & Special Member Report,\ndated 3/21/25.\nSketch 3:\nJUL 8, 2025ASHFIELD 0EF A13024-0EF-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF5 9\nA-13-024",
+  "6": "REM.(2)7-96\nGeneral topside, looking north.\nGeneral underside, looking south.\nJUL 8, 2025ASHFIELD A-13-024\nPhoto 2:\n0EF A13024-0EF-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 6 9OF\nPhoto 1:",
+  "7": "REM.(2)7-96\nSouth bridge seat, with deteriorated pedestals and bearings.\nSouth abutment, beam 1 bearing.\nJUL 8, 2025ASHFIELD A-13-024\nPhoto 4:\n0EF A13024-0EF-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 7 9OF\nPhoto 3:",
+  "8": "REM.(2)7-96\nSouth abutment, beam 2 bearing.\nSouth abutment, beam 4 bearing.\nJUL 8, 2025ASHFIELD A-13-024\nPhoto 6:\n0EF A13024-0EF-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 8 9OF\nPhoto 5:",
+  "9": "REM.(2)7-96\nSouth abutment, beam 6 bearing.\nJUL 8, 2025ASHFIELD A-13-0240EF A13024-0EF-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 9 9OF\nPhoto 7:"
+ }
+}

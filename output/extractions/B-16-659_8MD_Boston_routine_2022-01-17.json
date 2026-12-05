@@ -1,0 +1,118 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-659_8MD_Boston_routine_2022-01-17.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "9f2406d4fe208399b6eb6cdd89ea5ed1e00164a984400fabc359d0587ed2ba3c",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:48:06+00:00",
+ "usage": {
+  "prompt_tokens": 3530,
+  "completion_tokens": 509,
+  "total_tokens": 6030,
+  "prompt_tokens_details": {
+   "text_tokens": 3530,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1991,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 184120000
+ },
+ "est_cost_usd": 0.01011,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-659",
+   "bin": "8MD",
+   "structure_number": "B166598MDDOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "I 93 RAMP XX HWY HOV EB"
+  },
+  "inspection": {
+   "date": "2022-01-17",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 6 SATISFACTORY"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "quantity": "430 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 430 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "581 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "2 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 581 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "122 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "3 SUB / Abutments Spalled bridge seat; bearing area reduced 122 SF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED for a hackathon; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-659 8MD BOSTON B166598MDDOTNBI JAN 17, 2022 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nI  93 RAMP XX HWY   HOV EB 2001 - Prestressed concrete continuous\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 4578 5 3 A N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nS. Nakamura J. Okafor, P.E. Pioneer Valley Structures LLC (fictional) Clear 81 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 6 SATISFACTORY\n59 SUPERSTRUCTURE 6 SATISFACTORY\n60 SUBSTRUCTURE 6 SATISFACTORY\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 430 LF Minor Schedule\n2 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 581 LF Minor Schedule\n3 SUB / Abutments Spalled bridge seat; bearing area reduced 122 SF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in satisfactory condition. Joints:\nJoint seal torn; debris-filled; leaking onto bearings (approximately 430 LF).\nSUPERSTRUCTURE: Overall the superstructure is in satisfactory condition. Beams/girders: Paint system failed; active corrosion at\nfascia beams (approximately 581 LF).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in satisfactory\ncondition. Abutments: Spalled bridge seat; bearing area reduced (approximately 122 SF).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of i 93 ramp xx looking west.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Joints: Joint seal torn; debris-filled; leaking onto bearings\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Beams/girders: Paint system failed; active corrosion at fascia beams\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Abutments: Spalled bridge seat; bearing area reduced",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by S. Nakamura for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

@@ -120,6 +120,7 @@ def main() -> None:
     nbi = {r["STRUCTURE_NUMBER_008"]: r for r in read_csv("DERIVED_bridges.csv")}
     docs = doc_index()
     extracted = extraction_index()
+    pdf_names = {p.name for p in (ROOT / "data" / "bridges" / "docs").glob("*/*.pdf")}  # everything extract.py --all reads
     findings = load_rows(OUT / "findings.csv")
     mismatches = load_rows(OUT / "rating_mismatches.csv")
     explanations = load_json(OUT / "explanations.json", {})
@@ -356,8 +357,8 @@ def main() -> None:
                        "rank_corr_min": sens.get("rank_correlation_min"),
                        "districts": {d: {"top_n": v["top_n"], "overlap_mean": v["overlap_mean"], "stable": len(v["stable_in_90pct"])}
                                      for d, v in sens.get("districts", {}).items()}},
-        "extraction": {"reports_total": sum("inspection_reports" in r or "scanned" in r for r in docs.values()),
-                       "extracted": len(extracted), "findings": len(findings),
+        "extraction": {"reports_total": len(pdf_names),
+                       "extracted": len(pdf_names & set(extracted)), "findings": len(findings),
                        "pending": status_counts.get("pending", 0), "approved": status_counts.get("approve", 0),
                        "rejected": status_counts.get("reject", 0), "accuracy": accuracy,
                        "cost_usd": round(sum(e["cost"] for e in extracted.values()), 3),
@@ -369,7 +370,7 @@ def main() -> None:
     imm = sum(b["tier"] == "Immediate" for b in out)
     print(f"Wrote web/data.js: {len(out)} bridges, {imm} Immediate, {len(findings)} findings "
           f"({meta['extraction']['pending']} pending, {meta['extraction']['approved']} approved), "
-          f"{len(extracted)}/{meta['extraction']['reports_total']} inspection reports extracted")
+          f"{meta['extraction']['extracted']}/{meta['extraction']['reports_total']} report PDFs read by Grok")
 
 
 if __name__ == "__main__":

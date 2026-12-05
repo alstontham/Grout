@@ -1,0 +1,139 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-034_38B_Boston_routine_2024-05-21.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "51d8286fba2733c9a6d925bf050d8773a267f36043f04d6285e6356cd38508b2",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:02:48+00:00",
+ "usage": {
+  "prompt_tokens": 3711,
+  "completion_tokens": 628,
+  "total_tokens": 6982,
+  "prompt_tokens_details": {
+   "text_tokens": 3711,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2643,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 253200000
+ },
+ "est_cost_usd": 0.01119,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-034",
+   "bin": "38B",
+   "structure_number": "B1603438BMUNNBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY SUMMER ST"
+  },
+  "inspection": {
+   "date": "2024-05-21",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "7",
+    "page": 1,
+    "quote": "58 DECK 7 GOOD"
+   },
+   "superstructure": {
+    "value": "7",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 7 GOOD"
+   },
+   "substructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 5 FAIR"
+   },
+   "channel": {
+    "value": "6",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 6 SATISFACTORY"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "425 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "3 SUB / Abutments Vertical cracks with efflorescence at abutment stem 425 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "348 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "4 SUB / Piers Pier cap spalling with exposed rebar 348 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "520 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Wearing surface Potholes and delaminated patches 520 SF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "37 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "2 SUPER / Beams/girders Section loss on bottom flanges near bearings 37 EA Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "quantity": "10 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "5 CHANNEL / Channel Debris accumulation at upstream face 10 EA Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC / SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Same five defects repeated in remarks; no conflicting ratings."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-034 38B BOSTON B1603438BMUNNBI MAY 21, 2024 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   SUMMER ST WATER RESERVE CHANNEL 1892 2003 Prestressed concrete continuous Box\nbeam or girders - multiple\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nCity or Municipal Highway Agency 24052 14 2 A 8\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nM. Lindqvist A. Castellanos, P.E. MassDOT District inspection team (simulated) Overcast 69 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 7 GOOD\n59 SUPERSTRUCTURE 7 GOOD\n60 SUBSTRUCTURE 5 FAIR\n61 CHANNEL & CHANNEL PROTECTION 6 SATISFACTORY\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Wearing surface Potholes and delaminated patches 520 SF Minor Schedule\n2 SUPER / Beams/girders Section loss on bottom flanges near bearings 37 EA Minor Schedule\n3 SUB / Abutments Vertical cracks with efflorescence at abutment stem 425 LF Moderate Prioritize\n4 SUB / Piers Pier cap spalling with exposed rebar 348 SF Moderate Prioritize\n5 CHANNEL / Channel Debris accumulation at upstream face 10 EA Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in good condition. Wearing\nsurface: Potholes and delaminated patches (approximately 520 SF).\nSUPERSTRUCTURE: Overall the superstructure is in good condition. Beams/girders: Section loss on bottom flanges near bearings\n(approximately 37 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in fair condition.\nAbutments: Vertical cracks with efflorescence at abutment stem (approximately 425 LF). Piers: Pier cap spalling with exposed rebar\n(approximately 348 SF).\nCHANNEL: Overall the channel is in satisfactory condition. Channel: Debris accumulation at upstream face (approximately 10 EA).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy summer st looking south.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Wearing surface: Potholes and delaminated patches\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Beams/girders: Section loss on bottom flanges near bearings\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Abutments: Vertical cracks with efflorescence at abutment stem",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Piers: Pier cap spalling with exposed rebar\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Channel: Debris accumulation at upstream face",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by M. Lindqvist for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

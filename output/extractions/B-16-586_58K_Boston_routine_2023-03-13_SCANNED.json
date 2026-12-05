@@ -1,0 +1,134 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_scanned/B-16-586_58K_Boston_routine_2023-03-13_SCANNED.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "2f9f8d3b03bd297c13dea085ea2921bdbe14f77e62af4d6598f766377a6b5d6f",
+ "is_scan": true,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:50:53+00:00",
+ "usage": {
+  "prompt_tokens": 8449,
+  "completion_tokens": 565,
+  "total_tokens": 19050,
+  "prompt_tokens_details": {
+   "text_tokens": 2739,
+   "audio_tokens": 0,
+   "image_tokens": 5710,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10036,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 768560000
+ },
+ "est_cost_usd": 0.02029,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-586",
+   "bin": "58K",
+   "structure_number": "B1658658KMPANBI",
+   "town": "BOSTON",
+   "facility_carried": "I 90 EB & RP1ANB"
+  },
+  "inspection": {
+   "date": "2023-03-13",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "7",
+    "page": 1,
+    "quote": "58 DECK 7 GOOD"
+   },
+   "superstructure": {
+    "value": "7",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 7 GOOD"
+   },
+   "substructure": {
+    "value": "7",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 7 GOOD"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Signs",
+    "description": "Graffiti on east parapet; object marker sign faded.",
+    "quantity": "2 EA",
+    "severity": "minor",
+    "urgency": "immediate",
+    "quote": "Graffiti on east parapet; object marker sign faded.",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "quantity": "258 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Map cracking and efflorescence on underside",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "quantity": "26 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Bearings frozen and tipped; masonry plate corroded",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "43 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Vertical cracks with efflorescence at abutment stem",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Immediate: address signs - Graffiti on east parapet; object marker sign faded.",
+    "urgency": "immediate",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header/footer mark this a SIMULATED hackathon report; identity and NBI ratings stated as real, findings and narrative synthetic. Photos 1-6 and sketches not included. Signs row is printed Minor with Immediate urgency."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "",
+  "2": "",
+  "3": "",
+  "4": "",
+  "5": ""
+ }
+}

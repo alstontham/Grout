@@ -1,0 +1,189 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-080_4RQ_Boston_routine_2021-11-23.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "38a94bfa5ab02b51d74281ce862d4506fc2dee327a7f3ccd14c219e49cb0fa2f",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:02:46+00:00",
+ "usage": {
+  "prompt_tokens": 3926,
+  "completion_tokens": 935,
+  "total_tokens": 7647,
+  "prompt_tokens_details": {
+   "text_tokens": 3926,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2786,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 265300000
+ },
+ "est_cost_usd": 0.01346,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-080",
+   "bin": "4RQ",
+   "structure_number": "B160804RQDOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY SHAWMUT AVE"
+  },
+  "inspection": {
+   "date": "2021-11-23",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "4",
+    "page": 1,
+    "quote": "58 DECK 4 POOR"
+   },
+   "superstructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 6 SATISFACTORY"
+   },
+   "substructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 4 POOR"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "217 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "1 DECK / Wearing surface Potholes and delaminated patches 217 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "quantity": "565 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "2 DECK / Deck Map cracking and efflorescence on underside 565 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "quantity": "218 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "3 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 218 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "75 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "5 SUB / Piers Pier cap spalling with exposed rebar 75 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "160 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "6 SUB / Abutments Spalled bridge seat; bearing area reduced 160 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "473 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "7 SUB / Abutments Vertical cracks with efflorescence at abutment stem 473 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "27 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "4 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 27 EA Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "address wearing surface - Potholes and delaminated patches",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address deck - Map cracking and efflorescence on underside",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address joints - Joint seal torn; debris-filled; leaking onto bearings",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address piers - Pier cap spalling with exposed rebar",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address abutments - Spalled bridge seat; bearing area reduced",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address abutments - Vertical cracks with efflorescence at abutment stem",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 12 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Facility carried taken from column text HWY SHAWMUT AVE."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-080 4RQ BOSTON B160804RQDOTNBI NOV 23, 2021 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   SHAWMUT AVE COMB  I 90 & AMTRK/ORNG 1965 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 10100 4 2 A N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nM. Lindqvist R. Thibodeau, P.E. MassDOT District inspection team (simulated) Sunny 55 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 4 POOR\n59 SUPERSTRUCTURE 6 SATISFACTORY\n60 SUBSTRUCTURE 4 POOR\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Wearing surface Potholes and delaminated patches 217 SF Severe ASAP\n2 DECK / Deck Map cracking and efflorescence on underside 565 SF Severe ASAP\n3 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 218 LF Severe ASAP\n4 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 27 EA Minor Schedule\n5 SUB / Piers Pier cap spalling with exposed rebar 75 SF Severe ASAP\n6 SUB / Abutments Spalled bridge seat; bearing area reduced 160 SF Severe ASAP\n7 SUB / Abutments Vertical cracks with efflorescence at abutment stem 473 LF Severe ASAP\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in poor condition. Wearing\nsurface: Potholes and delaminated patches (approximately 217 SF). Deck: Map cracking and efflorescence on underside\n(approximately 565 SF). Joints: Joint seal torn; debris-filled; leaking onto bearings (approximately 218 LF).\nSUPERSTRUCTURE: Overall the superstructure is in satisfactory condition. Diaphragms: Diaphragm connections with\nrusted-through bolts (approximately 27 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in poor\ncondition. Piers: Pier cap spalling with exposed rebar (approximately 75 SF). Abutments: Spalled bridge seat; bearing area reduced\n(approximately 160 SF). Abutments: Vertical cracks with efflorescence at abutment stem (approximately 473 LF).\nRECOMMENDATIONS\n\u007f ASAP: address wearing surface - Potholes and delaminated patches\n\u007f ASAP: address deck - Map cracking and efflorescence on underside\n\u007f ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings\n\u007f ASAP: address piers - Pier cap spalling with exposed rebar\n\u007f ASAP: address abutments - Spalled bridge seat; bearing area reduced\n\u007f ASAP: address abutments - Vertical cracks with efflorescence at abutment stem\n\u007f Continue inspections at the current frequency of 12 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy shawmut ave looking south.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Wearing surface: Potholes and delaminated patches\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Deck: Map cracking and efflorescence on underside\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Joints: Joint seal torn; debris-filled; leaking onto bearings",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Piers: Pier cap spalling with exposed rebar\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Abutments: Spalled bridge seat; bearing area reduced",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by M. Lindqvist for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

@@ -1,0 +1,484 @@
+{
+ "source_file": "data/bridges/docs/PUBLIC_inspection_reports/ashfield_apple_valley_upper_clesson_brook_2025.pdf",
+ "source_label": "PUBLIC",
+ "source_sha256": "3a7d3d8b16e91e30ae04369aefbe87f1c157f7b985628296446c8b48bab871af",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:14:49+00:00",
+ "usage": {
+  "prompt_tokens": 8945,
+  "completion_tokens": 3622,
+  "total_tokens": 51066,
+  "prompt_tokens_details": {
+   "text_tokens": 8945,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 8832
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 38499,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 2573680000
+ },
+ "est_cost_usd": 0.03962,
+ "result": {
+  "bridge": {
+   "bdept": "A-13-020",
+   "bin": "0FM",
+   "structure_number": "A13020-0FM-MUN-NBI",
+   "town": "ASHFIELD",
+   "facility_carried": "APPLE VALLEY SCHOOLHOUSE"
+  },
+  "inspection": {
+   "date": "2025-07-07",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "7",
+    "page": 1,
+    "quote": "Deck Condition 7 - Floorbeams N - Pedestals N N -"
+   },
+   "superstructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "Girders or Beams 4 S-A"
+   },
+   "substructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "Scour N 4 S-A"
+   },
+   "channel": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "culvert": {
+    "value": null,
+    "page": null,
+    "quote": null
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Beam 1",
+    "description": "Beam 1 at the south end has section loss, stated as severe section loss since the last rating.",
+    "quantity": null,
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "Severe section loss at beam 1, south end since last rating.",
+    "page": 2
+   },
+   {
+    "component": "substructure",
+    "element": "South footing / Scour",
+    "description": "South footing is exposed full length with isolated areas of undermining. Most previously noted undermining has been filled in since the routine inspection dated 7/18/2023.",
+    "quantity": "full length, isolated areas of undermining",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "The south footing is exposed, full length with isolated areas of undermining.",
+    "page": 5
+   },
+   {
+    "component": "channel",
+    "element": "Channel Scour",
+    "description": "South third of the channel has scoured out along the south abutment, up to 6 feet deep. The stream favors the south side of the channel.",
+    "quantity": "up to 6' deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The south 1/3 of the channel has scoured out along the south abutment, up to 6' deep, in accordance with the",
+    "page": 6
+   },
+   {
+    "component": "superstructure",
+    "element": "Bearings 3 and 4, north abutment",
+    "description": "East anchor bolts of bearings 3 and 4 at the north abutment have sheared off. Bearing Devices are coded 5 M-P.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Bearings 3 & 4, at the north abutment, the east anchor bolts have sheared off.",
+    "page": 4
+   },
+   {
+    "component": "superstructure",
+    "element": "Bearing 1, south abutment",
+    "description": "Bearing 1 at the south abutment is heavily rusted with delamination and pack rust. Bearing Devices are coded 5 M-P.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Bearing 1, at the south abutment, is heavily rusted with delamination and pack rust.",
+    "page": 4
+   },
+   {
+    "component": "superstructure",
+    "element": "South abutment bearings",
+    "description": "All anchor bolts along the south abutment bearings are tipped toward the backwalls. Bearing Devices are coded 5 M-P.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Along the south abutment bearings, all of the anchor bolts are tipped toward the backwalls.",
+    "page": 4
+   },
+   {
+    "component": "superstructure",
+    "element": "Bearing 1, north abutment",
+    "description": "Bearing 1 at the north abutment has painted-over section loss, with chipping paint and rust bleeding. Bearing Devices are coded 5 M-P.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Bearing 1, at the north abutment, has painted over section loss, with chipping paint and rust bleeding.",
+    "page": 4
+   },
+   {
+    "component": "channel",
+    "element": "Southwest embankment",
+    "description": "Southwest embankment has moderate erosion.",
+    "quantity": "up to 7' high x 5' cut back x 40\" deep",
+    "severity": "moderate",
+    "urgency": "not_stated",
+    "quote": "The southwest embankment has moderate erosion, up to 7' high x 5' cut back x 40\" deep.",
+    "page": 6
+   },
+   {
+    "component": "channel",
+    "element": "Southeast embankment",
+    "description": "Southeast embankment is eroding near the toe of the wingwall, with exposed fill and unstable boulders.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The southeast embankment is eroding near the toe of the wingwall, with exposed fill and unstable boulders in this area.",
+    "page": 6
+   },
+   {
+    "component": "other",
+    "element": "Jersey barrier",
+    "description": "Jersey barrier resting on the southeast embankment fill is tipped toward the brook.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The Jersey barrier resting on this fill is tipped toward the brook.",
+    "page": 6
+   },
+   {
+    "component": "channel",
+    "element": "Rip-rap",
+    "description": "Boulders (rip-rap) at the toe of the southeast wingwall are starting to slough into the brook.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The boulders (rip-rap) in place at the toe of the southeast wingwall are starting to slough into the brook.",
+    "page": 6
+   },
+   {
+    "component": "superstructure",
+    "element": "Beam 1",
+    "description": "Beam 1 north end, beyond the repaired area, has moderate rusting with minor delamination and minor section loss.",
+    "quantity": null,
+    "severity": "moderate",
+    "urgency": "not_stated",
+    "quote": "Beam 1, at the north end, beyond the repaired area, there is moderate rusting, with minor delamination and",
+    "page": 4
+   },
+   {
+    "component": "superstructure",
+    "element": "Beam 1",
+    "description": "Beam 1 bottom flange is bent out of plane 12 feet from the north end.",
+    "quantity": "10\" long x 1/4\" high",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Beam 1, 12' from the north end, the bottom flange is bent out of plane 10\" long x 1/4\" high.",
+    "page": 4
+   },
+   {
+    "component": "superstructure",
+    "element": "Beam 5",
+    "description": "North end of beam 5 web is bowed to the west over the bearing area.",
+    "quantity": "1/8\" over the bearing area",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The north end of beam 5, the web bowed to the west, 1/8\" over the bearing area.",
+    "page": 4
+   },
+   {
+    "component": "other",
+    "element": "At-bridge posting",
+    "description": "North at-bridge posting is partially covered by vegetation and tipped toward the roadway.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The north at bridge posting is partially covered by vegetation and tipped towards the roadway.",
+    "page": 4
+   },
+   {
+    "component": "approach",
+    "element": "Transitions",
+    "description": "No transitions are in place.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "There are no transitions in place.",
+    "page": 6
+   },
+   {
+    "component": "approach",
+    "element": "Approach guardrail",
+    "description": "No approach guardrail is in place.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "There is no approach guardrail in place.",
+    "page": 6
+   },
+   {
+    "component": "approach",
+    "element": "Approach guardrail ends",
+    "description": "No approach guardrail ends are in place.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "There are no approach guardrail ends in place.",
+    "page": 6
+   },
+   {
+    "component": "superstructure",
+    "element": "Paint/Coating",
+    "description": "Widespread paint failure at the beam ends; beam 1 is the worst. Paint/Coating line is coded 5 NM-P.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "At the beam ends, there is widespread failure. Beam 1 is the worst.",
+    "page": 5
+   },
+   {
+    "component": "superstructure",
+    "element": "Paint/Coating",
+    "description": "Entire superstructure paint is chalked, with areas of peeling paint and rusting.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "The entire superstructure is chalked, with areas of peeling paint and rusting.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "West railing",
+    "description": "West railing south post and fourth post from the south are bent, with the top rail tipped south. Railing is coded 6 M-P.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "In the west railing, the south post and the fourth post from the south is bent, with the top rail tipped south.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "East railing",
+    "description": "East railing north post is bent to the south. Railing is coded 6 M-P.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "At the east railing the north post is bent to south.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Both railings have random minor areas of peeling paint and rusting.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Both railings have random minor areas of peeling paint and rusting.",
+    "page": 4
+   },
+   {
+    "component": "substructure",
+    "element": "Footings",
+    "description": "South breastwall and southeast wingwall footings are exposed full length with minor abrasion. North footing is hidden by design.",
+    "quantity": "full length",
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "The south breastwall and southeast wingwall footings are exposed, full length, with minor abrasion.",
+    "page": 5
+   },
+   {
+    "component": "substructure",
+    "element": "North backwall",
+    "description": "Spall at the west end of the north backwall, with minor cracking and efflorescence surrounding the spall.",
+    "quantity": "12\" diameter x 1\" deep",
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "At the west end of the north backwall, there is a spall, 12\" diameter x 1\" deep, with minor cracking and",
+    "page": 5
+   },
+   {
+    "component": "substructure",
+    "element": "North breastwall",
+    "description": "Vertical crack below beam 4, full height.",
+    "quantity": "1/16\" wide x full height",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Below beam 4, there is a vertical crack, 1/16\" wide x full height.",
+    "page": 5
+   },
+   {
+    "component": "substructure",
+    "element": "North breastwall",
+    "description": "Vertical crack below beam 2, full height.",
+    "quantity": "1/32\" wide x full height",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Below beam 2, there is a vertical crack, 1/32\" wide x full height.",
+    "page": 5
+   },
+   {
+    "component": "substructure",
+    "element": "Breastwalls",
+    "description": "Both breastwalls have random vertical hairline cracks, up to full height.",
+    "quantity": "up to full height",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Both breastwalls have random vertical hairline cracks, up to full height.",
+    "page": 5
+   },
+   {
+    "component": "substructure",
+    "element": "South breastwall",
+    "description": "Minor abrasion along the bottom of the south breastwall.",
+    "quantity": "up to 24\" high",
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "There is minor abrasion along the bottom, up to 24\" high.",
+    "page": 5
+   },
+   {
+    "component": "deck",
+    "element": "West curb",
+    "description": "West curb at the south end is scaled.",
+    "quantity": "12\" long x 12\" wide x up to full height",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "In the west curb, at the south end, the curb is scaled, 12\" long x 12\" wide x up to full height.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Bays 1 and 2 at the north end have hairline mapcracking with efflorescence and random damp areas.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "In bays 1 & 2, at the north end, there is hairline mapcracking with efflorescence, and random damp areas.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Bays 2 and 3, 10 feet from the south end, have several transverse hairline cracks with efflorescence.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "In bays 2 & 3, at 10' from the south end, there are several transverse hairline cracks with efflorescence.",
+    "page": 4
+   },
+   {
+    "component": "substructure",
+    "element": "Wingwalls",
+    "description": "All wingwalls have hairline mapcracking with efflorescence.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "All wingwalls, have hairline mapcracking with efflorescence.",
+    "page": 5
+   },
+   {
+    "component": "substructure",
+    "element": "South wingwalls",
+    "description": "Both south wingwalls have minor abrasion along the bottom.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "In both south wingwalls, along the bottom, there is minor abrasion.",
+    "page": 5
+   },
+   {
+    "component": "substructure",
+    "element": "Bridge seats",
+    "description": "Minor accumulation of debris on the bridge seats at all four corners.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "At all four corners, the bridge seats have a minor accumulation of debris.",
+    "page": 5
+   },
+   {
+    "component": "channel",
+    "element": "Debris",
+    "description": "Several large logs are in the channel at the upstream opening.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "At the upstream opening, there are several large logs in the channel.",
+    "page": 6
+   },
+   {
+    "component": "channel",
+    "element": "Vegetation",
+    "description": "Vegetation is encroaching on the north half of the channel.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "In the north half of the channel, there is vegetation encroaching on the channel.",
+    "page": 6
+   },
+   {
+    "component": "channel",
+    "element": "Vegetation",
+    "description": "Vegetation is growing into the roadway at the northwest corner.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "there is vegetation growing into the roadway.",
+    "page": 6
+   },
+   {
+    "component": "channel",
+    "element": "Aggradation",
+    "description": "Large boulders in the center of the channel are causing the stream to favor the south side.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "In the center of the channel, there are large boulders that are causing the stream to favor the south side.",
+    "page": 6
+   }
+  ],
+  "recommendations": [],
+  "document_is_synthetic": false,
+  "notes": "Pages 8-9 blank; charts and photos on pages 10-16 are not transcribed, so sketch/chart dimensions were not extracted. Items 58/59/60 taken as current 7/4/4 (page 1 triplet, also page 3 current), not previous 7/6/4 or rating-era 7/6/7. Item 61 and Item 62 not unambiguously labeled. Same-day routine and special-member inspection. Status P:POSTED, while page 2 prints WEIGHT POSTING Not Applicable. Rerating reason is printed but the Y/N mark is unclear. Paint line reads '5 NM-P'. Page 2 has 0 S-P codes that may belong to missing item 36 rail features; those urgencies were not assigned because the columns are not clearly aligned."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "1. Abutments\n3. Pile Bents\n2. Piers or Bents\nDive Cur\nOVERHEAD SIGNS\n(Attached to bridge)\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\n16.\nDEFDECK SUPERSTRUCTURE SUBSTRUCTURE\n1.\n2.\n3.\n4.\na.\nb.\nc.\nd.\ne.\nf.\ng.\n6.\n7.\n8.\n5.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\nYear Painted\nCOLLISION DAMAGE: Please explain\nLOAD DEFLECTION: Please explain\nLOAD VIBRATION: Please explain\nCURB REVEAL\nITEM 58\n(In millimeters)\nAPPROACHES DEF\nDEF\n(Y/N)\na.\nb.\nc.\na.\nb.\nc.\nAny Cracks:\n(Y/N)\n(Y/N)\nCOLLISION DAMAGE:\nUNDERMINING (Y/N) If YES please explain\nSCOUR: Please explain\nI-60 (Dive Report):\nAny Fracture Critical Member:\n93B-U/W (DIVE)  Insp\na.\nb.\nc.\nd.\ne.\nf.\ng.\nDEF DEF\nX=UNKNOWN N=NOT APPLICABLE H=HIDDEN/INACCESSIBLE R=REMOVED\nITEM 59 ITEM 60\nRTN(1)7-96\nh.\ni.\nj.\nk.\na.\nb.\nc.\nd.\ne.\nf.\ng.\nh.\ni.\na.\nb.\nc.\nd.\ne.\nI-60 (This Report):\nl.\nm.\nj.\nk.\nd.\nSTRUCTURES INSPECTION FIELD REPORT2-DIST B.I.N. BR. DEPT. NO.\nCITY/TOWN 8.-STRUCTURE NO. 41-STATUS 90-ROUTINE INSP. DATE\nMEMORIAL NAME/LOCAL NAME 27-YR BUILT 106-YR REBUILT YR REHAB'D (NON 106)\n06-FEATURES INTERSECTED 26-FUNCTIONAL CLASS\n43-STRUCTURE TYPE 22-OWNER 21-MAINTAINER\nWEATHER TEMP. (air)\nTEAM LEADER\n07-FACILITY CARRIED\nTEAM MEMBERS107-DECK TYPE\n1PAGE OF\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\nDIST. BRIDGE INSPECTION ENGINEER\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION\nROUTINE & SPECIAL MEMBER INSPECTION01 0FM\n16\nA-13-020\n11-Kilo. POINT\nASHFIELD A13020-0FM-MUN-NBI 000.000 P:POSTED JUL 7, 2025\nM. P.E. McCabe\nRural Local\nR. Mancari\n302 : Steel Stringer/Girder Town Agency Town Agency\n1 : Concrete Cast-in-Place M. G. GINIS\n7 4 4\nWearing Surface 8 - Stringers N - 4\nDeck Condition 7 - Floorbeams N - Pedestals N N -\nBridge Seats N 7 -\nStay in Place Forms N - Floor System Bracing N - Backwalls N 7 -\nCurbs 7 - Girders or Beams 4 S-A Breastwalls N 7 -\nN 7 -\nN - Trusses - General N - Wingwalls Median N 7 -N Slope Paving/Rip-Rap -N - Upper Chords Sidewalks Pointing N N -\nLower Chords N - N 7 -\nParapets N -\nFootings\nWeb Members N - Piles N N -\nRailing 6 M-P Scour N 4 S-A\nLateral Bracing N -\nN - Settlement N 7 -Anti Missile Fence Sway Bracings N - N N -\nDrainage System N - Portals N - N N -\nLighting Standards N - N End Posts N -\nN - N N -Utilities Pin & Hangers N Pedestals - Caps N N -\nDeck Joints N - Conn Plt's, Gussets & Angles 7 - Columns N N -\nCover Plates N N NN - - Stems/Webs/Pierwalls - Pointing N N -\nN - Bearing Devices 5 M-P Footing N N -\nDiaphragms/Cross Frames 7 - Piles N N -N -\n7 N NRivets & Bolts - Scour - Settlement N NE W - Welds N - N N -\n140 140 Member Alignment 7 - N N -\nPaint/Coating 5 NM-P\nN N -N Pile Caps -\nAppr. Pavement Condition 8 - Piles N N -\nDiagonal Bracing N N -\nAppr. Roadway Settlement 8 - Horizontal Bracing N N -\nAppr. Sidewalk Settlement N - Fasteners N N -\nXN - Y\nN X\nX\nX\nCondition of Welds N - X\nCondition of Bolts N - N N 4\nCondition of Signs N - N 00/00/0000\nHWY   APPLE VALLEY SCHOOLHOUSE  NO. 13 1939 0000 0000\nWATER U BR CLESSON BK\nCloudy 27\u00b0C\nX",
+  "2": "RATING If YES please give priority:\nHIGH ( MEDIUM ( LOW  ( )))\nCLEARANCE POSTING\nOut of service - beyond corrective action.\nITEM 61 (This Report):\nDEFECTS\nExcellent condition.\nNo problem noted.\nSome minor problems.\nMajor deterioration or section loss present in critical structural components or obvious vertical or horizontal movement affecting structure stablility.\nBridge is closed to traffic but corrective action may put it back in light service.\nStructural elements show some minor deterioration.\nAll primary structural elements are sound but may have minor section loss, cracking, spalling or scour.\nAdvanced section loss, deterioration, spalling or scour.\nLoss of section, deterioration, spalling or scour have seriously affected primary structural components.  Local failures are possible. Fatigue cracks\nin steel or shear cracks in concrete may be present.\nAdvanced deterioration of primary structural elements. Fatigue cracks in steel or shear cracks in concrete may be present or scour may have\nremoved substructure support. Unless closely monitored it may be necessary to close the bridge until corrective action is taken.\nREASON:\nRecommend for Rating or Rerating (Y/N):\nDate:\nRating Report (Y/N):\nCHANNEL &\nCHANNEL PROTECTION\nRTB(2)04-07\nACCESSIBILITY\nLift Bucket\nLadder\nBoat\nWaders\nInspector 50\nRigging\nStaging\nTraffic Control\nRR Flagger\nPolice\nOther:\n(Y/N/P)\nDEF\nITEM 36 TRAFFIC SAFETY\n36 COND\nA. Bridge Railing\nB. Transitions\nC. Approach Guardrail\nD. Approach Guardrail Ends\nITEM 61\nWEIGHT POSTING Not Applicable\nActual Posting\nRecommended Posting\nWaived Date:\nSigns In Place\nEJDMT Date:\n(Y=Yes,N=No,\nNR=NotRequired)\nLegibility/\nVisibility\nAt  bridge Other Advance\nSTREAM FLOW VELOCITY:\nITEM 61 (Dive Report):\n93b-U/W INSP. DATE:\nPLANS (Y/N):\nTOTAL HOURS\nSigns In Place\nLegibility/\nVisibility\nNot\nActual Field Measurement\nPosted Clearance\ninft\nList of field tests performed:\nS= Severe/Major Deficiency -\nC-S= Critical Structural Deficiency -\nM= Minor Deficiency -\nCATEGORIES OF DEFICIENCIES:\nURGENCY OF REPAIR:\nDEFICIENCY:\nI = Immediate-\nA = ASAP-\nP = Prioritize-\nAt  bridge Advance\n(For Items 58, 59, 60 and 61)\nDive Cur DEF\nDeficiencies which are more extensive in nature and need more planning and effort to repair. Examples include but are not limited to: Moderate to major deterioration in concrete, Exposed and\ncorroded rebars, Considerable settlement, Considerable scouring or undermining, Moderate to extensive corrosion to structural steel with measurable loss of section, etc.\nDeficiencies which are minor in nature, generally do not impact the structural integrity of the bridge and could easily be repaired. Examples include but are not limited to: Spalled concrete, Minor pot\nholes, Minor corrosion of steel, Minor scouring, Clogged drainage, etc.\nA defect in a structure that requires corrective action.\n [Shall be prioritized by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) and repairs made when funds and/or manpower is available].\n [Action/Repair should be initiated by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) upon receipt of the Inspection Report].\nA deficiency in a structural element of a bridge that poses an extreme unsafe condition due to the failure or imminent failure of the element which will affect the structural integrity\nof the bridge.\nC-H= Critical Hazard Deficiency - A deficiency in a component or element of a bridge that poses an extreme hazard or unsafe condition to the public, but does not impair the structural integrity of the bridge. Examples include but are not limited to: Loose concrete hanging down over traffic or pedestrians, A hole in a sidewalk that may cause injuries to pedestrians, Missing section of bridge railing,\netc.\n [Inspector(s) immediately contact District Bridge Inspection Engineer (DBIE) to report the Deficiency and to receive further instruction from him/her].\nmeterinft\nSERIOUS\nCRITICAL\n\"IMMINENT\" FAILURE\nFAILED\nNOT APPLICABLE\nCODE CONDITION\nG\nG\nG\nF\nF\nP\nP\nC\nC\nN\n9\n8\n7\n6\n5\n4\n3\n2\n1\n0\nEXCELLENT\nVERY GOOD\nGOOD\nSATISFACTORY\nFAIR\nPOOR\nNeeded Used\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\n(Y=Yes,N=No,\nNR=Not Required)\n2PAGE OF\nDEFICIENCY REPORTING GUIDE\nInspection data at time of existing rating\nI 58: I 59: I 60: Date :\n(V.C.R.)\nTAPE#:\n(Y/N):\n1.\n2.\n3.\n5.\n6.\n7.\n8.\n4.\nCONDITION RATING GUIDE\nTidal ( High ( Moderate ( Low ( None ( )))))\n3S2 SingleH 3\nSevere section loss at beam 1, south end since last rating.\n4\n6 M-P N N\n0 S-P Y Y\n0 S-P N N\nN 4 S-A 0 S-P Y Y\nN 5 M-P N N\nN 6 M-P N N\nN NN 6 -\nN N\nN N - N N\nN 6 - N N\nN 5 M-P\nN N - P YY Y Y Y\nY\nX\nN\nX\nY Y X\n7 6 7\n0\n0\n0\n0\n19 22 36 N\n19 22 36 N\n00/00/0000 00/00/0000\n88 8 8 8 6 8 8 8\n0 0\n0 0\nN 4\nD-meter00/00/0000\n04/01/2020\nCHESTWADERS\n16\nN S N S\nE W E W\nE W\n0FM A13020-0FM-MUN-NBIASHFIELD JUL 7, 2025A-13-020\n09/26/2019\nChannel Scour\nFender System\nAggradation\nRip-Rap/Slope Protection\nUtilities\nVegetation\nDebris\nEmbankment Erosion",
+  "3": "LOCATION OF CORROSION, SECTION LOSS (%), CRACKS,\nCOLLISION DAMAGE, STRESS CONCENTRATION, ETC.MEMBER\nSigns In Place\nLegibility/\nVisibility\nAt  bridge Advance\n(Y=Yes,N=No,\nNR=Not Required)\nPREVIOUS\nWEIGHT POSTING\nF.C.(1)7-96\nNot Applicable\nCRACK\n(Y/N):\nWELD'S\nCONDITION\n(0-9)\nList of field tests performed:\nCONDITION\nPRESENT Deficiencies\nINV. RATING OF MEMBER\nFROM RATING ANALYSIS\nI-59 I-60\nB\nA\nC\nD\nE\n(0-9) (0-9)\nRecommend for Rating or Rerating (Y/N):\nREASON:\nRATING\nRating Report (Y/N): Date:\nIf YES please give priority:\nI-58 I-62\n(Overall Previous Condition)\n(Overall Current Condition)\n2-DIST B.I.N. BR. DEPT. NO.\nPAGE OF\nCITY/TOWN 8.-STRUCTURE NO. 90-ROUTINE INSP. DATE\nMEMORIAL NAME/LOCAL NAME 27-YR BUILT 106-YR REBUILT *YR REHAB'D (NON 106)\n06-FEATURES INTERSECTED 26-FUNCTIONAL CLASS\n43-STRUCTURE TYPE 22-OWNER 21-MAINTAINER\nWEATHER TEMP. (air)\nTEAM LEADER\n07-FACILITY CARRIED\nTEAM MEMBERS107-DECK TYPE\nS= Severe/Major Deficiency -\nC-S= Critical Structural Deficiency -\nM= Minor Deficiency -\nCATEGORIES OF DEFICIENCIES:\nURGENCY OF REPAIR:\nDEFICIENCY:\nI = Immediate-\nA = ASAP-\nP = Prioritize-\nDeficiencies which are more extensive in nature and need more planning and effort to repair. Examples include but are not limited to: Moderate to major deterioration in concrete, Exposed and\ncorroded rebars, Considerable settlement, Considerable scouring or undermining, Moderate to extensive corrosion to structural steel with measurable loss of section, etc.\nDeficiencies which are minor in nature, generally do not impact the structural integrity of the bridge and could easily be repaired. Examples include but are not limited to: Spalled concrete, Minor pot\nholes, Minor corrosion of steel, Minor scouring, Clogged drainage, etc.\nA defect in a structure that requires corrective action.\n [Shall be prioritized by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) and repairs made when funds and/or manpower is available].\n [Action/Repair should be initiated by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) upon receipt of the Inspection Report].\nA deficiency in a structural element of a bridge that poses an extreme unsafe condition due to the failure or imminent failure of the element which will affect the structural integrity\nof the bridge.\nC-H= Critical Hazard Deficiency - A deficiency in a component or element of a bridge that poses an extreme hazard or unsafe condition to the public, but does not impair the structural integrity of the bridge. Examples include but are not limited to: Loose concrete hanging down over traffic or pedestrians, A hole in a sidewalk that may cause injuries to pedestrians, Missing section of bridge railing,\netc.\n [Inspector(s) immediately contact District Bridge Inspection Engineer (DBIE) to report the Deficiency and to receive further instruction from him/her].\nX=UNKNOWN N=NOT APPLICABLE H=HIDDEN/INACCESSIBLE R=REMOVED\nInspection data at time of existing rating\nI 58: I 59: I 60: Date :I 62:\nActual Posting\nRecommended Posting\nWaived Date: EJDMT Date:\nPLANS\n(V.C.R.)\nTAPE#:\n(Y/N):\n(Y/N):\n)HIGH ( LOW  (MEDIUM ( ))\nDIST. BRIDGE INSPECTION ENGINEER\nH 3 3S2 Single\nH-20 3 3S2\nSTRUCTURES INSPECTION FIELD REPORT\nSPECIAL MEMBER(S):\n0000\nY Y Y Y\nY X\nY\nY\nN\nItem 59.4 - Girders\nor Beams\nSee remarks in comments section.N 6 4 18 24 36 S-A\nItem 60.1.j - Scour See remarks in comments section.N 4 4 S-A\n01 0FM\nA13020-0FM-MUN-NBI Jul 7, 2025 Jul 7, 2025\nHWY   APPLE VALLEY SCHOOLHOUSE  NO. 13 1939 0000\nWATER U BR CLESSON BK Rural Local\nTown Agency Town Agency\nM. G. GINIS1 : Concrete Cast-in-Place Cloudy 27\u00b0C\n8 8 8 86 8 8 8\nSevere section loss at beam 1, south end since last\nrating.\nD-meter\n16\n04/01/2020\nM. P.E. McCabe\nR. Mancari\nASHFIELD\nN S N S\n93*-SPEC. MEMB. INSP. DATE\nNot Rated\nROUTINE & SPECIAL MEMBER INSPECTION\n3\n7 6 4\n7 4 4\n-\n-\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION\n7 6 7 -\nA-13-020\n19 22 36 N\n19 22 36 N\n00/00/0000 00/00/0000\n09/26/2019\n302 : Steel Stringer/Girder\n000.000\n11-Kilo. POINT",
+  "4": "PAGE\nREM.(2)7-96\nREMARKS\n0FM A13020-0FM-MUN-NBI\n4 16\nASHFIELD JUL 7, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-020\nBRIDGE ORIENTATION\nApple Valley Road travels north and south.  Upper Branch of the Clesson Brook flows from west to east. This\nsingle span structure consists of five steel beams, supporting a reinforced concrete deck, with an asphalt\nwearing surface.  The beams and bays are numbered from west to east, upstream to downstream, in\naccordance with the 2018 Repair Plans and the 2020 Rating Report. See sketch 1 and photos 1 & 2.\nGENERAL REMARKS\nThe north at bridge posting is partially covered by vegetation and tipped towards the roadway. See photo 1.\nITEM 58 - DECK\nItem 58.2 - Deck Condition\nIn bays 1 & 2, at the north end, there is hairline mapcracking with efflorescence, and random damp areas.\nIn bays 2 & 3, at 10' from the south end, there are several transverse hairline cracks with efflorescence.  See\nphoto 2.\nItem 58.4 - Curbs\nIn the west curb, at the south end, the curb is scaled, 12\" long x 12\" wide x up to full height.\nItem 58.8 - Railing\nBoth railings have random minor areas of peeling paint and rusting.\nIn the west railing, the south post and the fourth post from the south is bent, with the top rail tipped south.\nAt the east railing the north post is bent to south. See photo 3.\nITEM 59 - SUPERSTRUCTURE\nItem 59.4 - Girders or Beams\nBeam 1, at the south end, there is section loss. See sketch 2 and photo 4.\nBeam 1, at the north end, beyond the repaired area, there is moderate rusting, with minor delamination and\nminor section loss.\nBeam 1, 12' from the north end, the bottom flange is bent out of plane 10\" long x 1/4\" high.\nThe north end of beam 5, the web bowed to the west, 1/8\" over the bearing area.\nItem 59.9 - Bearing Devices\nAlong the south abutment bearings, all of the anchor bolts are tipped toward the backwalls.\nBearing 1, at the south abutment, is heavily rusted with delamination and pack rust. See photo 4.\nBearing 1, at the north abutment, has painted over section loss, with chipping paint and rust bleeding.\nBearings 3 & 4, at the north abutment, the east anchor bolts have sheared off.\nItem 59.14 - Paint/Coating\nThe entire superstructure is chalked, with areas of peeling paint and rusting.  See photo 2.",
+  "5": "PAGE\nREM.(2)7-96\nREMARKS\n0FM A13020-0FM-MUN-NBI\n5 16\nASHFIELD JUL 7, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-020\nAt the beam ends, there is widespread failure. Beam 1 is the worst.  See photo 4.\nITEM 60 - SUBSTRUCTURE\nItem 60.1 - Abutments\nItem 60.1.b - Bridge Seats\nAt all four corners, the bridge seats have a minor accumulation of debris.\nItem 60.1.c - Backwalls\nAt the west end of the north backwall, there is a spall, 12\" diameter x 1\" deep, with minor cracking and\nefflorescence surrounding the spall.\nItem 60.1.d - Breastwalls\nBoth breastwalls have random vertical hairline cracks, up to full height.\nSouth Breastwall\nThere is minor abrasion along the bottom, up to 24\" high.\nNorth Breastwall\nBelow beam 2, there is a vertical crack, 1/32\" wide x full height.\nBelow beam 4, there is a vertical crack, 1/16\" wide x full height.\nItem 60.1.e - Wingwalls\nAll wingwalls, have hairline mapcracking with efflorescence.\nIn both south wingwalls, along the bottom, there is minor abrasion.\nItem 60.1.h - Footings\nThe north footing is hidden by design\nThe south breastwall and southeast wingwall footings are exposed, full length, with minor abrasion. See\nphotos 5 - 7.\nItem 60.1.j - Scour\nThe south footing is exposed, full length with isolated areas of undermining.  Most of the previously noted\nundermining has been filled in since the previous Routine Inspection Report, dated 7/18/2023. See charts 1\n- 3 and photo 5 & 6.\nThe southeast wingwall footing is exposed, full length.  The previously noted undermining has been filled in\nsince the previous Routine Inspection Report, dated 7/18/2023. See charts 1 - 3 and photo 7.\nSubStructure Undermining Notes\nRefer to Item 60.1.j - Scour and chart 3.\nSubStructure Scour Notes\nRefer to Item 60.1.j - Scour.",
+  "6": "PAGE\nREM.(2)7-96\nREMARKS\n0FM A13020-0FM-MUN-NBI\n6 16\nASHFIELD JUL 7, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-020\nITEM 61 - CHANNEL AND CHANNEL PROTECTION\nItem 61.1 - Channel Scour\nThe south 1/3 of the channel has scoured out along the south abutment, up to 6' deep, in accordance with the\nplan. See charts 1 - 3 and photos 6 & 7.\nThe stream favors the south side of the channel. See photos 6 & 7.\nItem 61.2 - Embankment Erosion\nThe southwest embankment has moderate erosion, up to 7' high x 5' cut back x 40\" deep. See photo 8.\nThe southeast embankment is eroding near the toe of the wingwall, with exposed fill and unstable boulders in\nthis area. See photo 7. The Jersey barrier resting on this fill is tipped toward the brook.\nItem 61.3 - Debris\nAt the upstream opening, there are several large logs in the channel.\nItem 61.4 - Vegetation\nIn the north half of the channel, there is vegetation encroaching on the channel.  At the northwest corner,\nthere is vegetation growing into the roadway.\nItem 61.6 - Rip-Rap/Slope Protection\nThe boulders (rip-rap) in place at the toe of the southeast wingwall are starting to slough into the brook. See\nphoto 7.\nItem 61.7 - Aggradation\nIn the center of the channel, there are large boulders that are causing the stream to favor the south side. See\nphoto 6.\nTRAFFIC SAFETY\nItem 36a - Bridge Railing\nThe bridge railings consist of steel pipe rails with steel I-posts.  Refer to Item 58.8. - Railing.\nItem 36b - Transitions\nThere are no transitions in place. See photo 1.\nItem 36c - Approach Guardrail\nThere is no approach guardrail in place. See photo 1.\nItem 36d - Approach Guardrail Ends\nThere are no approach guardrail ends in place. See photo 1.\nSketch / Chart / Photo Log\nSketch 1 : Framing Plan.\nSketch 2 : Beam 1 south end section loss.\nChart 1 : Dropline readings.\nChart 2 : South footing exposure.\nChart 3 : Undermining of the south abutment.\nPhoto 1 : General topside, looking south.\nPhoto 2 : General underside, looking south.",
+  "7": "PAGE\nREM.(2)7-96\nREMARKS\n0FM A13020-0FM-MUN-NBI\n7 16\nASHFIELD JUL 7, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-020\nPhoto 3 : Bent northeast post.\nPhoto 4 : Beam 1 south end section loss.\nPhoto 5 : South footing exposed.\nPhoto 6 : Overall view of the channel, looking downstream.  Note the exposed south footing.\nPhoto 7 : Settled boulders in the southeast embankment and exposed wingwall footing.\nPhoto 8 : Erosion along the southwest embankment.",
+  "8": "",
+  "9": "",
+  "10": "REM.(2)7-96\nCHARTS\nDropline readings.Chart 1:\nJUL 7, 2025ASHFIELD 0FM A13020-0FM-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF10 16\nA-13-020",
+  "11": "REM.(2)7-96\nCHARTS\nSouth footing exposure.Chart 2:\nJUL 7, 2025ASHFIELD 0FM A13020-0FM-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF11 16\nA-13-020",
+  "12": "REM.(2)7-96\nCHARTS\nUndermining of the south abutment.Chart 3:\nJUL 7, 2025ASHFIELD 0FM A13020-0FM-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF12 16\nA-13-020",
+  "13": "REM.(2)7-96\nGeneral topside, looking south.\nGeneral underside, looking south.\nJUL 7, 2025ASHFIELD A-13-020\nPhoto 2:\n0FM A13020-0FM-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 13 16OF\nPhoto 1:",
+  "14": "REM.(2)7-96\nBent northeast post.\nBeam 1 south end section loss.\nJUL 7, 2025ASHFIELD A-13-020\nPhoto 4:\n0FM A13020-0FM-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 14 16OF\nPhoto 3:",
+  "15": "REM.(2)7-96\nSouth footing exposed.\nOverall view of the channel, looking downstream.  Note the exposed\nsouth footing.\nJUL 7, 2025ASHFIELD A-13-020\nPhoto 6:\n0FM A13020-0FM-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 15 16OF\nPhoto 5:",
+  "16": "REM.(2)7-96\nSettled boulders in the southeast embankment and exposed wingwall\nfooting.\nErosion along the southwest embankment.\nJUL 7, 2025ASHFIELD A-13-020\nPhoto 8:\n0FM A13020-0FM-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 16 16OF\nPhoto 7:"
+ }
+}

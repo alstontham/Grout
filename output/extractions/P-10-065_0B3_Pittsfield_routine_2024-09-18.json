@@ -1,0 +1,149 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/P-10-065_0B3_Pittsfield_routine_2024-09-18.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "950da8ce9b75943433bdf0339faff922f975a61f02c8167e59c68435cf8206c6",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:48:34+00:00",
+ "usage": {
+  "prompt_tokens": 3764,
+  "completion_tokens": 692,
+  "total_tokens": 6817,
+  "prompt_tokens_details": {
+   "text_tokens": 3764,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2361,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 241180000
+ },
+ "est_cost_usd": 0.01168,
+ "result": {
+  "bridge": {
+   "bdept": "P-10-065",
+   "bin": "0B3",
+   "structure_number": "P100650B3DOTNBI",
+   "town": "PITTSFIELD",
+   "facility_carried": "US 20 W HOUSATONIC"
+  },
+  "inspection": {
+   "date": "2024-09-18",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 6 SATISFACTORY"
+   },
+   "substructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 5 FAIR"
+   },
+   "channel": {
+    "value": "5",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 5 FAIR"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "substructure",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "quantity": "370 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "3 SUB / Wingwalls Wingwall rotation and open joint 370 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "562 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "4 SUB / Abutments Vertical cracks with efflorescence at abutment stem 562 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "quantity": "311 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "5 CHANNEL / Scour Undermining at abutment footing 311 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "quantity": "172 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "6 CHANNEL / Channel Bank erosion near abutment 172 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "quantity": "216 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Railing Railing posts loose; section collision-damaged 216 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "20 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "2 SUPER / Beams/girders Section loss on bottom flanges near bearings 20 EA Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC - NOT A REAL INSPECTION; findings and narrative simulated, identity and NBI ratings stated as real. Photos and sketches not included."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nP-10-065 0B3 PITTSFIELD P100650B3DOTNBI SEP 18, 2024 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nUS 20 W HOUSATONIC WATER SW BR HOUSATONIC R 1932 - Concrete Tee beam\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 10603 5 2 A 4\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nD. Ferreira S. Nakamura MassDOT District inspection team (simulated) Overcast 79 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 6 SATISFACTORY\n59 SUPERSTRUCTURE 6 SATISFACTORY\n60 SUBSTRUCTURE 5 FAIR\n61 CHANNEL & CHANNEL PROTECTION 5 FAIR\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Railing Railing posts loose; section collision-damaged 216 LF Minor Schedule\n2 SUPER / Beams/girders Section loss on bottom flanges near bearings 20 EA Minor Schedule\n3 SUB / Wingwalls Wingwall rotation and open joint 370 LF Moderate Prioritize\n4 SUB / Abutments Vertical cracks with efflorescence at abutment stem 562 LF Moderate Prioritize\n5 CHANNEL / Scour Undermining at abutment footing 311 LF Moderate Prioritize\n6 CHANNEL / Channel Bank erosion near abutment 172 LF Moderate Prioritize\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in satisfactory condition.\nRailing: Railing posts loose; section collision-damaged (approximately 216 LF).\nSUPERSTRUCTURE: Overall the superstructure is in satisfactory condition. Beams/girders: Section loss on bottom flanges near\nbearings (approximately 20 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in fair condition.\nWingwalls: Wingwall rotation and open joint (approximately 370 LF). Abutments: Vertical cracks with efflorescence at abutment stem\n(approximately 562 LF).\nCHANNEL: Overall the channel is in fair condition. Scour: Undermining at abutment footing (approximately 311 LF). Channel: Bank\nerosion near abutment (approximately 172 LF).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of us 20 w housatonic looking north.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Railing: Railing posts loose; section collision-damaged\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Beams/girders: Section loss on bottom flanges near bearings\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Wingwalls: Wingwall rotation and open joint",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Abutments: Vertical cracks with efflorescence at abutment stem\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Scour: Undermining at abutment footing\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Channel: Bank erosion near abutment",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by D. Ferreira for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

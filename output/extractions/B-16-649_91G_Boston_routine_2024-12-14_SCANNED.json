@@ -1,0 +1,118 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_scanned/B-16-649_91G_Boston_routine_2024-12-14_SCANNED.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "270db35c81b85918995186c9735c6a5dc91d8d8f748eb102fa980e41f2671d16",
+ "is_scan": true,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:50:12+00:00",
+ "usage": {
+  "prompt_tokens": 7266,
+  "completion_tokens": 479,
+  "total_tokens": 15664,
+  "prompt_tokens_details": {
+   "text_tokens": 2698,
+   "audio_tokens": 0,
+   "image_tokens": 4568,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7919,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 612720000
+ },
+ "est_cost_usd": 0.01741,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-649",
+   "bin": "91G",
+   "structure_number": "B1664991GDOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY MASS AV CONN"
+  },
+  "inspection": {
+   "date": "2024-12-14",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 6 SATISFACTORY"
+   },
+   "substructure": {
+    "value": "7",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 7 GOOD"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "quantity": "34 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Railing posts loose; section collision-damaged",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "24 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Diaphragm connections with rusted-through bolts",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "98 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Pier cap spalling with exposed rebar",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Labeled simulated/synthetic (Agents for Owners hackathon). Footer: bridge identity and NBI ratings are real; findings and narrative are synthetic. Photos and sketches not included; consultant marked fictional. All three deficiencies are reported Minor/Schedule."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "",
+  "2": "",
+  "3": "",
+  "4": ""
+ }
+}

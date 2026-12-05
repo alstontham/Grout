@@ -1,0 +1,219 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/C-10-003_03H_Cheshire_routine_2024-07-01.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "80c6aeee2238bdf47b38e5b0814aef32c70046b7f3a555ac945b504a042dd7a6",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:00:30+00:00",
+ "usage": {
+  "prompt_tokens": 4026,
+  "completion_tokens": 1129,
+  "total_tokens": 7977,
+  "prompt_tokens_details": {
+   "text_tokens": 4026,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2822,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 281100000
+ },
+ "est_cost_usd": 0.01483,
+ "result": {
+  "bridge": {
+   "bdept": "C-10-003",
+   "bin": "03H",
+   "structure_number": "C1000303HMUNNBI",
+   "town": "CHESHIRE",
+   "facility_carried": "HWY SAND MILL RD"
+  },
+  "inspection": {
+   "date": "2024-07-01",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "4",
+    "page": 1,
+    "quote": "58 DECK 4 POOR"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 5 FAIR"
+   },
+   "channel": {
+    "value": "4",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 4 POOR"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "quantity": "578 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "1 DECK / Deck Map cracking and efflorescence on underside 578 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "quantity": "559 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "2 DECK / Deck Spalls with exposed rebar in wheel paths 559 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "quantity": "63 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "3 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 63 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "quantity": "480 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "8 CHANNEL / Scour Undermining at abutment footing 480 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "quantity": "28 EA",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "9 CHANNEL / Channel Debris accumulation at upstream face 28 EA Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "quantity": "360 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "10 CHANNEL / Channel Bank erosion near abutment 360 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "quantity": "18 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "4 SUPER / Bearings Bearings frozen and tipped; masonry plate corroded 18 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "299 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "5 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 299 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "83 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "6 SUB / Abutments Vertical cracks with efflorescence at abutment stem 83 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "70 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "7 SUB / Abutments Spalled bridge seat; bearing area reduced 70 SF Moderate Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "ASAP: address deck - Map cracking and efflorescence on underside",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address deck - Spalls with exposed rebar in wheel paths",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address scour - Undermining at abutment footing",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address channel - Debris accumulation at upstream face",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address channel - Bank erosion near abutment",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 12 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included. Facility carried taken from column-aligned line HWY SAND MILL RD."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nC-10-003 03H CHESHIRE C1000303HMUNNBI JUL 01, 2024 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   SAND MILL RD WATER DRY BROOK 1939 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nTown or Township Highway Agency 517 6 3 A 4\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nR. Thibodeau, P.E. J. Okafor, P.E. MassDOT District inspection team (simulated) Sunny 75 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 4 POOR\n59 SUPERSTRUCTURE 5 FAIR\n60 SUBSTRUCTURE 5 FAIR\n61 CHANNEL & CHANNEL PROTECTION 4 POOR\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Deck Map cracking and efflorescence on underside 578 SF Severe ASAP\n2 DECK / Deck Spalls with exposed rebar in wheel paths 559 SF Severe ASAP\n3 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 63 LF Severe ASAP\n4 SUPER / Bearings Bearings frozen and tipped; masonry plate corroded 18 EA Moderate Prioritize\n5 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 299 LF Moderate Prioritize\n6 SUB / Abutments Vertical cracks with efflorescence at abutment stem 83 LF Moderate Prioritize\n7 SUB / Abutments Spalled bridge seat; bearing area reduced 70 SF Moderate Prioritize\n8 CHANNEL / Scour Undermining at abutment footing 480 LF Severe ASAP\n9 CHANNEL / Channel Debris accumulation at upstream face 28 EA Severe ASAP\n10 CHANNEL / Channel Bank erosion near abutment 360 LF Severe ASAP\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in poor condition. Deck: Map\ncracking and efflorescence on underside (approximately 578 SF). Deck: Spalls with exposed rebar in wheel paths (approximately\n559 SF). Joints: Joint seal torn; debris-filled; leaking onto bearings (approximately 63 LF).\nSUPERSTRUCTURE: Overall the superstructure is in fair condition. Bearings: Bearings frozen and tipped; masonry plate corroded\n(approximately 18 EA). Beams/girders: Paint system failed; active corrosion at fascia beams (approximately 299 LF).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in fair condition.\nAbutments: Vertical cracks with efflorescence at abutment stem (approximately 83 LF). Abutments: Spalled bridge seat; bearing area\nreduced (approximately 70 SF).\nCHANNEL: Overall the channel is in poor condition. Scour: Undermining at abutment footing (approximately 480 LF). Channel:\nDebris accumulation at upstream face (approximately 28 EA). Channel: Bank erosion near abutment (approximately 360 LF).\nRECOMMENDATIONS\n\u007f ASAP: address deck - Map cracking and efflorescence on underside\n\u007f ASAP: address deck - Spalls with exposed rebar in wheel paths\n\u007f ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings\n\u007f ASAP: address scour - Undermining at abutment footing\n\u007f ASAP: address channel - Debris accumulation at upstream face\n\u007f ASAP: address channel - Bank erosion near abutment\n\u007f Continue inspections at the current frequency of 12 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy sand mill rd looking south.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Deck: Map cracking and efflorescence on underside\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Deck: Spalls with exposed rebar in wheel paths\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Joints: Joint seal torn; debris-filled; leaking onto bearings",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Bearings: Bearings frozen and tipped; masonry plate corroded\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Beams/girders: Paint system failed; active corrosion at fascia beams\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Abutments: Vertical cracks with efflorescence at abutment stem",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by R. Thibodeau, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

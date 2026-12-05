@@ -1,0 +1,118 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-558_A8U_Boston_routine_2023-09-25.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "6966ccf0b1d30ae36956b07e82cec8611d629d1b2ecc806ad0c99ae0e38a1c1e",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:59:54+00:00",
+ "usage": {
+  "prompt_tokens": 3553,
+  "completion_tokens": 498,
+  "total_tokens": 5649,
+  "prompt_tokens_details": {
+   "text_tokens": 3553,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1598,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 160340000
+ },
+ "est_cost_usd": 0.01009,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-558",
+   "bin": "A8U",
+   "structure_number": "B16558A8UMPANBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY RAMP T-A/D"
+  },
+  "inspection": {
+   "date": "2023-09-25",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "7",
+    "page": 1,
+    "quote": "58 DECK 7 GOOD"
+   },
+   "superstructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 6 SATISFACTORY"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "360 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Wearing surface Potholes and delaminated patches 360 SF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "20 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "2 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 20 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "112 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "3 SUB / Piers Pier cap spalling with exposed rebar 112 SF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-558 A8U BOSTON B16558A8UMPANBI SEP 25, 2023 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   RAMP T-A/D HWY   RELIEF 2001 - Prestressed concrete continuous Box\nbeam or girders - single or spread\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nOther State Agencies 14400 0 1 A N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nR. Thibodeau, P.E. J. Okafor, P.E. Northgate Bridge Engineers (fictional) Overcast 72 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 7 GOOD\n59 SUPERSTRUCTURE 6 SATISFACTORY\n60 SUBSTRUCTURE 6 SATISFACTORY\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Wearing surface Potholes and delaminated patches 360 SF Minor Schedule\n2 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 20 LF Minor Schedule\n3 SUB / Piers Pier cap spalling with exposed rebar 112 SF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in good condition. Wearing\nsurface: Potholes and delaminated patches (approximately 360 SF).\nSUPERSTRUCTURE: Overall the superstructure is in satisfactory condition. Beams/girders: Paint system failed; active corrosion at\nfascia beams (approximately 20 LF).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in satisfactory\ncondition. Piers: Pier cap spalling with exposed rebar (approximately 112 SF).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy ramp t-a/d looking west.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Wearing surface: Potholes and delaminated patches\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Beams/girders: Paint system failed; active corrosion at fascia beams\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Piers: Pier cap spalling with exposed rebar",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by R. Thibodeau, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

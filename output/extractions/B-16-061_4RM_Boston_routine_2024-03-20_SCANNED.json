@@ -1,0 +1,144 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_scanned/B-16-061_4RM_Boston_routine_2024-03-20_SCANNED.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "3c715ba6df4563c75bf0fc52063479b0fcd5b1f455f3d9aebc0cfd6c6da1fe30",
+ "is_scan": true,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:04:04+00:00",
+ "usage": {
+  "prompt_tokens": 8449,
+  "completion_tokens": 701,
+  "total_tokens": 17788,
+  "prompt_tokens_details": {
+   "text_tokens": 2739,
+   "audio_tokens": 0,
+   "image_tokens": 5710,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8638,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 692840000
+ },
+ "est_cost_usd": 0.0211,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-061",
+   "bin": "4RM",
+   "structure_number": "B160614RMDOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "I 90 WB"
+  },
+  "inspection": {
+   "date": "2024-03-20",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Fascia beam 1: 100% section loss of bottom flange over 3 ft near south bearing; web perforated. Load path compromised.",
+    "quantity": "1 EA",
+    "severity": "critical",
+    "urgency": "asap",
+    "quote": "Fascia beam 1: 100% section loss of bottom flange over 3 ft near south bearing; web perforated. Load path compromised.",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "5 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Section loss on bottom flanges near bearings",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "27 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Paint system failed; active corrosion at fascia beams",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "quantity": "596 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Railing posts loose; section collision-damaged",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "243 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Vertical cracks with efflorescence at abutment stem",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "ASAP: address beams/girders - Fascia beam 1: 100% section loss of bottom flange over 3 ft near south bearing; web perforated. Load path compromised.",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header/footer label the report SIMULATED; footer says bridge identity and NBI ratings are real and findings and narrative are synthetic. Photos 1-7 and sketches are not included; Photo 7 caption is truncated. Consultant/unit is marked fictional."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "",
+  "2": "",
+  "3": "",
+  "4": "",
+  "5": ""
+ }
+}

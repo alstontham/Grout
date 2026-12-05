@@ -1,0 +1,186 @@
+{
+ "source_file": "data/bridges/docs/PUBLIC_inspection_reports/ashfield_A-13-028_watson_rd_2025.pdf",
+ "source_label": "PUBLIC",
+ "source_sha256": "a0b22dd028f5166ab3fd3c2e7dbc8a0cea822618beda52fcec337c42a52ccec1",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:58:34+00:00",
+ "usage": {
+  "prompt_tokens": 6105,
+  "completion_tokens": 1034,
+  "total_tokens": 20969,
+  "prompt_tokens_details": {
+   "text_tokens": 6105,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 6016
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13830,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 923700000
+ },
+ "est_cost_usd": 0.01841,
+ "result": {
+  "bridge": {
+   "bdept": "A-13-028",
+   "bin": "C6V",
+   "structure_number": "A13028-C6V-MUN-NBI",
+   "town": "ASHFIELD",
+   "facility_carried": "WATSON RD"
+  },
+  "inspection": {
+   "date": "2025-07-08",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "8",
+    "page": 1,
+    "quote": "8 8 8"
+   },
+   "superstructure": {
+    "value": "8",
+    "page": 1,
+    "quote": "8 8 8"
+   },
+   "substructure": {
+    "value": "8",
+    "page": 1,
+    "quote": "8 8 8"
+   },
+   "channel": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "culvert": {
+    "value": null,
+    "page": null,
+    "quote": null
+   }
+  },
+  "findings": [
+   {
+    "component": "approach",
+    "element": "Transitions",
+    "description": "One broken/cracked blockout and minor collision damage to the panels in the southeast and southwest transitions.",
+    "quantity": "one blockout",
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "In the southeast and southwest transitions there is one broken/cracked blockout and minor collision damage to the panels.",
+    "page": 4
+   },
+   {
+    "component": "approach",
+    "element": "Approach Guardrail Ends",
+    "description": "Minor collision damage to the southwest steel terminal end.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "In the southwest steel terminal end, there is minor collision damage.",
+    "page": 4
+   },
+   {
+    "component": "approach",
+    "element": "Approach Guardrail Ends",
+    "description": "All approach guardrail steel terminal ends are not swept away from traffic.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "All approach guardrails have steel terminal ends not swept away from traffic.",
+    "page": 4
+   },
+   {
+    "component": "approach",
+    "element": "Approach Guardrail",
+    "description": "Several broken blockouts in both south approaches.",
+    "quantity": "several",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "In both south approaches, there are several broken blockouts.",
+    "page": 4
+   },
+   {
+    "component": "approach",
+    "element": "Appr. Pavement Condition",
+    "description": "Deep plow scrape along the centerline of the west approach.",
+    "quantity": "35' long x 3\" wide x 1\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Starting in the west approach, there is a deep plow scrape along the centerline, 35' long x 3\" wide x 1\" deep.",
+    "page": 3
+   },
+   {
+    "component": "superstructure",
+    "element": "Concrete Frame",
+    "description": "Evidence of leakage with light efflorescence at all section joints at the walls.",
+    "quantity": "all section joints",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "All section joints, at the walls, have evidence of leakage with light efflorescence.",
+    "page": 3
+   },
+   {
+    "component": "substructure",
+    "element": "Breastwalls",
+    "description": "Evidence of leakage in all sections.",
+    "quantity": "all sections",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Item 60.1.d - Breastwalls\nIn all sections, there is evidence of leakage.",
+    "page": 3
+   },
+   {
+    "component": "channel",
+    "element": "Debris",
+    "description": "Several downed trees in the upstream channel.",
+    "quantity": "several",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "In the upstream channel, there are several downed trees.",
+    "page": 3
+   },
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Light hairline mapcracking in the north and south rail base fascias.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "In the north and south rail base fascias, there is light hairline mapcracking.",
+    "page": 3
+   },
+   {
+    "component": "deck",
+    "element": "Wearing Surface",
+    "description": "Moderate debris with light vegetation growing along the curb lines.",
+    "quantity": null,
+    "severity": "moderate",
+    "urgency": "not_stated",
+    "quote": "Along the curb lines there is moderate debris with light vegetation growing.",
+    "page": 3
+   }
+  ],
+  "recommendations": [],
+  "document_is_synthetic": false,
+  "notes": "Items 58/59/60 taken in that order from page 1 column-header line '8 8 8'. Item 61 is not clearly labeled (unlabeled '8' and 'N 8' on page 2); Item 62 not printed. Chart 1 is referenced on page 3 but page 6 is blank. No I/A/P/S urgency codes in the remarks."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "1. Abutments\n3. Pile Bents\n2. Piers or Bents\nDive Cur\nOVERHEAD SIGNS\n(Attached to bridge)\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\n16.\nDEFDECK SUPERSTRUCTURE SUBSTRUCTURE\n1.\n2.\n3.\n4.\na.\nb.\nc.\nd.\ne.\nf.\ng.\n6.\n7.\n8.\n5.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\nYear Painted\nCOLLISION DAMAGE: Please explain\nLOAD DEFLECTION: Please explain\nLOAD VIBRATION: Please explain\nCURB REVEAL\nITEM 58\n(In millimeters)\nAPPROACHES DEF\nDEF\n(Y/N)\na.\nb.\nc.\na.\nb.\nc.\nAny Cracks:\n(Y/N)\n(Y/N)\nCOLLISION DAMAGE:\nUNDERMINING (Y/N) If YES please explain\nSCOUR: Please explain\nI-60 (Dive Report):\nAny Fracture Critical Member:\n93B-U/W (DIVE)  Insp\na.\nb.\nc.\nd.\ne.\nf.\ng.\nDEF DEF\nX=UNKNOWN N=NOT APPLICABLE H=HIDDEN/INACCESSIBLE R=REMOVED\nITEM 59 ITEM 60\nRTN(1)7-96\nh.\ni.\nj.\nk.\na.\nb.\nc.\nd.\ne.\nf.\ng.\nh.\ni.\na.\nb.\nc.\nd.\ne.\nI-60 (This Report):\nl.\nm.\nj.\nk.\nd.\nSTRUCTURES INSPECTION FIELD REPORT2-DIST B.I.N. BR. DEPT. NO.\nCITY/TOWN 8.-STRUCTURE NO. 41-STATUS 90-ROUTINE INSP. DATE\nMEMORIAL NAME/LOCAL NAME 27-YR BUILT 106-YR REBUILT YR REHAB'D (NON 106)\n06-FEATURES INTERSECTED 26-FUNCTIONAL CLASS\n43-STRUCTURE TYPE 22-OWNER 21-MAINTAINER\nWEATHER TEMP. (air)\nTEAM LEADER\n07-FACILITY CARRIED\nTEAM MEMBERS107-DECK TYPE\n1PAGE OF\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\nDIST. BRIDGE INSPECTION ENGINEER\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION\nROUTINE INSPECTION01 C6V\n8\nA-13-028\n11-Kilo. POINT\nASHFIELD A13028-C6V-MUN-NBI 000.000 A:OPEN JUL 8, 2025\nM. P.E. McCabe\nRural Local\nR. Mancari\n107 : Concrete Frame Town Agency Town Agency\n2 : Concrete Precast Panels E. GEMINDER\n8 8 8\nWearing Surface 7 - Stringers N - 8\nDeck Condition 8 - Floorbeams N - Pedestals N N -\nBridge Seats N N -\nStay in Place Forms N - Floor System Bracing N - Backwalls N N -\nCurbs 8 - Girders or Beams N - Breastwalls N 8 -\nN 8 -\nN - Trusses - General N - Wingwalls Median N 8 -N Slope Paving/Rip-Rap -N - Upper Chords Sidewalks Pointing N N -\nLower Chords N - N H -\nParapets N -\nFootings\nWeb Members N - Piles N N -\nRailing 8 - Scour N 8 -\nLateral Bracing N -\nN - Settlement N 8 -Anti Missile Fence Sway Bracings N - N N -\nDrainage System N - Portals N - N N -\nLighting Standards N - N End Posts N -\nN - N N -Utilities Pin & Hangers N Pedestals - Caps N N -\nDeck Joints N - Conn Plt's, Gussets & Angles N - Columns N N -\nCover Plates N N NN - - Stems/Webs/Pierwalls - Pointing N N -\nN - Bearing Devices N - Footing N N -\nDiaphragms/Cross Frames N - Piles N N -N -\nN N NRivets & Bolts - Scour - Settlement N NN S - Welds N - N N -\n200 180 Member Alignment N - N N -\nPaint/Coating N N-\nN N -Concrete Frame 8 Pile Caps -\nAppr. Pavement Condition 7 - Piles N N -\nDiagonal Bracing N N -\nAppr. Roadway Settlement 8 - Horizontal Bracing N N -\nAppr. Sidewalk Settlement N - Fasteners N N -\nXN - N\nN X\nX\nX\nCondition of Welds N - X\nCondition of Bolts N - N N 8\nCondition of Signs N - N 00/00/0000\nHWY   WATSON RD 2021 0000 0000\nWATER SWIFT RIVER\nCloudy 24\u00b0C\nN",
+  "2": "RATING If YES please give priority:\nHIGH ( MEDIUM ( LOW  ( )))\nCLEARANCE POSTING\nOut of service - beyond corrective action.\nITEM 61 (This Report):\nDEFECTS\nExcellent condition.\nNo problem noted.\nSome minor problems.\nMajor deterioration or section loss present in critical structural components or obvious vertical or horizontal movement affecting structure stablility.\nBridge is closed to traffic but corrective action may put it back in light service.\nStructural elements show some minor deterioration.\nAll primary structural elements are sound but may have minor section loss, cracking, spalling or scour.\nAdvanced section loss, deterioration, spalling or scour.\nLoss of section, deterioration, spalling or scour have seriously affected primary structural components.  Local failures are possible. Fatigue cracks\nin steel or shear cracks in concrete may be present.\nAdvanced deterioration of primary structural elements. Fatigue cracks in steel or shear cracks in concrete may be present or scour may have\nremoved substructure support. Unless closely monitored it may be necessary to close the bridge until corrective action is taken.\nREASON:\nRecommend for Rating or Rerating (Y/N):\nDate:\nRating Report (Y/N):\nCHANNEL &\nCHANNEL PROTECTION\nRTB(2)04-07\nACCESSIBILITY\nLift Bucket\nLadder\nBoat\nWaders\nInspector 50\nRigging\nStaging\nTraffic Control\nRR Flagger\nPolice\nOther:\n(Y/N/P)\nDEF\nITEM 36 TRAFFIC SAFETY\n36 COND\nA. Bridge Railing\nB. Transitions\nC. Approach Guardrail\nD. Approach Guardrail Ends\nITEM 61\nWEIGHT POSTING Not Applicable\nActual Posting\nRecommended Posting\nWaived Date:\nSigns In Place\nEJDMT Date:\n(Y=Yes,N=No,\nNR=NotRequired)\nLegibility/\nVisibility\nAt  bridge Other Advance\nSTREAM FLOW VELOCITY:\nITEM 61 (Dive Report):\n93b-U/W INSP. DATE:\nPLANS (Y/N):\nTOTAL HOURS\nSigns In Place\nLegibility/\nVisibility\nNot\nActual Field Measurement\nPosted Clearance\ninft\nList of field tests performed:\nS= Severe/Major Deficiency -\nC-S= Critical Structural Deficiency -\nM= Minor Deficiency -\nCATEGORIES OF DEFICIENCIES:\nURGENCY OF REPAIR:\nDEFICIENCY:\nI = Immediate-\nA = ASAP-\nP = Prioritize-\nAt  bridge Advance\n(For Items 58, 59, 60 and 61)\nDive Cur DEF\nDeficiencies which are more extensive in nature and need more planning and effort to repair. Examples include but are not limited to: Moderate to major deterioration in concrete, Exposed and\ncorroded rebars, Considerable settlement, Considerable scouring or undermining, Moderate to extensive corrosion to structural steel with measurable loss of section, etc.\nDeficiencies which are minor in nature, generally do not impact the structural integrity of the bridge and could easily be repaired. Examples include but are not limited to: Spalled concrete, Minor pot\nholes, Minor corrosion of steel, Minor scouring, Clogged drainage, etc.\nA defect in a structure that requires corrective action.\n [Shall be prioritized by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) and repairs made when funds and/or manpower is available].\n [Action/Repair should be initiated by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) upon receipt of the Inspection Report].\nA deficiency in a structural element of a bridge that poses an extreme unsafe condition due to the failure or imminent failure of the element which will affect the structural integrity\nof the bridge.\nC-H= Critical Hazard Deficiency - A deficiency in a component or element of a bridge that poses an extreme hazard or unsafe condition to the public, but does not impair the structural integrity of the bridge. Examples include but are not limited to: Loose concrete hanging down over traffic or pedestrians, A hole in a sidewalk that may cause injuries to pedestrians, Missing section of bridge railing,\netc.\n [Inspector(s) immediately contact District Bridge Inspection Engineer (DBIE) to report the Deficiency and to receive further instruction from him/her].\nmeterinft\nSERIOUS\nCRITICAL\n\"IMMINENT\" FAILURE\nFAILED\nNOT APPLICABLE\nCODE CONDITION\nG\nG\nG\nF\nF\nP\nP\nC\nC\nN\n9\n8\n7\n6\n5\n4\n3\n2\n1\n0\nEXCELLENT\nVERY GOOD\nGOOD\nSATISFACTORY\nFAIR\nPOOR\nNeeded Used\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\n(Y=Yes,N=No,\nNR=Not Required)\n2PAGE OF\nDEFICIENCY REPORTING GUIDE\nInspection data at time of existing rating\nI 58: I 59: I 60: Date :\n(V.C.R.)\nTAPE#:\n(Y/N):\n1.\n2.\n3.\n5.\n6.\n7.\n8.\n4.\nCONDITION RATING GUIDE\nTidal ( High ( Moderate ( Low ( None ( )))))\n3S2 SingleH 3\n8\n8 - N N\n7 - N N\n7 - N N\nN 8 - 7 - Y Y\nN 8 - X N N\nN 8 - N N\nN NN 8 -\nN N\nN N - N N\nN 8 - N N\nN 8 -\nN N -\nY\nX\nN\nX\nN N\n- - -\n1\n1\n1\n0\nN N N N\nN N N N\n00/00/0000 00/00/0000\n12\n0 0\n0 0\nN 8\n00/00/0000\n00/00/0000\n8\nE W E W\nN S N S\nN S\nC6V A13028-C6V-MUN-NBIASHFIELD JUL 8, 2025A-13-028\n00/00/0000\nChannel Scour\nFender System\nAggradation\nRip-Rap/Slope Protection\nUtilities\nVegetation\nDebris\nEmbankment Erosion",
+  "3": "PAGE\nREM.(2)7-96\nREMARKS\nC6V A13028-C6V-MUN-NBI\n3 8\nASHFIELD JUL 8, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-028\nBRIDGE ORIENTATION\nWatson Road travels east and west.  Swift River flows from north to south.  This structure consists of seven\nprecast concrete rigid frame sections supporting fill with an asphalt wearing surface. The sections are\nnumbered from south to north, downstream to upstream, in accordance with the 2015 Bridge Inspection\nHandbook. See Sketch 1 and Photos 1 & 2.\nITEM 58 - DECK\nItem 58.1 - Wearing Surface\nAlong the curb lines there is moderate debris with light vegetation growing.\nItem 58.2 - Deck Condition\nRefer to Item 59.15 - Concrete Frame.\nItem 58.8 - Railing\nIn the north and south rail base fascias, there is light hairline mapcracking.\nAPPROACHES\nApproaches a - Appr. Pavement Condition\n Starting in the west approach, there is a deep plow scrape along the centerline, 35' long x 3\" wide x 1\" deep.\nSee Photo 1.\nITEM 59 - SUPERSTRUCTURE\nItem 59.15 - Concrete Frame\nAll section joints, at the walls, have evidence of leakage with light efflorescence.\nAll plastic void plugs are still in place. See Photo 2.\nITEM 60 - SUBSTRUCTURE\nItem 60.1 - Abutments\nItem 60.1.d - Breastwalls\nIn all sections, there is evidence of leakage.\nItem 60.1.h - Footings\nThe footings are hidden by design.\nITEM 61 - CHANNEL AND CHANNEL PROTECTION\nItem 61.1 - Channel Scour\nFor channel profile readings, refer to Chart 1.\nItem 61.3 - Debris\nIn the upstream channel, there are several downed trees.",
+  "4": "PAGE\nREM.(2)7-96\nREMARKS\nC6V A13028-C6V-MUN-NBI\n4 8\nASHFIELD JUL 8, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-028\nTRAFFIC SAFETY\nItem 36a - Bridge Railing\nThe bridge railings consist of single steel thrie beam panels mounted on steel I-posts bolted to the concrete\nrail base.  Refer to Item 58.8 - Railing.\nItem 36b - Transitions\nThe transitions consist of nested steel thrie beam panels mounted on steel posts with plastic blockouts,\nspaced at 3'.\nIn the southeast and southwest transitions there is one broken/cracked blockout and minor collision damage\nto the panels.\nItem 36c - Approach Guardrail\nThe approach guardrail consists of nested steel thrie beam panels mounted on steel posts with plastic\nblockouts, spaced at 6'.\nIn both south approaches, there are several broken blockouts. See Photo 3.\nItem 36d - Approach Guardrail Ends\nAll approach guardrails have steel terminal ends not swept away from traffic.\nIn the southwest steel terminal end, there is minor collision damage. See Photo 4.\nSketch / Chart / Photo Log\nSketch 1 : Framing plan.\nChart 1 : Channel profile readings\nPhoto 1 : General topside, looking east.  Note scrape in roadway.\nPhoto 2 : General underside, looking south.  Note the void plugs left in place.\nPhoto 3 : Southwest approach with broken blockouts.\nPhoto 4 : Southwest terminal end with collision damage.",
+  "5": "REM.(2)7-96\nSKETCHES\nFraming plan.Sketch 1:\nJUL 8, 2025ASHFIELD C6V A13028-C6V-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF5 8\nA-13-028",
+  "6": "",
+  "7": "REM.(2)7-96\nGeneral topside, looking east.  Note scrape in roadway.\nGeneral underside, looking south.  Note the void plugs left in place.\nJUL 8, 2025ASHFIELD A-13-028\nPhoto 2:\nC6V A13028-C6V-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 7 8OF\nPhoto 1:",
+  "8": "REM.(2)7-96\nSouthwest approach with broken blockouts.\nSouthwest terminal end with collision damage.\nJUL 8, 2025ASHFIELD A-13-028\nPhoto 4:\nC6V A13028-C6V-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 8 8OF\nPhoto 3:"
+ }
+}

@@ -18,7 +18,7 @@
   },
 
   "temperature": 0,
-  "timeout_seconds": 180,
+  "timeout_seconds": 480,
   "max_retries": 4,
   "use_json_schema": true
 }

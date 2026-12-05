@@ -1,0 +1,209 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/C-20-004_0F1_Conway_routine_2025-02-07.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "369be326e7023e6e9d5d22bad62992b25934105fd536c9c67ef84c77b630fd57",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:04:08+00:00",
+ "usage": {
+  "prompt_tokens": 3971,
+  "completion_tokens": 1060,
+  "total_tokens": 9055,
+  "prompt_tokens_details": {
+   "text_tokens": 3971,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4024,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 347980000
+ },
+ "est_cost_usd": 0.0143,
+ "result": {
+  "bridge": {
+   "bdept": "C-20-004",
+   "bin": "0F1",
+   "structure_number": "C200040F1MUNNBI",
+   "town": "CONWAY",
+   "facility_carried": "HWY N POLAND RD"
+  },
+  "inspection": {
+   "date": "2025-02-07",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "2",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 2 CRITICAL"
+   },
+   "substructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 5 FAIR"
+   },
+   "channel": {
+    "value": "4",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 4 POOR"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "5 EA",
+    "severity": "critical",
+    "urgency": "immediate",
+    "quote": "2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 5 EA Critical Immediate",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "37 EA",
+    "severity": "critical",
+    "urgency": "immediate",
+    "quote": "3 SUPER / Beams/girders Section loss on bottom flanges near bearings 37 EA Critical Immediate",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "quantity": "25 EA",
+    "severity": "critical",
+    "urgency": "immediate",
+    "quote": "4 SUPER / Bearings Bearings frozen and tipped; masonry plate corroded 25 EA Critical Immediate",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "quantity": "370 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "7 CHANNEL / Channel Bank erosion near abutment 370 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "quantity": "21 EA",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "8 CHANNEL / Channel Debris accumulation at upstream face 21 EA Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "quantity": "547 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "9 CHANNEL / Scour Undermining at abutment footing 547 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "quantity": "65 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "5 SUB / Wingwalls Wingwall rotation and open joint 65 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "485 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "6 SUB / Piers Pier cap spalling with exposed rebar 485 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "241 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Wearing surface Potholes and delaminated patches 241 SF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Immediate: address diaphragms - Diaphragm connections with rusted-through bolts",
+    "urgency": "immediate",
+    "page": 2
+   },
+   {
+    "text": "Immediate: address beams/girders - Section loss on bottom flanges near bearings",
+    "urgency": "immediate",
+    "page": 2
+   },
+   {
+    "text": "Immediate: address bearings - Bearings frozen and tipped; masonry plate corroded",
+    "urgency": "immediate",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address channel - Bank erosion near abutment",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address channel - Debris accumulation at upstream face",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address scour - Undermining at abutment footing",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 12 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states synthetic/simulated report; identity and NBI ratings stated as real, findings and narrative as synthetic. Photos and sketches not included. Facility carried spacing in source is column-aligned (HWY N POLAND RD)."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nC-20-004 0F1 CONWAY C200040F1MUNNBI FEB 07, 2025 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   N POLAND RD WATER POLAND BROOK 1940 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nTown or Township Highway Agency 776 6 8 E 4\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nK. Byrne M. Lindqvist Northgate Bridge Engineers (fictional) Overcast 71 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 6 SATISFACTORY\n59 SUPERSTRUCTURE 2 CRITICAL\n60 SUBSTRUCTURE 5 FAIR\n61 CHANNEL & CHANNEL PROTECTION 4 POOR\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Wearing surface Potholes and delaminated patches 241 SF Minor Schedule\n2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 5 EA Critical Immediate\n3 SUPER / Beams/girders Section loss on bottom flanges near bearings 37 EA Critical Immediate\n4 SUPER / Bearings Bearings frozen and tipped; masonry plate corroded 25 EA Critical Immediate\n5 SUB / Wingwalls Wingwall rotation and open joint 65 LF Moderate Prioritize\n6 SUB / Piers Pier cap spalling with exposed rebar 485 SF Moderate Prioritize\n7 CHANNEL / Channel Bank erosion near abutment 370 LF Severe ASAP\n8 CHANNEL / Channel Debris accumulation at upstream face 21 EA Severe ASAP\n9 CHANNEL / Scour Undermining at abutment footing 547 LF Severe ASAP\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in satisfactory condition.\nWearing surface: Potholes and delaminated patches (approximately 241 SF).\nSUPERSTRUCTURE: Overall the superstructure is in critical condition. Diaphragms: Diaphragm connections with rusted-through\nbolts (approximately 5 EA). Beams/girders: Section loss on bottom flanges near bearings (approximately 37 EA). Bearings: Bearings\nfrozen and tipped; masonry plate corroded (approximately 25 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in fair condition.\nWingwalls: Wingwall rotation and open joint (approximately 65 LF). Piers: Pier cap spalling with exposed rebar (approximately 485\nSF).\nCHANNEL: Overall the channel is in poor condition. Channel: Bank erosion near abutment (approximately 370 LF). Channel: Debris\naccumulation at upstream face (approximately 21 EA). Scour: Undermining at abutment footing (approximately 547 LF).\nRECOMMENDATIONS\n\u007f Immediate: address diaphragms - Diaphragm connections with rusted-through bolts\n\u007f Immediate: address beams/girders - Section loss on bottom flanges near bearings\n\u007f Immediate: address bearings - Bearings frozen and tipped; masonry plate corroded\n\u007f ASAP: address channel - Bank erosion near abutment\n\u007f ASAP: address channel - Debris accumulation at upstream face\n\u007f ASAP: address scour - Undermining at abutment footing\n\u007f Continue inspections at the current frequency of 12 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy n poland rd looking west.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Wearing surface: Potholes and delaminated patches\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Beams/girders: Section loss on bottom flanges near bearings",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Bearings: Bearings frozen and tipped; masonry plate corroded\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Wingwalls: Wingwall rotation and open joint\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Piers: Pier cap spalling with exposed rebar",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by K. Byrne for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

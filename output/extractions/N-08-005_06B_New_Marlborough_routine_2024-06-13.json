@@ -1,0 +1,184 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/N-08-005_06B_New_Marlborough_routine_2024-06-13.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "8131b5f08cf51a9af0f6337ad9883a0a91267cc9633c6073dc16180e3d16d98b",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:03:27+00:00",
+ "usage": {
+  "prompt_tokens": 3937,
+  "completion_tokens": 939,
+  "total_tokens": 7332,
+  "prompt_tokens_details": {
+   "text_tokens": 3937,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2456,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 265160000
+ },
+ "est_cost_usd": 0.01351,
+ "result": {
+  "bridge": {
+   "bdept": "N-08-005",
+   "bin": "06B",
+   "structure_number": "N0800506BMUNNBI",
+   "town": "NEW MARLBOROUGH",
+   "facility_carried": "HWY CAMPBEL FALL"
+  },
+  "inspection": {
+   "date": "2024-06-13",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "5",
+    "page": 1,
+    "quote": "58 DECK 5 FAIR"
+   },
+   "superstructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 4 POOR"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "5",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 5 FAIR"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "324 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 324 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "24 EA",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "4 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 24 EA Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "quantity": "24 EA",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "5 SUPER / Bearings Bearings frozen and tipped; masonry plate corroded 24 EA Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "quantity": "202 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "8 CHANNEL / Scour Undermining at abutment footing 202 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "348 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "1 DECK / Wearing surface Potholes and delaminated patches 348 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "quantity": "219 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "2 DECK / Deck Map cracking and efflorescence on underside 219 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "quantity": "25 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "7 CHANNEL / Channel Debris accumulation at upstream face 25 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "255 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "6 SUB / Abutments Vertical cracks with efflorescence at abutment stem 255 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address diaphragms - Diaphragm connections with rusted-through bolts",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address bearings - Bearings frozen and tipped; masonry plate corroded",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 12 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Facility carried printed as HWY CAMPBEL FALL."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nN-08-005 06B NEW MARLBOROUGH N0800506BMUNNBI JUN 13, 2024 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   CAMPBEL FALL WATER WHITING RIVER 1939 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nTown or Township Highway Agency 129 6 3 P 4\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nJ. Okafor, P.E. S. Nakamura Northgate Bridge Engineers (fictional) Clear 32 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 5 FAIR\n59 SUPERSTRUCTURE 4 POOR\n60 SUBSTRUCTURE 6 SATISFACTORY\n61 CHANNEL & CHANNEL PROTECTION 5 FAIR\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Wearing surface Potholes and delaminated patches 348 SF Moderate Prioritize\n2 DECK / Deck Map cracking and efflorescence on underside 219 SF Moderate Prioritize\n3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 324 LF Severe ASAP\n4 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 24 EA Severe ASAP\n5 SUPER / Bearings Bearings frozen and tipped; masonry plate corroded 24 EA Severe ASAP\n6 SUB / Abutments Vertical cracks with efflorescence at abutment stem 255 LF Minor Schedule\n7 CHANNEL / Channel Debris accumulation at upstream face 25 EA Moderate Prioritize\n8 CHANNEL / Scour Undermining at abutment footing 202 LF Moderate Prioritize\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in fair condition. Wearing\nsurface: Potholes and delaminated patches (approximately 348 SF). Deck: Map cracking and efflorescence on underside\n(approximately 219 SF).\nSUPERSTRUCTURE: Overall the superstructure is in poor condition. Beams/girders: Paint system failed; active corrosion at fascia\nbeams (approximately 324 LF). Diaphragms: Diaphragm connections with rusted-through bolts (approximately 24 EA). Bearings:\nBearings frozen and tipped; masonry plate corroded (approximately 24 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in satisfactory\ncondition. Abutments: Vertical cracks with efflorescence at abutment stem (approximately 255 LF).\nCHANNEL: Overall the channel is in fair condition. Channel: Debris accumulation at upstream face (approximately 25 EA). Scour:\nUndermining at abutment footing (approximately 202 LF).\nRECOMMENDATIONS\n\u007f ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams\n\u007f ASAP: address diaphragms - Diaphragm connections with rusted-through bolts\n\u007f ASAP: address bearings - Bearings frozen and tipped; masonry plate corroded\n\u007f Continue inspections at the current frequency of 12 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy campbel fall looking north.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Wearing surface: Potholes and delaminated patches\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Deck: Map cracking and efflorescence on underside\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Beams/girders: Paint system failed; active corrosion at fascia beams",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Bearings: Bearings frozen and tipped; masonry plate corroded\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Abutments: Vertical cracks with efflorescence at abutment stem",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by J. Okafor, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

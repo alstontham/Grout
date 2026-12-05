@@ -1,0 +1,154 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-129_4VM_Boston_routine_2020-04-18.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "d8a61cd83929001d0e3c8c66b3d863d57f80ab888c06457c68480bac1077b3ef",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:47:43+00:00",
+ "usage": {
+  "prompt_tokens": 3802,
+  "completion_tokens": 745,
+  "total_tokens": 6075,
+  "prompt_tokens_details": {
+   "text_tokens": 3802,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 3712
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1528,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 156740000
+ },
+ "est_cost_usd": 0.01207,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-129",
+   "bin": "4VM",
+   "structure_number": "B161294VMMBTNBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY DORCHSTR AVE COMB"
+  },
+  "inspection": {
+   "date": "2020-04-18",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "3",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 3 SERIOUS"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "11 EA",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 11 EA Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "11 EA",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "3 SUPER / Beams/girders Section loss on bottom flanges near bearings 11 EA Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "86 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "4 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 86 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "quantity": "154 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Railing Railing posts loose; section collision-damaged 154 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "195 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "5 SUB / Abutments Spalled bridge seat; bearing area reduced 195 SF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "ASAP: address diaphragms - Diaphragm connections with rusted-through bolts",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address beams/girders - Section loss on bottom flanges near bearings",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 6 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-129 4VM BOSTON B161294VMMBTNBI APR 18, 2020 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   DORCHSTR AVE COMB  MBTA & RED LN 1924 1975 Prestressed concrete Box beam or girders\n- multiple\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nOther State Agencies 11800 8 2 K N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nS. Nakamura J. Okafor, P.E. MassDOT District inspection team (simulated) Clear 76 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 6 SATISFACTORY\n59 SUPERSTRUCTURE 3 SERIOUS\n60 SUBSTRUCTURE 6 SATISFACTORY\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Railing Railing posts loose; section collision-damaged 154 LF Minor Schedule\n2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 11 EA Severe ASAP\n3 SUPER / Beams/girders Section loss on bottom flanges near bearings 11 EA Severe ASAP\n4 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 86 LF Severe ASAP\n5 SUB / Abutments Spalled bridge seat; bearing area reduced 195 SF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in satisfactory condition.\nRailing: Railing posts loose; section collision-damaged (approximately 154 LF).\nSUPERSTRUCTURE: Overall the superstructure is in serious condition. Diaphragms: Diaphragm connections with rusted-through\nbolts (approximately 11 EA). Beams/girders: Section loss on bottom flanges near bearings (approximately 11 EA). Beams/girders:\nPaint system failed; active corrosion at fascia beams (approximately 86 LF).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in satisfactory\ncondition. Abutments: Spalled bridge seat; bearing area reduced (approximately 195 SF).\nRECOMMENDATIONS\n\u007f ASAP: address diaphragms - Diaphragm connections with rusted-through bolts\n\u007f ASAP: address beams/girders - Section loss on bottom flanges near bearings\n\u007f ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams\n\u007f Continue inspections at the current frequency of 6 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy dorchstr ave looking north.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Railing: Railing posts loose; section collision-damaged\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Beams/girders: Section loss on bottom flanges near bearings",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Beams/girders: Paint system failed; active corrosion at fascia beams\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Abutments: Spalled bridge seat; bearing area reduced",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by S. Nakamura for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

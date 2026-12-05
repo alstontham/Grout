@@ -1,0 +1,209 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-365_4FD_Boston_routine_2023-06-20.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "afab6795717260983dcf786e33816bcfd8b3d78c54b8a0ed87395911b4da3748",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:03:18+00:00",
+ "usage": {
+  "prompt_tokens": 4002,
+  "completion_tokens": 1091,
+  "total_tokens": 8571,
+  "prompt_tokens_details": {
+   "text_tokens": 4002,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3478,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 317700000
+ },
+ "est_cost_usd": 0.01455,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-365",
+   "bin": "4FD",
+   "structure_number": "B163654FDDOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY COMM AV OFRP"
+  },
+  "inspection": {
+   "date": "2023-06-20",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "4",
+    "page": 1,
+    "quote": "58 DECK 4 POOR"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 4 POOR"
+   },
+   "channel": {
+    "value": "6",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 6 SATISFACTORY"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "quantity": "122 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "1 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 122 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "435 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "2 DECK / Wearing surface Potholes and delaminated patches 435 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "quantity": "120 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "3 DECK / Deck Map cracking and efflorescence on underside 120 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "492 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "6 SUB / Piers Pier cap spalling with exposed rebar 492 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "392 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "7 SUB / Abutments Vertical cracks with efflorescence at abutment stem 392 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "489 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "8 SUB / Abutments Spalled bridge seat; bearing area reduced 489 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "39 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "4 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 39 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "23 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "5 SUPER / Beams/girders Section loss on bottom flanges near bearings 23 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "quantity": "558 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "9 CHANNEL / Channel Bank erosion near abutment 558 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address wearing surface - Potholes and delaminated patches",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address deck - Map cracking and efflorescence on underside",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address piers - Pier cap spalling with exposed rebar",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 12 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED hackathon report; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Prioritize/Schedule items appear in the deficiency table but not in the recommendations list."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-365 4FD BOSTON B163654FDDOTNBI JUN 20, 2023 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   COMM AV OFRP WATER MUDDY RIVER 1965 - Steel Girder and floorbeam system\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 7300 4 0 A 5\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nD. Ferreira R. Thibodeau, P.E. Pioneer Valley Structures LLC (fictional) Overcast 80 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 4 POOR\n59 SUPERSTRUCTURE 5 FAIR\n60 SUBSTRUCTURE 4 POOR\n61 CHANNEL & CHANNEL PROTECTION 6 SATISFACTORY\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 122 LF Severe ASAP\n2 DECK / Wearing surface Potholes and delaminated patches 435 SF Severe ASAP\n3 DECK / Deck Map cracking and efflorescence on underside 120 SF Severe ASAP\n4 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 39 EA Moderate Prioritize\n5 SUPER / Beams/girders Section loss on bottom flanges near bearings 23 EA Moderate Prioritize\n6 SUB / Piers Pier cap spalling with exposed rebar 492 SF Severe ASAP\n7 SUB / Abutments Vertical cracks with efflorescence at abutment stem 392 LF Severe ASAP\n8 SUB / Abutments Spalled bridge seat; bearing area reduced 489 SF Severe ASAP\n9 CHANNEL / Channel Bank erosion near abutment 558 LF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in poor condition. Joints: Joint\nseal torn; debris-filled; leaking onto bearings (approximately 122 LF). Wearing surface: Potholes and delaminated patches\n(approximately 435 SF). Deck: Map cracking and efflorescence on underside (approximately 120 SF).\nSUPERSTRUCTURE: Overall the superstructure is in fair condition. Diaphragms: Diaphragm connections with rusted-through bolts\n(approximately 39 EA). Beams/girders: Section loss on bottom flanges near bearings (approximately 23 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in poor\ncondition. Piers: Pier cap spalling with exposed rebar (approximately 492 SF). Abutments: Vertical cracks with efflorescence at\nabutment stem (approximately 392 LF). Abutments: Spalled bridge seat; bearing area reduced (approximately 489 SF).\nCHANNEL: Overall the channel is in satisfactory condition. Channel: Bank erosion near abutment (approximately 558 LF).\nRECOMMENDATIONS\n\u007f ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings\n\u007f ASAP: address wearing surface - Potholes and delaminated patches\n\u007f ASAP: address deck - Map cracking and efflorescence on underside\n\u007f ASAP: address piers - Pier cap spalling with exposed rebar\n\u007f ASAP: address abutments - Vertical cracks with efflorescence at abutment stem\n\u007f ASAP: address abutments - Spalled bridge seat; bearing area reduced\n\u007f Continue inspections at the current frequency of 12 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy comm av ofrp looking east.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Joints: Joint seal torn; debris-filled; leaking onto bearings\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Wearing surface: Potholes and delaminated patches\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Deck: Map cracking and efflorescence on underside",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Beams/girders: Section loss on bottom flanges near bearings\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Piers: Pier cap spalling with exposed rebar",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by D. Ferreira for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

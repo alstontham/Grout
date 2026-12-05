@@ -1,0 +1,108 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports_prior/W-09-009_BU0_Washington_routine_2021-11-27.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "744ff5b6305e329f6e3caaaecd4ca3c44758629192b16fcaff2a819efaf5f4dc",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:04:49+00:00",
+ "usage": {
+  "prompt_tokens": 3376,
+  "completion_tokens": 418,
+  "total_tokens": 5074,
+  "prompt_tokens_details": {
+   "text_tokens": 3376,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1280,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 132920000
+ },
+ "est_cost_usd": 0.00926,
+ "result": {
+  "bridge": {
+   "bdept": "W-09-009",
+   "bin": "BU0",
+   "structure_number": "W09009BU0MUNNBI",
+   "town": "WASHINGTON",
+   "facility_carried": "HWY FROST RD"
+  },
+  "inspection": {
+   "date": "2021-11-27",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "N",
+    "page": 1,
+    "quote": "58 DECK N NOT APPLICABLE"
+   },
+   "superstructure": {
+    "value": "N",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE N NOT APPLICABLE"
+   },
+   "substructure": {
+    "value": "N",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE N NOT APPLICABLE"
+   },
+   "channel": {
+    "value": "7",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 7 GOOD"
+   },
+   "culvert": {
+    "value": "6",
+    "page": 1,
+    "quote": "62 CULVERT 6 SATISFACTORY"
+   }
+  },
+  "findings": [
+   {
+    "component": "channel",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "quantity": "362 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 CHANNEL / Scour Undermining at abutment footing 362 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "culvert",
+    "element": "Culvert barrel",
+    "description": "Invert section loss and perforations",
+    "quantity": "444 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "2 CULVERT / Culvert barrel Invert section loss and perforations 444 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Recommendation has no urgency code."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nW-09-009 BU0 WASHINGTON W09009BU0MUNNBI NOV 27, 2021 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   FROST RD WATER DEPOT BROOK 2017 - Steel Culvert\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nTown or Township Highway Agency 258 2 6 A 8\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nD. Ferreira K. Byrne Pioneer Valley Structures LLC (fictional) Sunny 56 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK N NOT APPLICABLE\n59 SUPERSTRUCTURE N NOT APPLICABLE\n60 SUBSTRUCTURE N NOT APPLICABLE\n61 CHANNEL & CHANNEL PROTECTION 7 GOOD\n62 CULVERT 6 SATISFACTORY\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 CHANNEL / Scour Undermining at abutment footing 362 LF Minor Schedule\n2 CULVERT / Culvert barrel Invert section loss and perforations 444 LF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nCHANNEL: Overall the channel is in good condition. Scour: Undermining at abutment footing (approximately 362 LF).\nCULVERT: Overall the culvert is in satisfactory condition. Culvert barrel: Invert section loss and perforations (approximately 444 LF).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy frost rd looking west.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Scour: Undermining at abutment footing\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Culvert barrel: Invert section loss and perforations",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by D. Ferreira for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

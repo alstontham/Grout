@@ -1,0 +1,139 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/S-03-002_02B_Sandisfield_routine_2024-10-11.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "b5c0fe4587e9e28e08eca1b2c88c715dd7c0573ff74ef950db480b35c8b8f0f3",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:47:58+00:00",
+ "usage": {
+  "prompt_tokens": 3737,
+  "completion_tokens": 616,
+  "total_tokens": 6605,
+  "prompt_tokens_details": {
+   "text_tokens": 3737,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2252,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 210340000
+ },
+ "est_cost_usd": 0.01117,
+ "result": {
+  "bridge": {
+   "bdept": "S-03-002",
+   "bin": "02B",
+   "structure_number": "S0300202BMUNNBI",
+   "town": "SANDISFIELD",
+   "facility_carried": "ST 57 SANDISFLD RD"
+  },
+  "inspection": {
+   "date": "2024-10-11",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "7",
+    "page": 1,
+    "quote": "58 DECK 7 GOOD"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "6",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 6 SATISFACTORY"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "24 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Diaphragm connections with rusted-through bolts 24 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "368 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Paint system failed; active corrosion at fascia beams 368 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "quantity": "104 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Joint seal torn; debris-filled; leaking onto bearings 104 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "481 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Pier cap spalling with exposed rebar 481 SF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "quantity": "531 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Bank erosion near abutment 531 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Page 2 quantities match page 1 but say 'approximately'."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nS-03-002 02B SANDISFIELD S0300202BMUNNBI OCT 11, 2024 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nST 57 SANDISFLD RD WATER CLAM RIVER 1938 1993 Steel Truss - thru\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nTown or Township Highway Agency 1034 6 2 A 8\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nA. Castellanos, P.E. D. Ferreira Northgate Bridge Engineers (fictional) Light rain 33 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 7 GOOD\n59 SUPERSTRUCTURE 5 FAIR\n60 SUBSTRUCTURE 6 SATISFACTORY\n61 CHANNEL & CHANNEL PROTECTION 6 SATISFACTORY\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 104 LF Minor Schedule\n2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 24 EA Moderate Prioritize\n3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 368 LF Moderate Prioritize\n4 SUB / Piers Pier cap spalling with exposed rebar 481 SF Minor Schedule\n5 CHANNEL / Channel Bank erosion near abutment 531 LF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in good condition. Joints: Joint\nseal torn; debris-filled; leaking onto bearings (approximately 104 LF).\nSUPERSTRUCTURE: Overall the superstructure is in fair condition. Diaphragms: Diaphragm connections with rusted-through bolts\n(approximately 24 EA). Beams/girders: Paint system failed; active corrosion at fascia beams (approximately 368 LF).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in satisfactory\ncondition. Piers: Pier cap spalling with exposed rebar (approximately 481 SF).\nCHANNEL: Overall the channel is in satisfactory condition. Channel: Bank erosion near abutment (approximately 531 LF).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of st 57 sandisfld rd looking east.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Joints: Joint seal torn; debris-filled; leaking onto bearings\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Beams/girders: Paint system failed; active corrosion at fascia beams",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Piers: Pier cap spalling with exposed rebar\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Channel: Bank erosion near abutment",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by A. Castellanos, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_scanned/P-10-060_079_Pittsfield_routine_2025-01-18_SCANNED.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "bcb51777dd620dbab6ceeb0b0cec12d5e028f11376756b494b1c7765e26ad09f",
+ "is_scan": true,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:07:22+00:00",
+ "usage": {
+  "prompt_tokens": 7267,
+  "completion_tokens": 355,
+  "total_tokens": 17895,
+  "prompt_tokens_details": {
+   "text_tokens": 2699,
+   "audio_tokens": 0,
+   "image_tokens": 4568,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10273,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 746540000
+ },
+ "est_cost_usd": 0.01666,
+ "result": {
+  "bridge": {
+   "bdept": "P-10-060",
+   "bin": "079",
+   "structure_number": "P10060079MUNNBI",
+   "town": "PITTSFIELD",
+   "facility_carried": "HWY HUNGERFORD"
+  },
+  "inspection": {
+   "date": "2025-01-18",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "8",
+    "page": 1,
+    "quote": "58 DECK 8 VERY GOOD"
+   },
+   "superstructure": {
+    "value": "8",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 8 VERY GOOD"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "8",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 8 VERY GOOD"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "252 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Pier cap spalling with exposed rebar",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Labeled SIMULATED; footer says identity and NBI ratings are real, findings and narrative are synthetic. Photos and sketches not included. Pier cap quantity is 252 SF in the deficiency table and approximately 252 SF in remarks."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "",
+  "2": "",
+  "3": "",
+  "4": ""
+ }
+}

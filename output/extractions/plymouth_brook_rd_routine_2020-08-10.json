@@ -1,0 +1,347 @@
+{
+ "source_file": "data/bridges/docs/PUBLIC_inspection_reports/plymouth_brook_rd_routine_2020-08-10.pdf",
+ "source_label": "PUBLIC",
+ "source_sha256": "3cf710cc53cbae6f04f675689ce784a6537d5a5d94c8e4eeea9e2091ce0d27e0",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:59:29+00:00",
+ "usage": {
+  "prompt_tokens": 9688,
+  "completion_tokens": 2479,
+  "total_tokens": 12167,
+  "prompt_tokens_details": {
+   "text_tokens": 9688,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 9600
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 198500000
+ },
+ "est_cost_usd": 0.03425,
+ "result": {
+  "bridge": {
+   "bdept": "P-13-011",
+   "bin": "9KM",
+   "structure_number": "P130119KMMUNBRI",
+   "town": "PLYMOUTH",
+   "facility_carried": "HWY BROOK RD"
+  },
+  "inspection": {
+   "date": "2020-08-10",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "Deck Condition 6"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "Girders or Beams 5S-A"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "Breastwalls N6 M-P"
+   },
+   "channel": {
+    "value": "7",
+    "page": 2,
+    "quote": "N7"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 19,
+    "quote": "(62) Culverts"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Beam 1 bottom flange",
+    "description": "Heavy rust and areas of 100% section loss up to 1' long x full width.",
+    "quantity": "up to 1' long x full width",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "Beam 1 bottom flange has heavy rust and areas of 100% section loss up to 1' long x full width.",
+    "page": 4
+   },
+   {
+    "component": "substructure",
+    "element": "Northwest wingwall",
+    "description": "Northwest wingwall leaning outward up to 3\" over 2' high.",
+    "quantity": "up to 3\" over 2' high",
+    "severity": "moderate",
+    "urgency": "not_stated",
+    "quote": "The northwest wingwall is leaning outward up to 3\" over 2' high.",
+    "page": 4
+   },
+   {
+    "component": "substructure",
+    "element": "West abutment breastwall, north end",
+    "description": "Missing stones up to 10\" deep and missing mortar; portion pulled away leaving a 2\" vertical gap.",
+    "quantity": "2\" vertical gap; stones up to 10\" deep",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "This portion has pulled away and the mortar has fallen out leaving a 2\" vertical gap.",
+    "page": 4
+   },
+   {
+    "component": "substructure",
+    "element": "Northwest corner breastwall",
+    "description": "Multiple voids up to 22\" deep.",
+    "quantity": "up to 22\" deep",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "The Northwest corner has multiple voids upto 22\" deep.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "Bay 6 near east abutment",
+    "description": "Spall 4\" long x 4\" high x 1\" deep with exposed rebar.",
+    "quantity": "4\" long x 4\" high x 1\" deep",
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "Bay 6 near the east abutment has a spall 4\" long x 4\" high x 1\" deep with exposed rebar.",
+    "page": 3
+   },
+   {
+    "component": "substructure",
+    "element": "West abutment cap below Beam 4",
+    "description": "Full height diagonal crack up to 1/8\" wide.",
+    "quantity": "full height, up to 1/8\" wide",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "The reinforced concrete cap has full height diagonal crack up to 1/8\" wide.",
+    "page": 4
+   },
+   {
+    "component": "substructure",
+    "element": "East abutment cap below Beam 3",
+    "description": "Full height vertical crack up to 1/8\" wide.",
+    "quantity": "full height, up to 1/8\" wide",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "The reinforced concrete cap has a full height vertical crack up to 1/8\" wide.",
+    "page": 4
+   },
+   {
+    "component": "superstructure",
+    "element": "Beam 8 bottom flange",
+    "description": "Areas of pitting up to full length.",
+    "quantity": "up to full length",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Beam 8 bottom flange has areas of pitting up to full length.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "Beam 7 concrete encasement, south elevation, near east abutment",
+    "description": "Spall 3' long x 2\" high x 2 1/2\" deep.",
+    "quantity": "3' long x 2\" high x 2 1/2\" deep",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Beam 7 concrete encasement, south elevation, near east abutment has a spall 3' long x 2\" high x 2 1/2\" deep.",
+    "page": 3
+   },
+   {
+    "component": "deck",
+    "element": "Beam 7 concrete encasement, south elevation, near west abutment",
+    "description": "Spall 1' long x 2\" high x 2 1/2\" deep.",
+    "quantity": "1' long x 2\" high x 2 1/2\" deep",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Beam 7 concrete encasement, south elevation, near west abtment has a spall 1' long x 2\" high x 2 1/2\" deep.",
+    "page": 3
+   },
+   {
+    "component": "deck",
+    "element": "Beam 1 concrete encasement, north elevation, near west abutment",
+    "description": "Spall 4' long x 3\" high x 1/2\" deep.",
+    "quantity": "4' long x 3\" high x 1/2\" deep",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Beam 1 concrete encasement, north elevation, near the west abutment has a spall 4' long x 3\" high x 1/2\" deep.",
+    "page": 3
+   },
+   {
+    "component": "substructure",
+    "element": "Breastwalls stone masonry",
+    "description": "Voids up to 10\" deep, cracked mortar (+/-20% of total area) and missing mortar (+/-20% of total area).",
+    "quantity": "voids up to 10\" deep; +/-20% cracked and missing mortar",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "The stone masonry has voids up to 10\" deep, areas of crack mortar (+/-20% of total area) and areas of missing mortar (+/-20% of total area).",
+    "page": 4
+   },
+   {
+    "component": "substructure",
+    "element": "Abutment pointing",
+    "description": "Along the waterline there is cracked and missing mortar.",
+    "quantity": null,
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Along the waterline there is cracked and missing mortar.",
+    "page": 4
+   },
+   {
+    "component": "approach",
+    "element": "Approach roadway",
+    "description": "Northeast approach roadway and west approach roadway have settlement up to 1\" deep.",
+    "quantity": "up to 1\" deep",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "The northeast approach roadway and the west approach roadway has settlement up to 1\" deep.",
+    "page": 3
+   },
+   {
+    "component": "approach",
+    "element": "Approach pavement",
+    "description": "Bituminous wearing surface has wheel ruts; east approach has sealed and unsealed cracking; southwest has moderate vegetation encroaching toward the roadway.",
+    "quantity": null,
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "The bituminous wearing surface has wheel ruts.",
+    "page": 3
+   },
+   {
+    "component": "channel",
+    "element": "Embankment",
+    "description": "Minor areas of undercutting; southeast embankment has a paved drainage swale with minor erosion to the soil around it.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "The embankments have minor areas of undercutting.",
+    "page": 4
+   },
+   {
+    "component": "channel",
+    "element": "Channel debris",
+    "description": "Downstream and upstream channel have an accumulation of timber debris.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The downstream and upstream channel have an accumulation of timber debris.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Bituminous wearing surface has transverse hairline cracks.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "The bituminous wearing surface has transverse hairline cracks.",
+    "page": 3
+   },
+   {
+    "component": "deck",
+    "element": "Reinforced concrete deck",
+    "description": "Areas of honeycomb up to 1/4\" deep; fascias have areas of scale up to 1/4\" deep.",
+    "quantity": "up to 1/4\" deep",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "The reinforced concrete deck has areas of honeycomb up to 1/4\" deep.",
+    "page": 3
+   },
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Both rails have minor collision scrapes throughout.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Both rails have minor collisions scrapes throughout.",
+    "page": 3
+   },
+   {
+    "component": "other",
+    "element": "Steel water pipe, south side",
+    "description": "Water pipe resting on concrete, no insulation, moisture stain.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The water pipe has no insulation. The water pipe has a moisture stain.",
+    "page": 3
+   },
+   {
+    "component": "substructure",
+    "element": "Wingwalls",
+    "description": "Moderate vegetation growth.",
+    "quantity": null,
+    "severity": "moderate",
+    "urgency": "not_stated",
+    "quote": "The wingwalls have moderate vegetation growth.",
+    "page": 4
+   },
+   {
+    "component": "superstructure",
+    "element": "Steel beams",
+    "description": "Steel beams have light rust.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "The steel beams have light rust.",
+    "page": 4
+   },
+   {
+    "component": "other",
+    "element": "Approach guardrail",
+    "description": "Approach W-beam guardrails have light rust. Non-standard item.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "The approach W-beam guardrails have light rust.",
+    "page": 5
+   },
+   {
+    "component": "other",
+    "element": "Approach guardrail ends",
+    "description": "Boxing glove ends with light rust. Non-standard item.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "Approach guardrail ends are boxing glove ends with light rust.",
+    "page": 5
+   }
+  ],
+  "recommendations": [],
+  "document_is_synthetic": false,
+  "notes": "Item 58/59/60 digits taken from the field form codes (Deck Condition 6; Girders or Beams 5S-A; Breastwalls N6 M-P) and confirmed on the SI&A sheet (6/5/6/7, culvert N). Channel 7 is the Item 61 field code on page 2; the SI&A sheet also shows 7. Beam numbering was reversed from the previous inspection (south-to-north this inspection). Photo 6 caption calls the Bay 6 spall minor, while the narrative does not assign a severity letter. No separate recommendation list is in the report; urgency letters are only on the coded form. Structure number on the SI&A sheet is P130119KMMUNBRI (headers print P13011-9KM-MUN-BRI)."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "1. Abutments\n3. Pile Bents\n2. Piers or Bents\nDive Cur\nOVERHEAD SIGNS\n(Attached to bridge)\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\n16.\nDEFDECK SUPERSTRUCTURE SUBSTRUCTURE\n1. \n2. \n3.\n4.\na. \nb. \nc. \nd. \ne. \nf. \ng. \n6. \n7.\n8.\n5.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\nYear Painted\nCOLLISION DAMAGE: Please explain\nLOAD DEFLECTION: Please explain\nLOAD VIBRATION: Please explain\nCURB REVEAL\nITEM 58\n(In millimeters)\nAPPROACHES DEF\nDEF\n(Y/N)\na.\nb.\nc.\na.\nb.\nc.\nAny Cracks:\n(Y/N)\n(Y/N)\nCOLLISION DAMAGE:\nUNDERMINING (Y/N) If YES please explain\nSCOUR: Please explain\nI-60 (Dive Report):\nAny Fracture Critical Member:\n93B-U/W (DIVE)  Insp\na.\nb.\nc.\nd.\ne.\nf.\ng.\nDEF DEF\nX=UNKNOWN N=NOT APPLICABLE H=HIDDEN/INACCESSIBLE R=REMOVED\nITEM 59 ITEM 60\nRTN(1)7-96\nh.\ni.\nj.\nk.\na.\nb.\nc.\nd.\ne.\nf.\ng.\nh.\ni.\na.\nb.\nc.\nd.\ne.\nI-60 (This Report):\nl.\nm.\nj.\nk.\nd.\nSTRUCTURES INSPECTION FIELD REPORT2-DIST B.I.N. BR. DEPT. NO.\nCITY/TOWN 8.-STRUCTURE NO. 41-STATUS 90-ROUTINE INSP. DATE\nMEMORIAL NAME/LOCAL NAME 27-YR BUILT 106-YR REBUILT YR REHAB'D (NON 106)\n06-FEATURES INTERSECTED 26-FUNCTIONAL CLASS\n43-STRUCTURE TYPE 22-OWNER 21-MAINTAINER\nWEATHER TEMP. (air)\nTEAM LEADER\n07-FACILITY CARRIED\nTEAM MEMBERS107-DECK TYPE\n1PAGE OF\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\nDIST. BRIDGE INSPECTION ENGINEER\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION\nROUTINE INSPECTION05 9KM\n18\nP-13-011\n11-Kilo. POINT\nPLYMOUTH P13011-9KM-MUN-BRI 000.000 P:POSTED AUG 10, 2020\nG. Simpson\nUrban Local\nM. Marshall\n302 : Steel Stringer/Girder Town Agency Town Agency\n1 : Concrete Cast-in-Place A. DEPALMA\n656\nWearing surface 6 M-P Stringers N- 6\nDeck Condition 6 M-P Floorbeams N - Pedestals NN -\nBridge Seats NH -\nStay in Place Forms N- Floor System Bracing N - Backwalls NH -\nCurbs N- Girders or Beams 5S-A Breastwalls N6 M-P\nN6 M-P\nN- Trusses - General N- Wingwalls Median NN -N Slope Paving/Rip-Rap -N- Upper Chords Sidewalks Pointing N5 M-P\nLower Chords N - NN -\nParapets N-\nFootings\nWeb Members N - Piles NN -\nRailing 7 M-P Scour N7 -\nLateral Bracing N -\nN- Settlement N6 M-PAnti Missile Fence Sway Bracings N - NN -\nDrainage System N- Portals N - NN -\nLighting Standards N- N End Posts N-\n5S-A NN -Utilities Pin & Hangers N Pedestals - Caps NN -\nDeck Joints N- Conn Plt's, Gussets & Angles N - Columns NN -\nCover Plates N NNN- - Stems/Webs/Pierwalls - Pointing NN -\nN- Bearing Devices N - Footing NN -\nDiaphragms/Cross Frames N - Piles NN -N-\nN NNRivets & Bolts - Scour - Settlement NNNS - Welds N - NN -\nNN Member Alignment 7 - NN -\nPaint/Coating N N-\nNN -N Pile Caps -\nAppr. pavement condition 5 M-P Piles NN -\nDiagonal Bracing NN -\nAppr. Roadway Settlement 5 M-P Horizontal Bracing NN -\nAppr. Sidewalk Settlement N- Fasteners NN -\nXN- N\nN X\nX\nX\nCondition of Welds N- X\nCondition of Bolts N- N N6\nCondition of Signs N- N 00/00/0000\nHWY   BROOK RD                        1850 1900 0000\nWATER BEAVER DAM BROOK  \nClear 32\u00b0C\nN",
+  "2": "RATING If YES please give priority:\nHIGH ( MEDIUM ( LOW  ( )))\nCLEARANCE POSTING\nOut of service - beyond corrective action.\nITEM 61 (This Report):\nDEFECTS\nExcellent condition.\nNo problem noted.\nSome minor problems.\nMajor deterioration or section loss present in critical structural components or obvious vertical or horizontal movement affecting structure stablility.  \nBridge is closed to traffic but corrective action may put it back in light service.\nStructural elements show some minor deterioration.\nAll primary structural elements are sound but may have minor section loss, cracking, spalling or scour.\nAdvanced section loss, deterioration, spalling or scour.\nLoss of section, deterioration, spalling or scour have seriously affected primary structural components.  Local failures are possible. Fatigue cracks \nin steel or shear cracks in concrete may be present.\nAdvanced deterioration of primary structural elements. Fatigue cracks in steel or shear cracks in concrete may be present or scour may have \nremoved substructure support. Unless closely monitored it may be necessary to close the bridge until corrective action is taken.\nREASON:\nRecommend for Rating or Rerating (Y/N):\nDate:\nRating Report (Y/N):\nCHANNEL & \nCHANNEL PROTECTION\nRTB(2)04-07\nACCESSIBILITY\nLift Bucket\nLadder\nBoat\nWaders\nInspector 50\nRigging\nStaging\nTraffic Control\nRR Flagger\nPolice\nOther:\n(Y/N/P)  \nDEF\nITEM 36 TRAFFIC SAFETY\n36 COND\nA. Bridge Railing\nB. Transitions\nC. Approach Guardrail\nD. Approach Guardrail Ends\nITEM 61\nWEIGHT POSTING Not Applicable\nActual Posting\nRecommended Posting\nWaived Date:\nSigns In Place\nEJDMT Date:\n(Y=Yes,N=No,\nNR=NotRequired)\nLegibility/\nVisibility\nAt  bridge Other Advance\nSTREAM FLOW VELOCITY:\nITEM 61 (Dive Report):\n93b-U/W INSP. DATE:\nPLANS (Y/N):\nTOTAL HOURS\nSigns In Place\nLegibility/\nVisibility\nNot \nActual Field Measurement\nPosted Clearance\ninft\nList of field tests performed:     \nS= Severe/Major Deficiency -\nC-S= Critical Structural Deficiency - \nM= Minor Deficiency -\nCATEGORIES OF DEFICIENCIES:           \nURGENCY OF REPAIR:       \nDEFICIENCY:       \nI = Immediate-\nA = ASAP-\nP = Prioritize-\nAt  bridge Advance\n(For Items 58, 59, 60 and 61)\nDive Cur DEF\nDeficiencies which are more extensive in nature and need more planning and effort to repair. Examples include but are not limited to: Moderate to major deterioration in concrete, Exposed and \ncorroded rebars, Considerable settlement, Considerable scouring or undermining, Moderate to extensive corrosion to structural steel with measurable loss of section, etc.\nDeficiencies which are minor in nature, generally do not impact the structural integrity of the bridge and could easily be repaired. Examples include but are not limited to: Spalled concrete, Minor pot \nholes, Minor corrosion of steel, Minor scouring, Clogged drainage, etc.\nA defect in a structure that requires corrective action.\n [Shall be prioritized by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) and repairs made when funds and/or manpower is available].\n [Action/Repair should be initiated by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) upon receipt of the Inspection Report].\nA deficiency in a structural element of a bridge that poses an extreme unsafe condition due to the failure or imminent failure of the element which will affect the structural integrity of \nthe bridge.\nC-H= Critical Hazard Deficiency - A deficiency in a component or element of a bridge that poses an extreme hazard or unsafe condition to the public, but does not impair the structural integrity of the bridge. Examples include but are not limited to: Loose concrete hanging down over traffic or pedestrians, A hole in a sidewalk that may cause injuries to pedestrians, Missing section of bridge railing, \netc.\n [Inspector(s) immediately contact District Bridge Inspection Engineer (DBIE) to report the Deficiency and to receive further instruction from him/her].\nmeterinft\nSERIOUS\nCRITICAL\n\"IMMINENT\" FAILURE\nFAILED\nNOT APPLICABLE\nCODE CONDITION\nG\nG\nG\nF\nF\nP\nP\nC\nC\nN\n9\n8\n7\n6\n5\n4\n3\n2\n1\n0\nEXCELLENT\nVERY GOOD\nGOOD\nSATISFACTORY\nFAIR\nPOOR\nNeeded Used\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\n(Y=Yes,N=No,\nNR=Not Required)\n2PAGE OF\nDEFICIENCY REPORTING GUIDE\nInspection data at time of existing rating\nI 58: I 59: I 60: Date :\n(V.C.R.)\nTAPE#:\n(Y/N):\n1. \n2. \n3. \n5. \n6. \n7. \n8. \n4. \nCONDITION RATING GUIDE\nTidal ( High ( Moderate ( Low ( None ( )))))\n3S2 SingleH3\n7\n7- NN\nN- NN\n7- NN\nN7 - 7- YY\nN7 - X NN\nN7 - NN\nNNN8 -\nNN\nNN - NN\nNN - NN\nN8 -\nNN - NN\nN\nX\nN\nX\nN N\n---\n0\nN\n0\n0\n03 05 08 N\nNNN N\n00/00/0000 00/00/0000\n1699 99 95 99\n00\n00\nN7\nHands on and visual inspection.00/00/0000\n00/00/0000\n18\nEW EW\nNS NS\nNS\n9KM P13011-9KM-MUN-BRIPLYMOUTH AUG 10, 2020P-13-011\n00/00/0000\nChannel Scour\nFender System\nAggradation\nRip-Rap/Slope Protection\nUtilities\nVegetation\nDebris\nEmbankment Erosion",
+  "3": "PAGE\nREM(2)10-16\nREMARKS\n9KM P13011-9KM-MUN-BRI\n318\nPLYMOUTH AUG 10, 2020\nBRIDGE ORIENTATION\nBrook Road is a one lane road oriented east and west over Beaver Dam Brook which flows south to north in\nPlymouth, Massachusetts.\nGENERAL REMARKS\nThe structure is constructed of 8 concrete encased steel I-beams with a cast-in-place reinforced concrete\ndeck on field stone masonry abutments with a concrete cap. The beams and bays are numbered from south\nto north. The previous inspection numbered the beams and bays from north to south. Refer to Inventory\nPhotos, Sketches 1-3 .\nITEM 58 - DECK\nItem 58.1 - Wearing surface\nThe bituminous wearing surface has transverse hairline cracks. Photo 1.\nItem 58.2 - Deck Condition\nThe reinforced concrete deck has areas of honeycomb up to 1/4\" deep. Photo 2.\n- The fascias of the concrete deck have areas of scale up to 1/4\" deep.\n- Beam 1 concrete encasement, north elevation, near the west abutment has a spall 4' long x 3\" high x 1/2\"\ndeep. Photo 3. \n- Beam 5 concrete encasement, south elevation, near east abutment was not observed this inspection.\n- Beam 7 concrete encasement, south elevation, near east abutment has a spall 3' long x 2\" high x 2 1/2\"\ndeep. Photo 4.\n- Beam 7 concrete encasement, south elevation, near west abtment has a spall 1' long x 2\" high x 2 1/2\"\ndeep. Photo 5.\n- Bay 6 near the east abutment has a spall 4\" long x 4\" high x 1\" deep with exposed rebar. photo 6.\nItem 58.8 - Railing\nThe railing consists of steel W-beams guardrails with steel posts running continuously over the bridge and\ninto the approaches. The railing is secured to the bridge with anchor rods that run vertically through the\nbridge.\n- Both rails have minor collisions scrapes throughout. Photo 7 for typical condtions.\nItem 58.12 - Utilities\nThe steel water pipe along the south side of the bridge is resting on concrete. The water pipe has no\ninsulation. The water pipe has a moisture stain. Photo 8.\nAPPROACHES\nApproaches a - Appr. pavement condition\n- The bituminous wearing surface has wheel ruts. \n- The southwest has moderate vegetation growth that is starting to encroach toward the roadway. Photo 9.\n- The east approach has sealed and unsealed cracking. Photos 10 & 11.\nApproaches b - Appr. Roadway Settlement\nThe northeast approach roadway and the west approach roadway has settlement up to 1\" deep.\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nP-13-011",
+  "4": "PAGE\nREM(2)10-16\nREMARKS\n9KM P13011-9KM-MUN-BRI\n418\nPLYMOUTH AUG 10, 2020\nITEM 59 - SUPERSTRUCTURE\nItem 59.4 - Girders or Beams\nThe structure consists of 8 concrete encased I-beams with exposed bottom flanges. The beams are labeled\n1-8 from south to north. The steel beams have light rust. Beams 1 through 7 are within the travel way. Refer\nto Item 58.2 - Deck for all concrete deficiencies. \n- Beam 1 bottom flange has heavy rust and areas of 100% section loss up to 1' long x full width.\nPhotos 12 & 13.\n- Beam 8 bottom flange has areas of pitting up to full length. Photo 14.\nITEM 60 - SUBSTRUCTURE\nItem 60.1 - Abutments\nItem 60.1.d - Breastwalls\nThe breastwalls consists of stone masonry abutments with mortar and reinforced concrete caps. The\nreinforced concrete caps have areas of honeycomb up to 1/4\" deep and up to full height vertical hairline\ncracks. The stone masonry has voids up to 10\" deep, areas of crack mortar (+/-20% of total area) and areas\nof missing mortar (+/-20% of total area). \nWest Abutment:\n- Below Beam 3, at west abutment: The reinforced concrete cap has honeysombing.\n- Below Beam 4, at west abutment: The reinforced concrete cap has full height diagonal crack up to 1/8\"\nwide.  Photo 15.\n- Below Beam 3, at east abutment: The reinforced concrete cap has a full height vertical crack up to 1/8\"\nwide. Photo 16.\n- Below Beam 5: The reinforced concrete cap has areas of honeycomb up to 1/4\" deep.\n- The North End: The stone masonry and mortar has areas of missing stones up to 10\" deep and areas of\nmissing mortar. This portion has pulled away and the mortar has fallen out leaving a 2\" vertical gap. Photos\n17 & 18.\n- The Northwest corner has multiple voids upto 22\" deep. Photo 19.\nItem 60.1.e - Wingwalls\nThe wingwalls consists of stone masonry and reinforced concrete caps. The northwest wingwall is leaning\noutward up to 3\" over 2' high. Photo 19.\nThe wingwalls have moderate vegetation growth. Photo 20.\nItem 60.1.g - Pointing\nAlong the waterline there is cracked and missing mortar.\nItem 60.1.k - Settlement\nRefer to Item 60.1.d - Breastwalls.\nITEM 61 - CHANNEL AND CHANNEL PROTECTION\nItem 61.2 - Embankment Erosion\nThe embankments have minor areas of undercutting. The southeast embankment has a paved drainage\nswale with minor erosion to the soil around it.\nItem 61.3 - Debris\nThe downstream and upstream channel have an accumulation of timber debris.\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nP-13-011",
+  "5": "PAGE\nREM(2)10-16\nREMARKS\n9KM P13011-9KM-MUN-BRI\n518\nPLYMOUTH AUG 10, 2020\nTRAFFIC SAFETY\nItem 36a - Bridge Railing\nRefer to Item 58.8- Railing. This is non-standard item.\nItem 36c - Approach Guardrail\nRefer to Item 58.8 - Railing. The approach W-beam guardrails have light rust. This is non-standard item.\nItem 36d - Approach Guardrail Ends\nApproach guardrail ends are boxing glove ends with light rust. This is non-standard item.\nSketch / Photo Log\nSketch 1 : Location Map.\nSketch 2 : Plan View.\nSketch 3 : Elevation Views.\nPhoto 1 : General wearing surface looking west\nPhoto 2 : General underside looking west.\nPhoto 3 : Beam 1 south elevation spall.\nPhoto 4 : Beam 7 south elevation near east abutment spall.\nPhoto 5 : Beam 7 near west abutment spall.\nPhoto 6 : Bay 6 at east abutment minor spall.\nPhoto 7 : South rail minor collision damage scrapes.\nPhoto 8 : South utility looking east.\nPhoto 9 : West approach, moderate vegetation growth.\nPhoto 10 : East approach sealed and unsealed cracking.\nPhoto 11 : East approach looking east sealed and unsealed longitudinal cracking.\nPhoto 12 : Beam 1 looking west from midspan, section loss.\nPhoto 13 : Beam 1 looking east from midspan, section loss.\nPhoto 14 : Beam 8 looking east pitting.\nPhoto 15 : West abutment below beam 3 & 4, honeycombing and cracking.\nPhoto 16 : East abutment below beam 3 hairline vertical crack.\nPhoto 17 : East breastwall overview looking south.\nPhoto 18 : West breastwall overview voids.\nPhoto 19 : Northwest wingwall leaning and voids in breastwall.\nPhoto 20 : North elevation, vegetation growth.\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nP-13-011",
+  "6": "SKETCHES\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE\nREM.(2)7-96\n9KM P-13-011 P13011-9KM-MUN-BRI\n618\nPLYMOUTH AUG 10, 2020\nLocation Map.Sketch 1:\nOF",
+  "7": "REM.(2)7-96\nSKETCHES\nPlan View.Sketch 2:\nAUG 10, 2020PLYMOUTH 9KM P13011-9KM-MUN-BRI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF718\nP-13-011",
+  "8": "REM.(2)7-96\nSKETCHES\nElevation Views.Sketch 3:\nAUG 10, 2020PLYMOUTH 9KM P13011-9KM-MUN-BRI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF818\nP-13-011",
+  "9": "REM.(2)7-96\nGeneral wearing surface looking west\nGeneral underside looking west.\nAUG 10, 2020PLYMOUTH P-13-011\nPhoto 2:\n9KM P13011-9KM-MUN-BRI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 918OF\nPhoto 1:",
+  "10": "REM.(2)7-96\nBeam 1 south elevation spall.\nBeam 7 south elevation near east abutment spall.\nAUG 10, 2020PLYMOUTH P-13-011\nPhoto 4:\n9KM P13011-9KM-MUN-BRI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 10 18OF\nPhoto 3:",
+  "11": "REM.(2)7-96\nBeam 7 near west abutment spall.\nBay 6 at east abutment minor spall.\nAUG 10, 2020PLYMOUTH P-13-011\nPhoto 6:\n9KM P13011-9KM-MUN-BRI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 11 18OF\nPhoto 5:",
+  "12": "REM.(2)7-96\nSouth rail minor collision damage scrapes.\nSouth utility looking east.\nAUG 10, 2020PLYMOUTH P-13-011\nPhoto 8:\n9KM P13011-9KM-MUN-BRI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 12 18OF\nPhoto 7:",
+  "13": "REM.(2)7-96\nWest approach, moderate vegetation growth.\nEast approach sealed and unsealed cracking.\nAUG 10, 2020PLYMOUTH P-13-011\nPhoto 10:\n9KM P13011-9KM-MUN-BRI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 13 18OF\nPhoto 9:",
+  "14": "REM.(2)7-96\nEast approach looking east sealed and unsealed longitudinal \ncracking.\nBeam 1 looking west from midspan, section loss.\nAUG 10, 2020PLYMOUTH P-13-011\nPhoto 12:\n9KM P13011-9KM-MUN-BRI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 14 18OF\nPhoto 11:",
+  "15": "REM.(2)7-96\nBeam 1 looking east from midspan, section loss.\nBeam 8 looking east pitting.\nAUG 10, 2020PLYMOUTH P-13-011\nPhoto 14:\n9KM P13011-9KM-MUN-BRI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 15 18OF\nPhoto 13:",
+  "16": "REM.(2)7-96\nWest abutment below beam 3 & 4, honeycombing and cracking.\nEast abutment below beam 3 hairline vertical crack.\nAUG 10, 2020PLYMOUTH P-13-011\nPhoto 16:\n9KM P13011-9KM-MUN-BRI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 16 18OF\nPhoto 15:",
+  "17": "REM.(2)7-96\nEast breastwall overview looking south.\nWest breastwall overview voids.\nAUG 10, 2020PLYMOUTH P-13-011\nPhoto 18:\n9KM P13011-9KM-MUN-BRI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 17 18OF\nPhoto 17:",
+  "18": "REM.(2)7-96\nNorthwest wingwall leaning and voids in breastwall.\nNorth elevation, vegetation growth.\nAUG 10, 2020PLYMOUTH P-13-011\nPhoto 20:\n9KM P13011-9KM-MUN-BRI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 18 18OF\nPhoto 19:",
+  "19": "Report Date: August 26, 2020\nCode\nCode\nCode\nCode\nClassification\nField Posting\nMisc.\nAccessibility (Needed/Used)\nRating Loads\nAppraisal\nLoad Rating and Posting\nCondition\nInspections\nState Information\nGeometric Data\nAge and Service\nStructure Type and Material\nIdentification\nNavigation Data\nJointless bridge type:\nFHWA Select List= N (6/21/2017)\nBDEPT#=\nB.I.N= AASHTO=9KM 023.9\nTown=\n(35) Structure Flared\n(33) Bridge Median -\nC) Type of deck protection -\nB) Type of membrane - \nA) Type of wearing surface - \n(107) Deck Structure Type -\n(40) Navigation Horizontal Clearance\n(116) Vert-lift Bridge Nav Min Vert Clear\n(39) Navigation Vertical Clearance\nCode\n(47) Inventory Route Total Horiz Clear\n(49) Structure Length\n(50) Curb or sidewalk:\n(27) Year Built\n(106) Year Reconstructed\n(42) Type of Service: On -\nUnder -\n(28) Lanes: On Structure\n(29) Average Daily Traffic\n(30) Year of ADT\n(19) Bypass, detour length\n(108) Wearing Surface / Protective System:\n(43) Structure Type Main:\n(46) Number of approach spans\n(45) Number of spans in main unit\n(44) Structure Type Appr:\n(99) Border Bridge Structure No.   #\n(8) Structure Number\n(16) Latitude\n(5) Inventory Route\n(2) State Highway Department District\n(3) County Code (4) Place code\n(6) Features Intersected\n(7) Facility Carried\n(9) Location\n(11) Kilometerpoint\nDEG\n(17) Longitude\n(98) Border Bridge State Code Share %\nCode\nCode\nCode\nCode\nCode\nCode\nCode\nUnder structure\n(109) Truck ADT %\n(48) Length of maximum span\nLeft Right\n(51) Bridge Roadway Width Curb to Curb\n(52) Deck Width Out to Out\n(32) Approach Roadway Width (w/shoulders)\nCode\n(34) Skew DEG\n(10) Inventory Route MIN Vert Clear\n(53) Min Vert Clear Over Bridge Rdwy\n(54) Min Vert Underclear ref\n(55) Min Lat Underclear RT ref\n(56) Min Lat Underclear LT\n(38) Navigation Control -\n(111) Pier Protection Code\n(12) Base Highway Network\n(13) LRS Inventory Route & Subroute\nMIN SEC\nDEG MIN SEC\n(112) NBIS Bridge Length\n(37) Historical Significance\n(22) Owner - \n(100) Defense Highway\n(21) Maintain - \n(20) Toll -\n(110) Designated  National Network\n(103) Temporary Structure\n(102) Direction of Traffic -\n(101) Parallel Structure\n(26) Functional Class - \n(104) Highway System\n(105) Federal Lands Highways\nKM\nM\nM\nM\nM\nM\nM\nM\nM\nM\nM\nM\nM\nM\nM\nM\nM\n                    \n19\n0\nP130119KMMUNBRI N\n151000000 3\n05\n023 54310 0\nWATER BEAVER DAM BROOK \nHWY   BROOK RD 3\n0.2 MI. EAST OF ST 3A 03\n0000.000 03\n \n41 55 22.55\n70 33 46.17\n     \n302\n000\n001\n0000\n1\n6\n8\n8\n1850\n1900\n15\n02 00\n000129\n2020 00\n002\n0003.7\n00004.7\n00.0 00.0\n004.0\n005.2\n004.0\n0\n00\n99.99\n04.0\n99.99\nN 00.00\nN 00.0\n00.0\n0\n \n000.0\n0000.0\nAgency Br.No.\nAnti-missile fence\nRecommended\n2 Axle 3 Axle 5 Axle\n03 05 08Actual\nBridge Name                     \nStatus Posting Date      00/00/00\nN / N Liftbucket\nN / N N / N\nN / N N / N\nY / Y N / N\nN / N\nN / N Rigging\nN / N\nLadder Staging\nBoat Traffic Control\nWader RR Flagperson\nInspector 50 Police\nInspection\nHours: 016\nAcrow Panel Jointless Bridge\n(B) Underwater Inspection\n(C) Other Special Inspection\n(*) Closed Bridge\n(A) Fracture Critical Detail\n(*) Damage Inspection\n(92) Critical Feature Inspection:\nMO\nMO A)\n(93) CFI DATE\n(91) Frequency(90) Inspection Date\nMO B)\nMO C)\nMO *)\nMO *)\nMO *)\n(113) Scour Critical Bridges\n(36) Traffic Safety Features\n(72) Approach Roadway Alignment\n(71) Waterway adequacy\n(69) Underclearances, vert. and horiz.\n(68) Deck Geometry\n(67) Structural Evaluation\n(41) Structure -\n(66) Inventory Rating \n(64) Operating Rating \n(31) Design Load - \n(62) Culverts\nCondition\n(58) Deck\n(59) Superstructure\n(60) Substructure\n(61) Channel & Channel Protection\n(70) Bridge Posting\n(63) Operating Rating Method -\n(65) Inventory Rating Method -\n6\n5\n6\n7\nN\n0\n2\n00.0\n2\n00.0\n0\nP\n2\nN\nN\n4\n7\n0N00\n6\n08/10/20 24\n00 00/00/00\n00 00/00/00\n00 00/00/00\n00 00/00/00\n00 00/00/00\n00/00/00\nH20 Type 3 Type 3S2 Type HS\n0.0 0.0 0.0 0.0\n0.0 0.0 0.0 0.0\n(*) UW Special Inspection MO *)00 00/00/00\n(*) Other Inspection ()\nMissing Signs\nFreeze/Thaw\nRANK= 0 H.I.=\nL.O.\nN / N Other\nN\nN\nN\nN\nN\n000000000000\nN\nP13011\nPlymouth\nUrban Local\nOne lane for 2-way traffic\nOn free road\nTown Agency\nTown Agency\nundetermined\nSteel\nStringer/Girder Not applicable\nOther\nConcrete Cast-in-Place\nBituminous\nUnknown\nUnknown\nHighway\nWaterway\nNo median\nNo navigation control on waterway\nN\nN\nN\nN\nN\nN\nN\nNNN\nN : Not Applicable\nUnknown\nPosted for load\nAllowable Stress (AS)\nAllowable Stress (AS)\nNA\nOperating\nInventory\nReport  Date 00/00/00\nSingle"
+ }
+}

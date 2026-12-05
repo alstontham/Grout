@@ -1,0 +1,149 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/N-05-009_0A1_New_Ashford_routine_2023-11-12.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "e0cb197981eee3d82d39dd5627d431bd68724753a8747441df972bbdc6a30a9b",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:46:20+00:00",
+ "usage": {
+  "prompt_tokens": 3781,
+  "completion_tokens": 722,
+  "total_tokens": 9063,
+  "prompt_tokens_details": {
+   "text_tokens": 3781,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4560,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 375260000
+ },
+ "est_cost_usd": 0.01189,
+ "result": {
+  "bridge": {
+   "bdept": "N-05-009",
+   "bin": "0A1",
+   "structure_number": "N050090A1DOTNBI",
+   "town": "NEW ASHFORD",
+   "facility_carried": "US 7 NEW ASHFORD"
+  },
+  "inspection": {
+   "date": "2023-11-12",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "5",
+    "page": 1,
+    "quote": "58 DECK 5 FAIR"
+   },
+   "superstructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 6 SATISFACTORY"
+   },
+   "substructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 5 FAIR"
+   },
+   "channel": {
+    "value": "7",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 7 GOOD"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "496 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "1 DECK / Wearing surface Potholes and delaminated patches 496 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "quantity": "434 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "2 DECK / Deck Spalls with exposed rebar in wheel paths 434 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "quantity": "298 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "4 SUB / Wingwalls Wingwall rotation and open joint 298 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "424 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "5 SUB / Piers Pier cap spalling with exposed rebar 424 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "336 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 336 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "quantity": "301 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "6 CHANNEL / Scour Undermining at abutment footing 301 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Document states it is synthetic/simulated. Items 07/06 share one undelimited line (US  7 NEW ASHFORD WATER GREEN RIVER); facility_carried recorded as US 7 NEW ASHFORD. Ratings from the page 1 condition table for this inspection."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nN-05-009 0A1 NEW ASHFORD N050090A1DOTNBI NOV 12, 2023 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nUS  7 NEW ASHFORD WATER GREEN RIVER 1945 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 4849 10 17 A 5\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nK. Byrne M. Lindqvist Pioneer Valley Structures LLC (fictional) Overcast 72 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 5 FAIR\n59 SUPERSTRUCTURE 6 SATISFACTORY\n60 SUBSTRUCTURE 5 FAIR\n61 CHANNEL & CHANNEL PROTECTION 7 GOOD\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Wearing surface Potholes and delaminated patches 496 SF Moderate Prioritize\n2 DECK / Deck Spalls with exposed rebar in wheel paths 434 SF Moderate Prioritize\n3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 336 LF Minor Schedule\n4 SUB / Wingwalls Wingwall rotation and open joint 298 LF Moderate Prioritize\n5 SUB / Piers Pier cap spalling with exposed rebar 424 SF Moderate Prioritize\n6 CHANNEL / Scour Undermining at abutment footing 301 LF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in fair condition. Wearing\nsurface: Potholes and delaminated patches (approximately 496 SF). Deck: Spalls with exposed rebar in wheel paths (approximately\n434 SF).\nSUPERSTRUCTURE: Overall the superstructure is in satisfactory condition. Beams/girders: Paint system failed; active corrosion at\nfascia beams (approximately 336 LF).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in fair condition.\nWingwalls: Wingwall rotation and open joint (approximately 298 LF). Piers: Pier cap spalling with exposed rebar (approximately 424\nSF).\nCHANNEL: Overall the channel is in good condition. Scour: Undermining at abutment footing (approximately 301 LF).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of us 7 new ashford looking north.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Wearing surface: Potholes and delaminated patches\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Deck: Spalls with exposed rebar in wheel paths\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Beams/girders: Paint system failed; active corrosion at fascia beams",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Wingwalls: Wingwall rotation and open joint\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Piers: Pier cap spalling with exposed rebar\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Scour: Undermining at abutment footing",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by K. Byrne for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

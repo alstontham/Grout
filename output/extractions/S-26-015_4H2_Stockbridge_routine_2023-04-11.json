@@ -1,0 +1,129 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/S-26-015_4H2_Stockbridge_routine_2023-04-11.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "0fd84f4f189f232bcc2d2f5089da2a943b11b5ad85f378d8d42894046c4a93bf",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:04:27+00:00",
+ "usage": {
+  "prompt_tokens": 3670,
+  "completion_tokens": 573,
+  "total_tokens": 5814,
+  "prompt_tokens_details": {
+   "text_tokens": 3670,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1571,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 165560000
+ },
+ "est_cost_usd": 0.01078,
+ "result": {
+  "bridge": {
+   "bdept": "S-26-015",
+   "bin": "4H2",
+   "structure_number": "S260154H2DOTNBI",
+   "town": "STOCKBRIDGE",
+   "facility_carried": "I 90 WB"
+  },
+  "inspection": {
+   "date": "2023-04-11",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "17 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 17 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "7 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "3 SUPER / Beams/girders Section loss on bottom flanges near bearings 7 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "263 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Wearing surface Potholes and delaminated patches 263 SF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "440 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "4 SUB / Abutments Spalled bridge seat; bearing area reduced 440 SF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nS-26-015 4H2 STOCKBRIDGE S260154H2DOTNBI APR 11, 2023 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nI  90 WB US  7 EAST ST 1957 1993 Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 17712 22 1 A N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nR. Thibodeau, P.E. K. Byrne MassDOT District inspection team (simulated) Light rain 59 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 6 SATISFACTORY\n59 SUPERSTRUCTURE 5 FAIR\n60 SUBSTRUCTURE 6 SATISFACTORY\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Wearing surface Potholes and delaminated patches 263 SF Minor Schedule\n2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 17 EA Moderate Prioritize\n3 SUPER / Beams/girders Section loss on bottom flanges near bearings 7 EA Moderate Prioritize\n4 SUB / Abutments Spalled bridge seat; bearing area reduced 440 SF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in satisfactory condition.\nWearing surface: Potholes and delaminated patches (approximately 263 SF).\nSUPERSTRUCTURE: Overall the superstructure is in fair condition. Diaphragms: Diaphragm connections with rusted-through bolts\n(approximately 17 EA). Beams/girders: Section loss on bottom flanges near bearings (approximately 7 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in satisfactory\ncondition. Abutments: Spalled bridge seat; bearing area reduced (approximately 440 SF).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of i 90 wb looking east.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Wearing surface: Potholes and delaminated patches\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Beams/girders: Section loss on bottom flanges near bearings",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Abutments: Spalled bridge seat; bearing area reduced",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by R. Thibodeau, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

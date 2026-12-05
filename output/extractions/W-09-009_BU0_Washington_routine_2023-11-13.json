@@ -1,0 +1,123 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/W-09-009_BU0_Washington_routine_2023-11-13.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "932b65611dd1a89b0d92ea7a918d7ad680d1bffaada80e4073f75a6db152ddb1",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:02:04+00:00",
+ "usage": {
+  "prompt_tokens": 3565,
+  "completion_tokens": 592,
+  "total_tokens": 6895,
+  "prompt_tokens_details": {
+   "text_tokens": 3565,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2738,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 234620000
+ },
+ "est_cost_usd": 0.01068,
+ "result": {
+  "bridge": {
+   "bdept": "W-09-009",
+   "bin": "BU0",
+   "structure_number": "W09009BU0MUNNBI",
+   "town": "WASHINGTON",
+   "facility_carried": "HWY FROST RD"
+  },
+  "inspection": {
+   "date": "2023-11-13",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "N",
+    "page": 1,
+    "quote": "58 DECK N NOT APPLICABLE"
+   },
+   "superstructure": {
+    "value": "N",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE N NOT APPLICABLE"
+   },
+   "substructure": {
+    "value": "N",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE N NOT APPLICABLE"
+   },
+   "channel": {
+    "value": "7",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 7 GOOD"
+   },
+   "culvert": {
+    "value": "3",
+    "page": 1,
+    "quote": "62 CULVERT 3 SERIOUS"
+   }
+  },
+  "findings": [
+   {
+    "component": "culvert",
+    "element": "Culvert barrel",
+    "description": "Invert rusted through over 12 LF; voids forming in the roadway embankment above. Condition has dropped sharply since the 2023 inspection.",
+    "quantity": "12 LF",
+    "severity": "critical",
+    "urgency": "asap",
+    "quote": "Invert rusted through over 12 LF; voids forming in the roadway embankment above. Condition has dropped sharply since the 2023 inspection. 12 LF Critical ASAP",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "quantity": "362 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 CHANNEL / Scour Undermining at abutment footing 362 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "culvert",
+    "element": "Culvert barrel",
+    "description": "Invert section loss and perforations",
+    "quantity": "444 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "2 CULVERT / Culvert barrel Invert section loss and perforations 444 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "ASAP: address culvert barrel - Invert rusted through over 12 LF; voids forming in the roadway embankment above. Condition has dropped sharply since the",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings synthetic. Page 2 ASAP recommendation is truncated after 'since the'. Narrative says condition dropped since the 2023 inspection; this inspection date is 2023-11-13."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nW-09-009 BU0 WASHINGTON W09009BU0MUNNBI NOV 13, 2023 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   FROST RD WATER DEPOT BROOK 2017 - Steel Culvert\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nTown or Township Highway Agency 258 2 6 A 8\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nR. Thibodeau, P.E. A. Castellanos, P.E. Pioneer Valley Structures LLC (fictional) Light rain 68 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK N NOT APPLICABLE\n59 SUPERSTRUCTURE N NOT APPLICABLE\n60 SUBSTRUCTURE N NOT APPLICABLE\n61 CHANNEL & CHANNEL PROTECTION 7 GOOD\n62 CULVERT 3 SERIOUS\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 CHANNEL / Scour Undermining at abutment footing 362 LF Minor Schedule\n2 CULVERT / Culvert barrel Invert section loss and perforations 444 LF Minor Schedule\n3 CULVERT / Culvert barrel Invert rusted through over 12 LF; voids forming in the roadway\nembankment above. Condition has dropped sharply since the 2023\ninspection.\n12 LF Critical ASAP\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nCHANNEL: Overall the channel is in good condition. Scour: Undermining at abutment footing (approximately 362 LF).\nCULVERT: Overall the culvert is in serious condition. Culvert barrel: Invert section loss and perforations (approximately 444 LF).\nCulvert barrel: Invert rusted through over 12 LF; voids forming in the roadway embankment above. Condition has dropped sharply\nsince the 2023 inspection. (approximately 12 LF).\nRECOMMENDATIONS\n\u007f ASAP: address culvert barrel - Invert rusted through over 12 LF; voids forming in the roadway embankment above. Condition has\ndropped sharply since the\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy frost rd looking east.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Scour: Undermining at abutment footing\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Culvert barrel: Invert section loss and perforations\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Culvert barrel: Invert rusted through over 12 LF; voids forming in the roadway embankment above. Condition has dropped sharply",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by R. Thibodeau, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

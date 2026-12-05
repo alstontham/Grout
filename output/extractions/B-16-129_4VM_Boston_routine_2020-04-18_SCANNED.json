@@ -1,0 +1,154 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_scanned/B-16-129_4VM_Boston_routine_2020-04-18_SCANNED.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "60a51a0dffe8ae9b1102e48b573e9f8873447507bdb4e0562a6306f33c59ca14",
+ "is_scan": true,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:50:17+00:00",
+ "usage": {
+  "prompt_tokens": 8449,
+  "completion_tokens": 707,
+  "total_tokens": 16975,
+  "prompt_tokens_details": {
+   "text_tokens": 2739,
+   "audio_tokens": 0,
+   "image_tokens": 5710,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7819,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 644060000
+ },
+ "est_cost_usd": 0.02114,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-129",
+   "bin": "4VM",
+   "structure_number": "B161294VMMBTNBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY DORCHSTR AVE"
+  },
+  "inspection": {
+   "date": "2020-04-18",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "3",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 3 SERIOUS"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "11 EA",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "Diaphragm connections with rusted-through bolts",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "11 EA",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "Section loss on bottom flanges near bearings",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "86 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "Paint system failed; active corrosion at fascia beams",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "quantity": "154 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Railing posts loose; section collision-damaged",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "195 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Spalled bridge seat; bearing area reduced",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "ASAP: address diaphragms - Diaphragm connections with rusted-through bolts",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address beams/girders - Section loss on bottom flanges near bearings",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 6 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header and footer mark this as a SIMULATED report; findings and narrative are synthetic, while bridge identity and NBI ratings are stated as real. Photos and sketches are not included. Schedule deficiencies (railing, abutments) are not repeated in the Recommendations section."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "",
+  "2": "",
+  "3": "",
+  "4": "",
+  "5": ""
+ }
+}

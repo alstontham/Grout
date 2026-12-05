@@ -1,0 +1,118 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports_prior/B-16-061_4RM_Boston_routine_2022-04-20.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "e588f9aba3f2aa4b3b3b782598b541bed14f1e4ed8b1f9062744ee707f215a6f",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:04:40+00:00",
+ "usage": {
+  "prompt_tokens": 3544,
+  "completion_tokens": 509,
+  "total_tokens": 6076,
+  "prompt_tokens_details": {
+   "text_tokens": 3544,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2023,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 186320000
+ },
+ "est_cost_usd": 0.01014,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-061",
+   "bin": "4RM",
+   "structure_number": "B160614RMDOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "I 90 WB HWY"
+  },
+  "inspection": {
+   "date": "2022-04-20",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "5 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "2 SUPER / Beams/girders Section loss on bottom flanges near bearings 5 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "27 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 27 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "quantity": "596 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Railing Railing posts loose; section collision-damaged 596 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-061 4RM BOSTON B160614RMDOTNBI APR 20, 2022 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nI  90 WB HWY   PARSONS ST 1964 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 66035 4 5 A N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nD. Ferreira A. Castellanos, P.E. MassDOT District inspection team (simulated) Clear 50 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 6 SATISFACTORY\n59 SUPERSTRUCTURE 5 FAIR\n60 SUBSTRUCTURE 6 SATISFACTORY\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Railing Railing posts loose; section collision-damaged 596 LF Minor Schedule\n2 SUPER / Beams/girders Section loss on bottom flanges near bearings 5 EA Moderate Prioritize\n3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 27 LF Moderate Prioritize\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in satisfactory condition.\nRailing: Railing posts loose; section collision-damaged (approximately 596 LF).\nSUPERSTRUCTURE: Overall the superstructure is in fair condition. Beams/girders: Section loss on bottom flanges near bearings\n(approximately 5 EA). Beams/girders: Paint system failed; active corrosion at fascia beams (approximately 27 LF).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in satisfactory\ncondition. No significant changes since the previous inspection.\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of i 90 wb looking west.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Railing: Railing posts loose; section collision-damaged\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Beams/girders: Section loss on bottom flanges near bearings\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Beams/girders: Paint system failed; active corrosion at fascia beams",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by D. Ferreira for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

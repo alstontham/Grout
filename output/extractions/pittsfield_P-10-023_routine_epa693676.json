@@ -1,0 +1,455 @@
+{
+ "source_file": "data/bridges/docs/PUBLIC_inspection_reports/pittsfield_P-10-023_routine_epa693676.pdf",
+ "source_label": "PUBLIC",
+ "source_sha256": "9f1286ea1839adc633b6a956075343edb47b3a16b3970300c2764349389e9636",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:13:46+00:00",
+ "usage": {
+  "prompt_tokens": 17901,
+  "completion_tokens": 3349,
+  "total_tokens": 50310,
+  "prompt_tokens_details": {
+   "text_tokens": 17901,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 17792
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 29060,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 2035680000
+ },
+ "est_cost_usd": 0.0559,
+ "result": {
+  "bridge": {
+   "bdept": "P-10-023",
+   "bin": "01R",
+   "structure_number": "P10023-01R-MUN-NBI",
+   "town": "PITTSFIELD",
+   "facility_carried": "HWY POMEROY AVE"
+  },
+  "inspection": {
+   "date": "2023-10-24",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "superstructure": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "substructure": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "channel": {
+    "value": "7",
+    "page": 5,
+    "quote": "ITEM 61 (This Report): 7"
+   },
+   "culvert": {
+    "value": null,
+    "page": null,
+    "quote": null
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Utility support bracket",
+    "description": "Bay 1, second bracket from the west, is severely rusted with holes throughout the web. The utility is directly under a set of deck weeps.",
+    "quantity": null,
+    "severity": "severe",
+    "urgency": "not_stated",
+    "quote": "In bay 1, the second bracket from the west is severely rusted with holes throughout the web.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "Backwalls",
+    "description": "At both backwalls, in bay 1 around the utility pipe, bricks and mortar are deteriorated and fill from below the approach sidewalks is spilling through.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "At both backwalls, in bay 1 around the utility pipe, the bricks and mortar are deteriorated.",
+    "page": 8
+   },
+   {
+    "component": "superstructure",
+    "element": "Beam 1 cover plate welds",
+    "description": "At the east end of beam 1, the cover plate welds have rust with delamination.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "At the east end of beam 1, the cover plate welds have rust with delamination.",
+    "page": 7
+   },
+   {
+    "component": "superstructure",
+    "element": "Beam 1",
+    "description": "East end has minor laminating rust in the painted section near the bottom flange.",
+    "quantity": "6' long",
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "Beam 1, at the east end, has minor laminating rust in the painted section near the bottom flange, 6' long.",
+    "page": 7
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams 1 and 2",
+    "description": "West ends have laminated rust on the bottom flanges due to leakage from the deck weeps.",
+    "quantity": "up to 5' long",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Beams 1 & 2, at the west end, have laminated rust on the bottom flanges, up to 5' long, due to leakage from the deck weeps.",
+    "page": 7
+   },
+   {
+    "component": "superstructure",
+    "element": "Beam 1 paint/coating",
+    "description": "East end, mostly along the bottom of the web, has peeling paint and patina failure.",
+    "quantity": "6' long",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Beam 1, at the east end, mostly along the bottom of the web, has peeling in the paint and patina failure, 6' long.",
+    "page": 7
+   },
+   {
+    "component": "substructure",
+    "element": "Northeast wingwall",
+    "description": "Moderate mapcracking with efflorescence. At the end of the wingwall, the top is scaled.",
+    "quantity": "8' long x full width x 4\" deep",
+    "severity": "moderate",
+    "urgency": "not_stated",
+    "quote": "The northeast wingwall has moderate mapcracking with efflorescence.",
+    "page": 8
+   },
+   {
+    "component": "superstructure",
+    "element": "Sliding plate bearings",
+    "description": "At the east abutment, sliding plate bearings are in expansion toward the backwall, approximately 1 inch past center.",
+    "quantity": "approximately 1\" past center",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "At the east abutment, the sliding plate bearings are in expansion toward the backwall, approximately 1\" past center.",
+    "page": 7
+   },
+   {
+    "component": "deck",
+    "element": "South railing",
+    "description": "The 6th panel from the west has balusters that are not fully secured.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The 6th panel from the west has balusters that are not fully secured.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "Breastwalls",
+    "description": "Both sides, in all bays, have vertical cracks in the newer sections near the steps in the seats.",
+    "quantity": "1/16\" wide x 3' high",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Both sides, in all bays, have vertical cracks in the newer sections, 1/16\" wide x 3' high.",
+    "page": 8
+   },
+   {
+    "component": "substructure",
+    "element": "East backwall",
+    "description": "Bay 4 has a full height vertical crack 1/16 inch wide. Bays 2-4 and 6 also have full height vertical hairline cracks with efflorescence; bay 5 has two vertical hairline cracks.",
+    "quantity": "1/16\" wide",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Bay 4 has a full height vertical crack, 1/16\" wide.",
+    "page": 8
+   },
+   {
+    "component": "substructure",
+    "element": "East backwall",
+    "description": "Bays 2-4 and 6 have full height vertical hairline cracks with efflorescence.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "In bays 2 - 4 & 6, there are full height vertical hairline cracks with efflorescence.",
+    "page": 8
+   },
+   {
+    "component": "substructure",
+    "element": "East backwall",
+    "description": "Bay 5 has two vertical hairline cracks.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Bay 5 has two vertical hairline cracks.",
+    "page": 8
+   },
+   {
+    "component": "substructure",
+    "element": "West backwall",
+    "description": "Bays 2, 3, 5, and 6 have full height vertical hairline cracks with efflorescence.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Bays 2, 3, 5, & 6 have full height vertical hairline cracks with efflorescence.",
+    "page": 8
+   },
+   {
+    "component": "substructure",
+    "element": "West backwall",
+    "description": "Bay 4 has two vertical hairline cracks with efflorescence.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Bay 4 has two vertical hairline cracks with efflorescence.",
+    "page": 8
+   },
+   {
+    "component": "substructure",
+    "element": "West bridge seat",
+    "description": "North end of the west seat has a large amount of standing water and active leakage.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The west seat, at the north end, has a large amount of standing water and active leakage.",
+    "page": 7
+   },
+   {
+    "component": "substructure",
+    "element": "East breastwall",
+    "description": "Scaled area near the south drain pipe.",
+    "quantity": "1' diameter x 1\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The east breastwall, near the south drain pipe, has a scaled area, 1' diameter x 1\" deep.",
+    "page": 8
+   },
+   {
+    "component": "substructure",
+    "element": "East breastwall",
+    "description": "North end has a full length horizontal hairline crack with efflorescence at the pour joint and hairline mapcracking.",
+    "quantity": "12' long",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The east breastwall, at the north end, has a full length horizontal hairline crack with efflorescence at the pour joint and hairline mapcracking, 12' long.",
+    "page": 8
+   },
+   {
+    "component": "substructure",
+    "element": "Northeast wingwall",
+    "description": "Top of the wingwall end is scaled full width.",
+    "quantity": "8' long x full width x 4\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "scaled 8' long x full width x 4\" deep.",
+    "page": 8
+   },
+   {
+    "component": "substructure",
+    "element": "Southeast wingwall",
+    "description": "Scaled at the top, 6 feet from the breastwall.",
+    "quantity": "4' long x 18\" high x 1\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The southeast wingwall is scaled at the top, 4' long x 18\" high x 1\" deep, 6' from the breastwall.",
+    "page": 8
+   },
+   {
+    "component": "deck",
+    "element": "East deck joint",
+    "description": "East deck joint is filled with sand and debris.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The east deck joint is filled with sand and debris.",
+    "page": 7
+   },
+   {
+    "component": "deck",
+    "element": "East deck joint headers",
+    "description": "Steel headers have minor gouges due to plow damage.",
+    "quantity": "up to 4\" wide x 1/2\" deep",
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "At the east deck joint, the steel headers have minor gouges, up to 4\" wide x 1/2\" deep, due to plow damage.",
+    "page": 7
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "At the east deck joint, the wearing surface is pulling away from the armor, with cracking and patches.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "At the east deck joint, the wearing surface is pulling away from the armor, with cracking and patches.",
+    "page": 6
+   },
+   {
+    "component": "approach",
+    "element": "East approach pavement",
+    "description": "At the east deck joint, the approach pavement is pulling away from the armor, with cracking and patches.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "At the east deck joint, the approach pavement is pulling away from the armor, with cracking and patches.",
+    "page": 7
+   },
+   {
+    "component": "approach",
+    "element": "Southeast approach sidewalk",
+    "description": "Southeast corner is settled 2 inches.",
+    "quantity": "2\"",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The southeast corner is settled, 2\".",
+    "page": 7
+   },
+   {
+    "component": "approach",
+    "element": "Southwest approach sidewalk",
+    "description": "Southwest corner is settled 2 inches. The approach walkway in this area is dirt/grass.",
+    "quantity": "2\"",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The southwest corner is settled, 2\".",
+    "page": 7
+   },
+   {
+    "component": "approach",
+    "element": "Approach curbs",
+    "description": "Southwest and northeast approach curbs are tipped toward the roadway.",
+    "quantity": "up to 2\"",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The southwest and northeast approach curbs are tipped toward the roadway, up to 2\".",
+    "page": 6
+   },
+   {
+    "component": "deck",
+    "element": "Deck overhangs",
+    "description": "Both deck overhangs have randomly spaced transverse hairline cracks with efflorescence that extend up the fascias.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Both deck overhangs have randomly spaced transverse hairline cracks with efflorescence that extend up the fascias.",
+    "page": 6
+   },
+   {
+    "component": "deck",
+    "element": "Sidewalks",
+    "description": "Both sidewalks have longitudinal and transverse hairline cracks.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The both sidewalks have longitudinal and transverse hairline cracks.",
+    "page": 6
+   },
+   {
+    "component": "deck",
+    "element": "North sidewalk",
+    "description": "Adjacent to the curb, scaled areas full length, up to 2 inches wide by 1 inch deep, with light vegetation growth.",
+    "quantity": "full length x up to 2\" wide x 1\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The north sidewalk, adjacent to the curb, has scaled areas, full length x up to 2\" wide x 1\" deep, with light vegetation growth.",
+    "page": 6
+   },
+   {
+    "component": "deck",
+    "element": "Sidewalk fascias",
+    "description": "Both sidewalk fascias have vertical hairline cracks that line up with cracks in the deck overhangs.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Both sidewalk fascias have vertical hairline cracks that line up with cracks in the deck overhangs.",
+    "page": 6
+   },
+   {
+    "component": "deck",
+    "element": "North railing end post",
+    "description": "East end post, around the bottom rail, has a scaled area.",
+    "quantity": "10\" wide x 6\" high x 2\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The east end post, around the bottom rail, has a scaled area, 10\" wide x 6\" high x 2\" deep.",
+    "page": 6
+   },
+   {
+    "component": "deck",
+    "element": "North railing",
+    "description": "Top rail has several minor dents, full length.",
+    "quantity": "full length",
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "The top rail has several minor dents, full length.",
+    "page": 6
+   },
+   {
+    "component": "deck",
+    "element": "North railing",
+    "description": "4th panel from the west has several balusters with minor damage.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "The 4th panel from the west has several balusters with minor damage.",
+    "page": 6
+   },
+   {
+    "component": "approach",
+    "element": "Northeast approach guardrail",
+    "description": "Minor damage to one panel.",
+    "quantity": "one panel",
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "The northeast approach guardrail has minor damage to one panel.",
+    "page": 9
+   }
+  ],
+  "recommendations": [],
+  "document_is_synthetic": false,
+  "notes": "Extracted P-10-023 routine inspection 2023-10-24 only; PDF also contains P-10-055 and comment letters. Items 58/59/60 overall digits are not legible in the field-report header. Page 5 'I 58: 8 I 59: 8 I 60: 7' is existing-rating data (10/01/2002), not this inspection. Item 62 not printed. Page 3 city summary calls deck, superstructure, substructure, and channel Good. Approach sidewalk settlement DEF column is M-P (page 4); remarks do not state urgency."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "Public Input on General Electric\u2019s \nRoad Assessment Work Plan, dated June 26, 2025 \nJune 2025 - July 2025 \nPublic Input ended on July 30, 2025",
+  "2": "CITY OF PITTSFIELD \nDepartment of Public Works \u2013 Engineering Division 70 Allen\u0003Street\u0003Pitts\ufb01eld,\u0003MA\u0003(413)\u0003499-9327\u0003\nTo: U.S. Environmental Protection Agency, New England Region \nFrom: The City of Pitts\ufb01eld  Department of Public Works\u0003\nDate:\u0003July 30,\u00032025\u0003\nRe: Housatonic\u0003Rest of River (GECD850)\u0003Road Assessment Work Plan\u0003\nComments on the Road Assessment Work Plan \nBelow\u0003are\u0003the\u0003City\u2019s\u0003comments\u0003pertaining\u0003to\u0003the\u0003contents\u0003in\u0003the\u0003road\u0003assessment\u0003work plan\u0003\ndeveloped by Arcadis for General Electric Company dated June\u00032025.\u0003\n1. In\u0003the\u0003interest of transparency,\u0003The\u0003City of\u0003Pitts\ufb01eld\u0003is\u0003making\u0003it\u0003know\u0003to\u0003the\u0003U.S.\u0003\nEnvironmental\u0003Protection\u0003Agency\u0003and\u0003General\u0003Electric\u0003Company\u0003that the city has and is \ncontinuing\u0003contracted services with citylogix (f/k/a StreetScan)\u0003for road\u0003data\u0003collection\u0003which\u0003\nincludes pavement condition indexes for city streets. \n2.\u0003Speci\ufb01cally,\u0003what\u0003is\u0003being included under\u0003\u201cInfrastructure\u201d\u0003for\u0003the\u0003assessments\u0003(bridges,\u0003\nculverts, utility structures, etc.)?\u0003\na. The city would like to be present for the inspection of the small culverts on Holmes\u0003\nRoad and East New Lenox Road. \n3.\u0003The\u0003Massachusetts\u0003Department of\u0003Transportation\u0003owns\u0003the\u0003railroad bridge\u0003on\u0003Holmes\u0003Road \nin Pitts\ufb01eld;\u0003they should receive the pre and post condition assessment for that structure. \n4. Will preconstruction assessments be delayed\u0003or advanced if there are changes to the timing \nof a construction\u0003phase? The\u0003schedule\u0003included in\u0003the\u0003report\u0003is\u0003not\u0003rigid,\u0003but\u0003the\u0003anticipated\u0003\nschedule.\u0003",
+  "3": "Comments\u0003on\u0003Condition\u0003of\u0003Infrastructure\u0003in\u0003Pitts\ufb01eld\u0003\n1. Pomeroy\u0003Avenue (Preston to\u0003Holmes Road)\u0003\na. Single\u0003segment\u0003PCI 84\u0003\n2.\u0003Pomeroy\u0003Avenue \u2013 City Bridge P-10-023 (Between Preston Avenue\u0003and Holmes Road)\u0003\na. Last inspected by DOT\u0003on 10-24-2023\u0003\nb.\u0003Deck\u0003Condition:\u0003Good\u0003\nc. Superstructure: Good\u0003\nd. Substructure: Good\u0003\ne. Channel and Channel Protection: Good\u0003\n3.\u0003Holmes Road (Pomeroy to Lenox TL)\u0003\na. Pomeroy\u0003to\u0003R.R. Bridge ~ 0.7 miles\u0003\ni. Paved\u0003in 2024\u0003\nb.\u0003From R.R. Bridge to Lenox TL ~ 1.1 miles \ni. PCI range 50-70\u0003\n4. Utility Drive\u0003\na. Not included in Road\u0003Data Collection\u0003\nb.\u0003Poor condition with deep ruts\u0003along the length \nc. Private\u0003rail\u0003crossing,\u0003owned\u0003by the\u0003city,\u0003has\u0003view\u0003obscured\u0003by\u0003wooden\u0003ties looking\u0003\nnorth and overgrowth\u0003to the south.\u0003\nd. Road subbase is potentially unsuitable for increase in heavy\u0003construction vehicles.\u0003\ni. Based\u0003on record\u0003drawings\u0003road\u0003is\u00032.5\u201d\u0003\u2013 3\u201d\u0003HMA,\u00033\u201d\u0003crushed\u0003stone\u0003base,\u0003and\u0003\n12\u201d gravel subbase, over sandy loam\u0003native soils.\u0003\n5.\u0003East New Lenox Road \na. Crack and fog sealed in 2024\u0003\nb.\u0003PCI ranges 80-95\u0003\n6. P-10-055 Sackett Brook Culvert\u0003\na. Last inspected 02-28-2024\u0003\nb.\u0003New construction completed in Summer 2024\u0003\ni. Excellent condition \n7.\u0003Small drainage\u0003culverts\u0003\na. 3 Holmes Road\u0003\nb.\u00033 East New Lenox Road\u0003",
+  "4": "DD \nD D D \nDD \nD f----------------, \nf-----------+--1 I c ~~~0~~0 \u25a1 \u25a1 \nPAGE 1 OF 12MASSACHUSETTS DEPARTMENT OF TRANSPORTATION \nSTRUCTURES INSPECTION FIELD REPORT BR. DEPT. NO. \nP-10-023 \n2-DIST B.I.N. \n01 01R ROUTINE INSPECTION \nCITY/TOWN \nPITTSFIELD \n07-FACILITY CARRIED \nHWY   POMEROY AVE \n06-FEATURES INTERSECTED \nWATER E BR HOUSATONIC R \n43-STRUCTURE TYPE \n302 : Steel Stringer/Girder \n107-DECK TYPE \n1 : Concrete Cast-in-Place \n8.-STRUCTURE NO. \nP10023-01R-MUN-NBI \nMEMORIAL NAME/LOCAL NAME \n26-FUNCTIONAL CLASS \nUrban Collector \n22-OWNER 21-MAINTAINER \nCity/ Municipal City/ Municipal \n11-Kilo. POINT 41-STATUS\nA:OPEN000.000 \n27-YR BUILT 106-YR REBUILT \n1936 1993 \nDIST. BRIDGE INSPECTION ENGINEER \n90-ROUTINE INSP. DATE \nOCT 24, 2023 \nYR REHAB'D (NON 106) \n0000 \nL. A. Briggs \nTEAM LEADER \nTEAM MEMBERS \nR. Mancari \nM. RANZONI \nHighway A Highway A \nWEATHER TEMP. (air) \nSunny 14\u00b0C \nITEM 58 \nDECK \nCURB REVEAL \n7 ITEM 59 \nSUPERSTRUCTURE \n1.Stringers \n2.Floorbeams \n3.Floor System Bracing \n4.Girders or Beams \n5.Trusses - General \na. Upper Chords \nb. Lower Chords \nc. Web Members \nd. Lateral Bracing \ne. Sway Bracings \nf. Portals \ng. End Posts \n6.Pin & Hangers \nYear Painted 1993 \nCOLLISION DAMAGE: \nNone (X ) Minor ( \nLOAD DEFLECTION: \nNone (X ) Minor ( \nLOAD VIBRATION: \nNone (X ) Minor ( \n) \n) \n) \nPlease explain \nModerate ( ) Severe ( \nPlease explain \nModerate ( ) Severe ( \nPlease explain \nModerate ( ) Severe ( \n) \n) \n) \nDEF \n7 -1.Wearing Surface \n7 -2.Deck Condition \n8 -3.Stay in place forms \n7 -4.Curbs \nN -5.Median \n7 -6.Sidewalks \nN -7.Parapets \n6 -8.Railing \nN -9.Anti Missile Fence \nN -10.Drainage System \nN -11.Lighting Standards \n6 -12.Utilities \n6 -13.Deck Joints \n14. N -\n15. N -\n16. N -\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n7.Conn Plt's, Gussets & Angles \n8.Cover Plates \n9.Bearing Devices \n10.Diaphragms/Cross Frames \na. \nb. \nc. \nCondition of Welds N -\nCondition of Bolts N -\nCondition of Signs N -\n11. Rivets & Bolts \n12.Welds \n13.Member Alignment \n14.Paint/Coating \n15. \n7 \nAny Fracture Critical Member: (Y/N) \nAny Cracks: (Y/N) N \nN \nN \nN \nN \nN \nN \nN \nN \nN \nN \n7 \nN \nN \n8 \n8 \n8 \n8 \n8 \n7 \n8 \n7 \nN \nDEF \nN \nITEM 60 \nSUBSTRUCTURE \n1. Abutments \na. Pedestals \nb. Bridge Seats \nc. Backwalls \nd. Breastwalls \ne. Wingwalls \nf. Slope Paving/Rip-Rap \ng. Pointing \nh. Footings \ni. Piles \nj. Scour \nk. Settlement \nl. \nm. \n2. Piers or Bents \na. Pedestals \nb. Caps \nc. Columns \nd. Stems/Webs/Pierwalls \ne. Pointing \nf. Footing \ng. Piles \nh. Scour \ni. Settlement \nj. \nk. \n3. Pile Bents \na. Pile Caps \nb. Piles \nc. Diagonal Bracing \nd. Horizontal Bracing \ne. Fasteners \nCOLLISION DAMAGE: \nUNDERMINING (Y/N) If YES please explain \nSCOUR: Please explain \n)None ( Minor ( Moderate ( Severe ())) \n)None ( Minor ( Moderate ( Severe ())) \nN \nX \nX \nI-60 (Dive Report): N \n93B-U/W (DIVE) Insp \n7 \nDEF \n-\n-\nM-P \n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nDive Cur 7 \nN N \nN 7 \nN 7 \nN 7 \nN 7 \nN 8 \nN N \nN H \nN H \nN 8 \nN 7 \nN N \nN N \nN \nN N \nN N \nN N \nN N \nN N \nN N \nN N \nN N \nN N \nN N \nN N \nN \nN N \nN N \nN N \nN N \nN N \nI-60 (This Report): \n00/00/0000 \nN S \n190(In millimeters) \nAPPROACHES \na. Appr. Pavement Condition 7 -\nb. Appr. Roadway Settlement 8 -\nc. Appr. Sidewalk Settlement 6 M-P \nd. N -\nOVERHEAD SIGNS \n(Attached to bridge) \n(Y/N) N \n160 \nDEF \nDEF \n7 \nX=UNKNOWN N=NOT APPLICABLE H=HIDDEN/INACCESSIBLE R=REMOVED \nRTN(1)7-96",
+  "5": "riiiiiiii DJ_ \nII~ \n[J \n\u25a1\u25a1\u25a1 CJ \n\u25a1\u25a1\u25a1 CJ \nI I I \n~~c=J 00 I \nD \nn mm\u25a1 \nI \nD \n\u25a1 \u25a1 [J[JEL]c=J \nI I 00 \nI \nD \u25a1 1 I \nI I \nPAGE 2 OF 12 \nB.I.N. BR. DEPT. NO. 8.-STRUCTURE NO. INSPECTION DATE \n01R P-10-023 P10023-01R-MUN-NBI OCT 24, 2023 \nITEM 36 TRAFFIC SAFETY ACCESSIBILITY (Y/N/P) \n36 COND DEF7 Needed Used \nDate :10/10/2001 \nCONDITION RATING GUIDE (For Items 58, 59, 60 and 61) \nDEFECTS \nExcellent condition. \nNo problem noted. \nSome minor problems. \nStructural elements show some minor deterioration. \nAll primary structural elements are sound but may have minor section loss, cracking, spalling or scour. \nAdvanced section loss, deterioration, spalling or scour. \nLoss of section, deterioration, spalling or scour have seriously affected primary structural components.  Local failures are possible. Fatigue cracks\nin steel or shear cracks in concrete may be present. \nAdvanced deterioration of primary structural elements. Fatigue cracks in steel or shear cracks in concrete may be present or scour may have \nremoved substructure support. Unless closely monitored it may be necessary to close the bridge until corrective action is taken. \nMajor deterioration or section loss present in critical structural components or obvious vertical or horizontal movement affecting structure stablility.  \nBridge is closed to traffic but corrective action may put it back in light service. \nOut of service - beyond corrective action. \nCITY/TOWN \nPITTSFIELD \nITEM 61 \nCHANNEL &  \nCHANNEL PROTECTION \n1.Channel Scour \n2.Embankment Erosion \n3.Debris \n4.Vegetation \n5.Utilities \n6.Rip-Rap/Slope Protection \n7.Aggradation \n8.Fender System \nSTREAM FLOW VELOCITY: \nTidal ( ) High ( ) Moderate ( \nITEM 61 (Dive Report): N \n93b-U/W INSP. DATE: \nRATING \nRating Report (Y/N): \nDate: 10/01/2002 \nA. Bridge Railing \nB. Transitions \n0 \n0 \n6 \n8 \n-\n-\nLift Bucket \nLadder \nN \nN \nN \nN \nDive Cur DEF C. Approach Guardrail 0 7 - Boat N N \nN 7 - D. Approach Guardrail Ends 0 8 - Waders N N \nN 8 - WEIGHT POSTING Not Applicable X Inspector 50 Y Y \nN 8 - H 3 3S2 Single Rigging N N \nN 8 - Actual Posting N N N N Staging N N \nN N - Recommended Posting N N N N Traffic Control RR Flagger Y N Y N \nN 8 - Waived Date: 00/00/0000 EJDMT Date: 00/00/0000 Police Y Y \nN 8 - At bridge Other Advance Other: \nN N - Signs In Place (Y=Yes,N=No, E W E W N N \nNR=NotRequired) \nLegibility/\nVisibility TOTAL HOURS 8 \nCLEARANCE POSTING \nNot X ft \nN \nin ft \nS \nin meter \nPLANS (Y/N): Y \n) Low ( X ) None ( ) \nApplicableActual Field Measurement \nPosted Clearance \nAt bridge \n0 \n0 \n0 \n0 \nAdvance \n(V.C.R.) \nTAPE#: \n(Y/N): N \nITEM 61 (This Report): 7 Signs In Place (Y=Yes,N=No, \nNR=Not Required) \nN S N S \nList of field tests performed: \n00/00/0000 Legibility/ Visibility \nIf YES please give priority: \nY Recommend for Rating or Rerating (Y/N): N HIGH ( ) MEDIUM ( ) LOW ( ) \nREASON: \nInspection data at time of existing rating \nI 58: 8 I 59: 8 I 60: 7 \nCODE CONDITION \nN NOT APPLICABLE \nG 9 EXCELLENT \nG 8 VERY GOOD \nG 7 GOOD \nF 6 SATISFACTORY \nF 5 FAIR \nP 4 POOR \nP 3 SERIOUS \nC 2 CRITICAL \n\"IMMINENT\" FAILURE C 1 \n0 FAILED \nDEFICIENCY REPORTING GUIDE \nDEFICIENCY:           A defect in a structure that requires corrective action. \nCATEGORIES OF DEFICIENCIES:           \nDeficiencies which are minor in nature, generally do not impact the structural integrity of the bridge and could easily be repaired. Examples include but are not limited to: Spalled concrete, Minor pot \nholes, Minor corrosion of steel, Minor scouring, Clogged drainage, etc.M= Minor Deficiency -\nDeficiencies which are more extensive in nature and need more planning and effort to repair. Examples include but are not limited to: Moderate to major deterioration in concrete, Exposed and \ncorroded rebars, Considerable settlement, Considerable scouring or undermining, Moderate to extensive corrosion to structural steel with measurable loss of section, etc. S= Severe/Major Deficiency -\nA deficiency in a structural element of a bridge that poses an extreme unsafe condition due to the failure or imminent failure of the element which will affect the structural integrity \nof the bridge.C-S= Critical Structural Deficiency -\nA deficiency in a component or element of a bridge that poses an extreme hazard or unsafe condition to the public, but does not impair the structural integrity of the bridge. Examples \ninclude but are not limited to: Loose concrete hanging down over traffic or pedestrians, A hole in a sidewalk that may cause injuries to pedestrians, Missing section of bridge railing, \netc. \nC-H= Critical Hazard Deficiency -\nURGENCY OF REPAIR:       \nI = Immediate-  [Inspector(s) immediately contact District Bridge Inspection Engineer (DBIE) to report the Deficiency and to receive further instruction from him/her]. \nA = ASAP-  [Action/Repair should be initiated by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) upon receipt of the Inspection Report]. \nP = Prioritize-  [Shall be prioritized by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) and repairs made when funds and/or manpower is available]. \nRTB(2)04-07",
+  "6": "PAGE 3 OF 12 \nCITY/TOWN B.I.N. BR. DEPT. NO. 8.-STRUCTURE NO. INSPECTION DATE \nPITTSFIELD 01R P-10-023 P10023-01R-MUN-NBI OCT 24, 2023 \nREMARKS \nBRIDGE ORIENTATION \nPomeroy Avenue travels west and east. The East Branch of the Housatonic River flows from north to south. \nThis single span structure consists of seven weathering steel beams with welded cover plates supporting a \nreinforced concrete deck with an asphalt wearing surface. The beams and bays are numbered from north to \nsouth, upstream to downstream, in accordance with the plans. See photos 1 & 2. \nITEM 58 - DECK \nItem 58.1 - Wearing Surface \nAt the east deck joint, the wearing surface is pulling away from the armor, with cracking and patches. See \nphoto 3. \nItem 58.2 - Deck Condition \nBoth deck overhangs have randomly spaced transverse hairline cracks with efflorescence that extend up the \nfascias. \nAll bays have stay in place forms. See photo 2. \nItem 58.4 - Curbs \nIn the south curb, all of the masonry joints have minor vegetation. \nIn the north curb, between the curb and sidewalk, there is a moderate amount of vegetation. See photo 4. \nThe southwest and northeast approach curbs are tipped toward the roadway, up to 2\". \nItem 58.6 - Sidewalks \nThe both sidewalks have longitudinal and transverse hairline cracks. \nThe north sidewalk, adjacent to the curb, has scaled areas, full length x up to 2\" wide x 1\" deep, with light \nvegetation growth. See photo 4. \nBoth sidewalk fascias have vertical hairline cracks that line up with cracks in the deck overhangs. \nItem 58.8 - Railing \nNorth Railing \nThe top rail has several minor dents, full length. \nThe 4th panel from the west has several balusters with minor damage. \nThe east end post, around the bottom rail, has a scaled area, 10\" wide x 6\" high x 2\" deep. \nSouth Railing \nThe 6th panel from the west has balusters that are not fully secured. \nItem 58.12 - Utilities \nIn bay 1, the second bracket from the west is severely rusted with holes throughout the web. The utility is \nlocated directly under a set of deck weeps. See photo 5. \nIn bay 1, the water main insulation has been repaired. \nREM.(2)7-96",
+  "7": "PAGE 4 OF 12 \nCITY/TOWN B.I.N. BR. DEPT. NO. 8.-STRUCTURE NO. INSPECTION DATE \nPITTSFIELD 01R P-10-023 P10023-01R-MUN-NBI OCT 24, 2023 \nREMARKS \nItem 58.13 - Deck Joints \nThe east deck joint is filled with sand and debris. See photo 3. \nAt the east deck joint, the steel headers have minor gouges, up to 4\" wide x 1/2\" deep, due to plow damage. \nAPPROACHES \nApproaches a - Appr. Pavement Condition \nAt the east deck joint, the approach pavement is pulling away from the armor, with cracking and patches. \nSee photo 3. \nApproaches c - Appr. Sidewalk Settlement \nThe southeast corner is settled, 2\". \nThe southwest corner is settled, 2\". The approach walkway in this area is dirt / grass. See photo 6. \nITEM 59 - SUPERSTRUCTURE \nItem 59.4 - Girders or Beams \nBeam 1, at the east end, has minor laminating rust in the painted section near the bottom flange, 6' long. See \nphoto 7. \nBeams 1 & 2, at the west end, have laminated rust on the bottom flanges, up to 5' long, due to leakage from \nthe deck weeps. \nItem 59.9 - Bearing Devices \nAt the east abutment, the sliding plate bearings are in expansion toward the backwall, approximately 1\" past \ncenter. \nItem 59.12 - Welds \nAt the east end of beam 1, the cover plate welds have rust with delamination. See photo 7. \nItem 59.13 - Member Alignment \nRefer to Item 59.9 - Bearing Devices. \nItem 59.14 - Paint/Coating \nThe weathering steel beams have regular dark patina. \nThe beam ends are painted. \nBeam 1, at the east end, mostly along the bottom of the web, has peeling in the paint and patina failure, 6' \nlong. See photo 7. \nITEM 60 - SUBSTRUCTURE \nItem 60.1 - Abutments \nItem 60.1.b - Bridge Seats \nThe west seat, at the north end, has a large amount of standing water and active leakage. \nRefer to Item 60.1.d - Breastwalls. \nREM.(2)7-96",
+  "8": "PAGE 5 OF 12 \nCITY/TOWN B.I.N. BR. DEPT. NO. 8.-STRUCTURE NO. INSPECTION DATE \nPITTSFIELD 01R P-10-023 P10023-01R-MUN-NBI OCT 24, 2023 \nREMARKS \nItem 60.1.c - Backwalls \nAt both backwalls, in bay 1 around the utility pipe, the bricks and mortar are deteriorated. Fill from below the \napproach sidewalks is spilling through in these areas. See photo 5. \nEast Backwall \nIn bays 2 - 4 & 6, there are full height vertical hairline cracks with efflorescence. \nBay 4 has a full height vertical crack, 1/16\" wide. \nBay 5 has two vertical hairline cracks. \nWest Backwall \nBays 2, 3, 5, & 6 have full height vertical hairline cracks with efflorescence. \nBay 4 has two vertical hairline cracks with efflorescence. \nItem 60.1.d - Breastwalls \nBoth sides, in all bays, have vertical cracks in the newer sections, 1/16\" wide x 3' high. These cracks are \nnear the steps in the seats. \nThe east breastwall, near the south drain pipe, has a scaled area, 1' diameter x 1\" deep. \nThe east breastwall, at the north end, has a full length horizontal hairline crack with efflorescence at the pour \njoint and hairline mapcracking, 12' long. \nItem 60.1.e - Wingwalls \nThe northeast wingwall has moderate mapcracking with efflorescence. At the end of the wingwall, the top is \nscaled 8' long x full width x 4\" deep. \nThe southeast wingwall is scaled at the top, 4' long x 18\" high x 1\" deep, 6' from the breastwall. \nItem 60.1.h - Footings \nThe footings are hidden by design. \nItem 60.1.i - Piles \nThe piles are hidden by design. \nTRAFFIC SAFETY \nItem 36a - Bridge Railing \nThe bridge railings consist of type AL-3 aluminum rails, with balusters, tied into the tapered concrete end \nposts and mounted on the sidewalks. Refer to Item 58.8 - Railing. \nItem 36b - Transitions \nThe transitions consist of nested steel W-beam panels tied into the concrete end posts and mounted on steel \nposts with steel blockouts, spaced at 3'. \nItem 36c - Approach Guardrail \nThe approach guardrails consist of single steel W-beam panels mounted on steel posts with steel blockouts, \nspaced at 6'. \nREM.(2)7-96",
+  "9": "PAGE 6 OF 12 \nCITY/TOWN B.I.N. BR. DEPT. NO. 8.-STRUCTURE NO. INSPECTION DATE \nPITTSFIELD 01R P-10-023 P10023-01R-MUN-NBI OCT 24, 2023 \nREMARKS \nThe northeast approach guardrail has minor damage to one panel. \nItem 36d - Approach Guardrail Ends \nThe southwest and northeast approach guardrails have buried ends, swept from traffic. \nThe southeast and northwest approach guardrails have steel terminal ends, swept from traffic. \nSketch / Chart / Photo Log \nSketch 1 : Framing plan. \nChart 1 : Channel profile readings. \nPhoto 1 : General topside, looking west. \nPhoto 2 : Typical underside, looking east. \nPhoto 3 : East deck joint filled with sand and debris. Note the approach pavement pulling away from the \narmor and patches. \nPhoto 4 : Vegetation growing between the north sidewalk and curb. \nPhoto 5 : Rusted utility support at the west end of bay 1. Also, note the fill spilling through the utility bay \nin the backwall. \nPhoto 6 : Approach sidewalk settlement at the west end of the south sidewalk. \nPhoto 7 : Rusting with delamination at the east end of beam 1. Also, note the delamination in the cover \nplate and the associated welds. \nREM.(2)7-96",
+  "10": "Flow \nBeam 1 \\ \nBeam 2 \nWest abutment Beam 3 \nBeam 4 \n------------------------------------------------------------------ --------\nCL Pomeroy Ave \nBeam 5 \nBeam 6 \nBeam 7 \nPAGE 7 OF 12 \nCITY/TOWN B.I.N. BR. DEPT. NO. 8.-STRUCTURE NO. INSPECTION DATE \nPITTSFIELD 01R P-10-023 P10023-01R-MUN-NBI OCT 24, 2023 \nSKETCHES \nSketch 1: Framing plan. \nREM.(2)2-21",
+  "11": "D01006 Channel Profile Readings \nSouth Fascia North Fascia \nDATE West Abutment 1/4 span 1/2 span 3/4 span East Abutment West Abutment 1/4 span 1/2 span 3/4 span East Abutment \n10/S/23 8.8 15.8 18.0 18.0 11.3 10.0 15.3 18.0 16.3 12.0 \nNOTES: \n\u2022All readings in decimal feet. \n..--...c:::~~:i_.,----,-Datum \nStream bed \nPAGE 8 OF 12 \nCITY/TOWN B.I.N. BR. DEPT. NO. 8.-STRUCTURE NO. INSPECTION DATE \nPITTSFIELD 01R P-10-023 P10023-01R-MUN-NBI OCT 24, 2023 \nCHARTS \nChart 1: Channel profile readings. \nREM.(2)2-21",
+  "12": "PAGE 9 OF 12 \nCITY/TOWN \nPITTSFIELD \nB.I.N. \n01R \nBR. DEPT. NO. \nP-10-023 \n8.-STRUCTURE NO. \nP10023-01R-MUN-NBI \nINSPECTION DATE \nOCT 24, 2023 \nPhoto 1: \nPhoto 2: \nPHOTOS \nGeneral topside, looking west. \nTypical underside, looking east. \nREM.(2)7-96",
+  "13": "PAGE 10 OF 12 \nCITY/TOWN \nPITTSFIELD \nB.I.N. \n01R \nBR. DEPT. NO. \nP-10-023 \n8.-STRUCTURE NO. \nP10023-01R-MUN-NBI \nINSPECTION DATE \nOCT 24, 2023 \nPhoto 3: \nPhoto 4: \nPHOTOS \nEast deck joint filled with sand and debris. Note the approach \npavement pulling away from the armor and patches. \nVegetation growing between the north sidewalk and curb. \nREM.(2)7-96",
+  "14": "PAGE 11 OF 12 \nCITY/TOWN \nPITTSFIELD \nB.I.N. \n01R \nBR. DEPT. NO. \nP-10-023 \n8.-STRUCTURE NO. \nP10023-01R-MUN-NBI \nINSPECTION DATE \nOCT 24, 2023 \nPhoto 5: \nPhoto 6: \nPHOTOS \nRusted utility support at the west end of bay 1. Also, note the fill \nspilling through the utility bay in the backwall. \nApproach sidewalk settlement at the west end of the south sidewalk. \nREM.(2)7-96",
+  "15": "PAGE 12 OF 12 \nCITY/TOWN \nPITTSFIELD \nB.I.N. \n01R \nBR. DEPT. NO. \nP-10-023 \n8.-STRUCTURE NO. \nP10023-01R-MUN-NBI \nINSPECTION DATE \nOCT 24, 2023 \nPhoto 7: \nPHOTOS \nRusting with delamination at the east end of beam 1. Also, note the \ndelamination in the cover plate and the associated welds. \nREM.(2)7-96",
+  "16": "DD \nMlchaet 'Pf5 McCabe \nD D D \nDD \nD \nf-----------+--1 I c ~~~0~~0 \u25a1 \u25a1 \nPAGE 1 OF 5MASSACHUSETTS DEPARTMENT OF TRANSPORTATION \nSTRUCTURES INSPECTION FIELD REPORT BR. DEPT. NO. \nP-10-055 \n2-DIST B.I.N. \n01 C53 ROUTINE INSPECTION \nITEM 60 \n21-MAINTAINER \nTEMP. (air) \nTEAM LEADER \nTEAM MEMBERS \nDIST. BRIDGE INSPECTION ENGINEER L. A. Briggs \nR. Mancari \nCity/ Municipal\nHighway A \nM. RANZONI \n9 9 \n7\u00b0C \nfor LAB\nD:OPEN \n106-YR REBUILT \n0000 \n000.000 \n27-YR BUILT \n2023 \nSUBSTRUCTURE \n1. Abutments \na. Pedestals \nb. Bridge Seats \nc. Backwalls \nd. Breastwalls \ne. Wingwalls \nf. Slope Paving/Rip-Rap \ng. Pointing \nh. Footings \ni. Piles \nj. Scour \nk. Settlement \nl. \nm. \na. Pedestals \nb. Caps \nc. Columns \nd. Stems/Webs/Pierwalls \ne. Pointing \nf. Footing \ng. Piles \nh. Scour \ni. Settlement \nj. \nk. \na. Pile Caps \nb. Piles \nc. Diagonal Bracing \nd. Horizontal Bracing \ne. Fasteners \nCITY/TOWN \nPITTSFIELD \n07-FACILITY CARRIED \nHWY  E NEW LENOX \n06-FEATURES INTERSECTED \nWATER SACKETT BROOK     \n43-STRUCTURE TYPE506 : Prestressed Concrete Box Beam or Girders - Single\nor Spread \n107-DECK TYPE \n1 : Concrete Cast-in-Place \nITEM 58 \nDECK \nCURB REVEAL \n9 \n8.-STRUCTURE NO. \nITEM 59 \nP10055-C53-MUN-DES \nMEMORIAL NAME/LOCAL NAME \n26-FUNCTIONAL CLASS \nUrban Local \n22-OWNER \nCity/ Municipal\nHighway A \nWEATHER \nRain \nSUPERSTRUCTURE \n1.Stringers \n2.Floorbeams \n3.Floor System Bracing \n4.Girders or Beams \n5.Trusses - General \na. Upper Chords \nb. Lower Chords \nc. Web Members \nd. Lateral Bracing \ne. Sway Bracings \nf. Portals \ng. End Posts \n6.Pin & Hangers \nN \nN \nN \nN \nN \nN \nN \nN \nN \nN \nN \n9 \nN \nN \nN \nN \nN \n7.Conn Plt's, Gussets & Angles \n8.Cover Plates \n9.Bearing Devices \n10.Diaphragms/Cross Frames \n11. Rivets & Bolts \n12.Welds \n13.Member Alignment \n14.Paint/Coating \n15. \nN \nN \nN \n9 \nN \nAny Fracture Critical Member: (Y/N) \nAny Cracks: (Y/N) N \n11-Kilo. POINT 41-STATUS \nDEF \nN \n90-ROUTINE INSP. DATE \nFEB 28, 2024 \nYR REHAB'D (NON 106) \n0000 \nDEF \nDive Cur 9 \nN N \nN N \nN N \nN 9 \nN 9 \nN 9 \nN N \nN H \nN H \nN 9 \nN 9 \nN N \nN N \n2. Piers or Bents N \nN N \nN N \nN N \nN N \nN N \nN N \nN N \nN N \nN N \nN N \nN N \n3. Pile Bents N \nN N \nN N \nN N \nN N \nN N \nDEF \n1.Wearing Surface 9 -\n2.Deck Condition 9 -\n3.Stay in Place Forms 9 -\n4.Curbs 9 -\n5.Median N -\n6.Sidewalks N -\n7.Parapets N -\n8.Railing 9 -\n9.Anti Missile Fence N -\n10.Drainage System N -\n11. Lighting Standards N -\n12.Utilities 9 -\n13.Deck Joints N -\n14. N -\n15. N -\n16. N -\nOVERHEAD SIGNS (Y/N)\n(Attached to bridge) \n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nE W \nN(In millimeters) \nAPPROACHES \n200 \nDEF \na. Appr. Pavement Condition 9 -\nb. Appr. Roadway Settlement 9 -\nc. Appr. Sidewalk Settlement N -\nd. N -\nN \nDEF \na. \nb. \nc. \nCondition of Welds N -\nCondition of Bolts N -\nCondition of Signs N -\nCOLLISION DAMAGE: \nUNDERMINING (Y/N) If YES please explain \nSCOUR: Please explain \n)None ( Minor ( Moderate ( Severe ())) \n)None ( Minor ( Moderate ( Severe ())) \nN \nX \nX \nI-60 (Dive Report): N \n93B-U/W (DIVE) Insp \nI-60 (This Report): \n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nNYear Painted \nCOLLISION DAMAGE: Please explain \nNone (X ) Minor ( ) Moderate ( ) Severe ( ) \nLOAD DEFLECTION: Please explain \nNone (X ) Minor ( ) Moderate ( ) Severe ( ) \nLOAD VIBRATION: Please explain \nNone (X ) Minor ( ) Moderate ( ) Severe ( ) \n9 \n00/00/0000 \nX=UNKNOWN N=NOT APPLICABLE H=HIDDEN/INACCESSIBLE R=REMOVED \nRTN(1)7-96",
+  "17": "riiiiiiii DJ_ \nII~ \n[J \n\u25a1\u25a1\u25a1 CJ \n\u25a1\u25a1\u25a1 CJ \nI I I \n~~c=J 00 I \nD \nn mm\u25a1 \nI \nD \n\u25a1 \u25a1 [J[JEL]c=J \nI I 00 \nI \nD \u25a1 1 I \nI I \nPAGE 2 OF 5 \nB.I.N. BR. DEPT. NO. 8.-STRUCTURE NO. INSPECTION DATE \nC53 P-10-055 P10055-C53-MUN-DES FEB 28, 2024 \nITEM 36 TRAFFIC SAFETY ACCESSIBILITY (Y/N/P) \n36 COND DEF9 Needed Used \nDate :00/00/0000 \nCONDITION RATING GUIDE (For Items 58, 59, 60 and 61) \nDEFECTS \nExcellent condition. \nNo problem noted. \nSome minor problems. \nStructural elements show some minor deterioration. \nAll primary structural elements are sound but may have minor section loss, cracking, spalling or scour. \nAdvanced section loss, deterioration, spalling or scour. \nLoss of section, deterioration, spalling or scour have seriously affected primary structural components.  Local failures are possible. Fatigue cracks\nin steel or shear cracks in concrete may be present. \nAdvanced deterioration of primary structural elements. Fatigue cracks in steel or shear cracks in concrete may be present or scour may have \nremoved substructure support. Unless closely monitored it may be necessary to close the bridge until corrective action is taken. \nMajor deterioration or section loss present in critical structural components or obvious vertical or horizontal movement affecting structure stablility.  \nBridge is closed to traffic but corrective action may put it back in light service. \nOut of service - beyond corrective action. \nCITY/TOWN \nPITTSFIELD \nITEM 61 \nCHANNEL &  \nCHANNEL PROTECTION \n1.Channel Scour \n2.Embankment Erosion \n3.Debris \n4.Vegetation \n5.Utilities \n6.Rip-Rap/Slope Protection \n7.Aggradation \n8.Fender System \nSTREAM FLOW VELOCITY: \nTidal ( ) High ( ) Moderate ( \nITEM 61 (Dive Report): N \n93b-U/W INSP. DATE: \nRATING \nRating Report (Y/N): \nDate: 00/00/0000 \nA. Bridge Railing \nB. Transitions \n0 \n0 \n9 \nN \n-\n-\nLift Bucket \nLadder \nN \nN \nN \nN \nDive Cur DEF C. Approach Guardrail 0 N - Boat N N \nN 9 - D. Approach Guardrail Ends 0 N - Waders P N \nN 9 - WEIGHT POSTING Not Applicable X Inspector 50 N N \nN 9 - H 3 3S2 Single Rigging N N \nN 9 - Actual Posting N N N N Staging N N \nN N - Recommended Posting N N N N Traffic Control RR Flagger N N N N \nN 9 - Waived Date: 00/00/0000 EJDMT Date: 00/00/0000 Police N N \nN 9 - At bridge Other Advance Other: \nN N - Signs In Place (Y=Yes,N=No, N S N S \nNR=NotRequired) \nLegibility/\nVisibility TOTAL HOURS 8 \nCLEARANCE POSTING \nNot X ft \nE \nin ft \nW \nin meter \nPLANS (Y/N): Y \n) Low ( X ) None ( ) \nActual Field Measurement \nPosted Clearance \nAt bridge \n0 \n0 \n0 \n0 \nAdvance \n(V.C.R.) \nTAPE#: \n(Y/N): N \nITEM 61 (This Report): 9 Signs In Place (Y=Yes,N=No, \nNR=Not Required) \nE W E W \nList of field tests performed: \n00/00/0000 Legibility/ Visibility \nIf YES please give priority: \nN Recommend for Rating or Rerating (Y/N): N HIGH ( ) MEDIUM ( ) LOW ( ) \nREASON: \nInspection data at time of existing rating \nI 58: - I 59: - I 60: -\nCODE CONDITION \nN NOT APPLICABLE \nG 9 EXCELLENT \nG 8 VERY GOOD \nG 7 GOOD \nF 6 SATISFACTORY \nF 5 FAIR \nP 4 POOR \nP 3 SERIOUS \nC 2 CRITICAL \n\"IMMINENT\" FAILURE C 1 \n0 FAILED \nDEFICIENCY REPORTING GUIDE \nDEFICIENCY:           A defect in a structure that requires corrective action. \nCATEGORIES OF DEFICIENCIES:           \nDeficiencies which are minor in nature, generally do not impact the structural integrity of the bridge and could easily be repaired. Examples include but are not limited to: Spalled concrete, Minor pot \nholes, Minor corrosion of steel, Minor scouring, Clogged drainage, etc.M= Minor Deficiency -\nDeficiencies which are more extensive in nature and need more planning and effort to repair. Examples include but are not limited to: Moderate to major deterioration in concrete, Exposed and \ncorroded rebars, Considerable settlement, Considerable scouring or undermining, Moderate to extensive corrosion to structural steel with measurable loss of section, etc. S= Severe/Major Deficiency -\nA deficiency in a structural element of a bridge that poses an extreme unsafe condition due to the failure or imminent failure of the element which will affect the structural integrity \nof the bridge.C-S= Critical Structural Deficiency -\nA deficiency in a component or element of a bridge that poses an extreme hazard or unsafe condition to the public, but does not impair the structural integrity of the bridge. Examples \ninclude but are not limited to: Loose concrete hanging down over traffic or pedestrians, A hole in a sidewalk that may cause injuries to pedestrians, Missing section of bridge railing, \netc. \nC-H= Critical Hazard Deficiency -\nURGENCY OF REPAIR:       \nI = Immediate-  [Inspector(s) immediately contact District Bridge Inspection Engineer (DBIE) to report the Deficiency and to receive further instruction from him/her]. \nA = ASAP-  [Action/Repair should be initiated by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) upon receipt of the Inspection Report]. \nP = Prioritize-  [Shall be prioritized by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) and repairs made when funds and/or manpower is available]. \nRTB(2)04-07",
+  "18": "PAGE 3 OF 5 \nCITY/TOWN B.I.N. BR. DEPT. NO. 8.-STRUCTURE NO. INSPECTION DATE \nPITTSFIELD C53 P-10-055 P10055-C53-MUN-DES FEB 28, 2024 \nREMARKS \nBRIDGE ORIENTATION \nEast New Lenox Road travels north and south. Sackett Brook flows from east to west. This single span \nbridge is still under construction. The beams and bays are numbered from west to east, downstream to \nupstream, in accordance with the plans. See photos 1 & 2 and sketch 1. \nGENERAL REMARKS \nThis structure is still under construction and many items are hidden by form work or not yet completed. The \ncondition ratings are based on what is currently visible and carrying traffic. Temporary construction items will \nnot be rated. Beams 1 & 2 are open to traffic. Beams 3-5 are still under construction. \nITEM 60 - SUBSTRUCTURE \nItem 60.1 - Abutments \nItem 60.1.h - Footings \nThe footings are hidden by design. \nItem 60.1.i - Piles \nThe piles are hidden by design. \nTRAFFIC SAFETY \nItem 36a - Bridge Railing \nThe completed west portion of bridge railing consists of S3-TL4 type railing bolted to the reinforced concrete \nrail base. The temporary east railing consists of Jersey Barriers. Refer to item 59.9 - Railing. \nItem 36b - Transitions \nThe permanent transitions are not built yet. \nItem 36c - Approach Guardrail \nThe permanent approach guardrails are not built yet. \nItem 36d - Approach Guardrail Ends \nThe permanent approach guardrail ends are not built yet. \nSketch / Photo Log \nSketch 1 : Framing plan. \nPhoto 1 : General topside, looking south. \nPhoto 2 : General underside, looking south. \nREM.(2)7-96",
+  "19": "zi-\nit \nRow \nl \nI I \nBeam S (propose<l) \nNorth abutment \nSouth abutment \nBeam 4 (propose<l) \nBeam 3 (propose<l) \nBeam 2 \nCL East New Lenox Rd \n11' I ne Beam 1 \nl I \nPAGE 4 OF 5 \nCITY/TOWN B.I.N. BR. DEPT. NO. 8.-STRUCTURE NO. INSPECTION DATE \nPITTSFIELD C53 P-10-055 P10055-C53-MUN-DES FEB 28, 2024 \nSKETCHES \nSketch 1: Framing plan. \nREM.(2)2-21",
+  "20": "PAGE 5 OF 5 \nCITY/TOWN \nPITTSFIELD \nB.I.N. \nC53 \nBR. DEPT. NO. \nP-10-055 \n8.-STRUCTURE NO. \nP10055-C53-MUN-DES \nINSPECTION DATE \nFEB 28, 2024 \nPhoto 1: \nPhoto 2: \nPHOTOS \nGeneral topside, looking south. \nGeneral underside, looking south. \nREM.(2)7-96",
+  "21": "\u25a1 \n\u25a1 \n\u25a1 \n\u25a1 \n\u25a1 \nNational Bridge Element Inspection \nBDEPT# P-10-055 Date 02/28/2024 \nB.I.N. C53 District Bridge Inspection Eng'r Laurie A. Briggs \nItem 8 P10055-C53-MUN-DES Inspecting Agency Mass. Highway Dept. \nSpan Group 1 Team Leader Reed Mancari \nTown Pittsfield Team Matthew Ranzoni \nDistrict 1 Member(s) \nEl # Element Name Units Env. Total Q. % or Q State 1 State 2 State 3 State 4 \n12 Re Concrete Deck sq feet 2 531.000 % 531.000 \nNotes : \n104 Pre Clsd Box Girder feet 2 89.000 % 89.000 \nNotes : \n215 Re Conc Abutment feet 2 14.000 % 14.000 \nNotes : \n310 Elastomeric Bearing each 2 10 % 10 \nNotes : \n330 Metal Bridge Railing feet 2 64.000 % 64.000 \nNotes : \nPage 7",
+  "22": "Condition\nReport Date: February 28, 2024 \nState Information Classification Code \nBDEPT#= P10055 Agency Br.No. \nTown= Pitts\ufb01eld L.O. \nB.I.N= C53 AASHTO= 000.0 \nRANK= 0 H.I.= 0 FHWA Select List= N (6/21/17)\nIdentification \nP10055C53MUNDES(8) Structure Number \n151000000(5) Inventory Route \n01(2) State Highway Department District \n003 (4) Place code 53960(3) County Code \n(6) Features Intersected WATER SACKETT BROOK \n(7) Facility Carried HWY E NEW LENOX \n(9) Location .7 MI S OF WILLIAM ST \n(11) Kilometerpoint 0000.000 \n(12) Base Highway Network N \n(13) LRS Inventory Route & Subroute \n(58) Deck(16) Latitude 42 DEG 25 MIN 28.25 SEC 9 \n(59) Superstructure(17) Longitude 73 DEG 13 MIN 30.97 SEC 9 \n(60) Substructure(98) Border Bridge State Code Share % 9 \n(61) Channel & Channel Protection(99) Border Bridge Structure No. # 9 \n(62) Culverts NStructure Type and Material Load Rating and Posting Code \n(43) Structure Type Main: Prestressed Concrete Code 506 HL-93(31) Design Load - A \nBox Beam - Spread Jointless bridge type: Not applicable (63) Operating Rating Method -\n(64) Operating Rating 0 \nCode \n(44) Structure Type Appr: INTEGRAL (weak axis)\n(65) Inventory Rating Method -\n(45) Number of spans in main unit 1 000 (66) Inventory Rating 0 \n(46) Number of approach spans 0000 (70) Bridge Posting 0 \n(107) Deck Structure Type - Concrete Cast-in-Place Code 1 (41) Structure - Open with shoring D \nAppraisal Code(108) Wearing Surface / Protective System: \n(112) NBIS Bridge Length N \n(104) Highway System N \n(26) Functional Class - Urban Local 19 \n(100) Defense Highway 0 \n(101) Parallel Structure N \n(102) Direction of Traffic - 2-way traffic 1 lane for 2 way2 \n(103) Temporary Structure N \n(105) Federal Lands Highways 0 \n(110) Designated National Network N \n(20) Toll - On free road 3 \n(21) Maintain - City/Municipal Highway A 04 \n(22) Owner - City/Municipal Highway A 04 \n(37) Historical Significance \nCondition Code \n(67) Structural Evaluation 0A) Type of wearing surface - Code 6 (68) Deck Geometry NB) Type of membrane - Code 3 (69) Underclearances, vert. and horiz. NC) Type of deck protection - Code \n1 (71) Waterway adequacyAge and Service 7 \n(72) Approach Roadway Alignment \n(27) Year Built 2023 0000 7(36) Traffic Safety Features \n(106) Year Reconstructed 0000 0  0  0  0(113) Scour Critical Bridges \n(42) Type of Service: On - Highway Inspections2/28/24 \n3 \n2 \nUnder - Waterway Code 15 \n(28) Lanes: On Structure 00 Under structure 00 \n(29) Average Daily Traffic 003621 \n(30) Year of ADT 2017 (109) Truck ADT 06 % \n(19) Bypass, detour length 012 KM \nGeometric Data \n(48) Length of maximum span 13.5 0000.0M \n(49) Structure Length 14.6 00000.0M \n(50) Curb or sidewalk: Left 00.0 M Right .3 00.0M \n(90) Inspection Date 00/00/00 (91) Frequency 24 00 MO \n(92) Critical Feature Inspection: (93) CFI DATE \n(A) Fracture Critical Detail N 00 MO A) 00/00/00 \n(B) Underwater Inspection N 00 MO B) 00/00/00 \n(C) Other Special Inspection N 00 MO C) 00/00/00 \n(*) Other Inspection (Lane width) N 00 MO *) 11/06/23 \n(*) Closed Bridge N 00 MO *) 00/00/00 \n(*) UW Special Inspection N 00 MO *) 00/00/00 \n(*) Damage Inspection MO *) 00/00/00 \nRating Loads \n00/00/00 \n(51) Bridge Roadway Width Curb to Curb \n(52) Deck Width Out to Out \n(32) Approach Roadway Width (w/shoulders) \n(33) Bridge Median -\n(34) Skew 00 DEG (35) Structure Flared \n(10) Inventory Route MIN Vert Clear \n(47) Inventory Route Total Horiz Clear \n(53) Min Vert Clear Over Bridge Rdwy \n(54) Min Vert Underclear ref \n(55) Min Lat Underclear RT ref \n(56) Min Lat Underclear LT \nNavigation Data \n(38) Navigation Control - No navigation control on waterway \n(111) Pier Protection \n(39) Navigation Vertical Clearance \n(116) Vert-lift Bridge Nav Min Vert Clear \n(40) Navigation Horizontal Clearance \n3.3 000.0M \n4.2 000.0M \n3.3 000.0M \nReport Date \nOperating \nInventory \n00/00/00 H20 \n0.0 \n0.0 \nType 3 \n0.0 \n0.0 \nType 3S2 \n0.0 \n0.0 \nType HS \n0.0 \n0.0 \nCode Field Posting \nN Status Posting Date 00/00/00 \n99.9 00.00M 2 Axle 3 Axle 5 Axle Single \n3.3 00.0M Actual \n99.9 00.00M Recommended \n00.00M Missing Signs N Misc. \n00.0M Bridge Name \n00.0M N Anti-missile fence N Acrow Panel N Jointless Bridge \nFreeze/Thaw \nCode 0 # Stairs On/Adjacent 0 Stair Owner(s)\nCode Accessibility (Needed/Used)\n000.0M \nN Liftbucket N Rigging OtherM \nN Ladder N Staging 0000.0M Boat N Traffic ControlN Inspection\nP Wader N RR Flagperson Hours: 000 6N Inspector 50 N Police",
+  "23": "Condition\nReport Date: October 1, 2024 \nState Information \nBDEPT#= P10055 Agency Br.No. \nTown= Pitts\ufb01eld L.O. \nB.I.N= C53 AASHTO= 007.0 \nRANK= 0 H.I.= 100.0 % FHWA Select List= N (6/21/17)\nIdentification \nP10055C53MUNDES(8) Structure Number \n151000000(5) Inventory Route \n01(2) State Highway Department District \n003 (4) Place code 53960(3) County Code \n(6) Features Intersected WATER SACKETT BROOK \n(7) Facility Carried HWY  E NEW LENOX \n(9) Location .7 MI S OF WILLIAM ST \n(11) Kilometerpoint 0000.000 \n(12) Base Highway Network N \n(13) LRS Inventory Route & Subroute \n(16) Latitude 42 DEG 25 MIN 28.25 SEC \n(17) Longitude 73 DEG 13 MIN 30.97 SEC \n(98) Border Bridge State Code Share % \n(99) Border Bridge Structure No. # \nStructure Type and Material \n(43) Structure Type Main: Prestressed Concrete Code 506 \nBox Beam or Girders - Single or Spread Jointless bridge type: INTEGRAL (weak a \n(44) Structure Type Appr: \nCode \n(45) Number of spans in main unit 001 \n(46) Number of approach spans 0000 \n(107) Deck Structure Type - Concrete Cast-in-Place Code 1 \n(108) Wearing Surface / Protective System: \nA) Type of wearing surface - Bituminous Code 6 \nB) Type of membrane - Epoxy Code 3 \nC) Type of deck protection - Epoxy Coated Reinforcing Code 1 \nAge and Service \n(27) Year Built 2023 \n(106) Year Reconstructed 0000 \n(42) Type of Service: On - Highway \nUnder - Waterway Code 15 \n(28) Lanes: On Structure 01 Under structure 00 \n(29) Average Daily Traffic 003621 \n(30) Year of ADT 2017 (109) Truck ADT 06 % \n(19) Bypass, detour length 012 KM \nGeometric Data \n(48) Length of maximum span 0013.5M \n(49) Structure Length 00014.6M \n(50) Curb or sidewalk: Left 00.0 M Right 00.3M \n(51) Bridge Roadway Width Curb to Curb 003.3M \n(52) Deck Width Out to Out 004.2M \n(32) Approach Roadway Width (w/shoulders) 003.3M \n(33) Bridge Median - No median Code 0 \n(34) Skew 00 DEG (35) Structure Flared N \n(10) Inventory Route MIN Vert Clear 99.99M \n(47) Inventory Route Total Horiz Clear 03.3M \n(53) Min Vert Clear Over Bridge Rdwy 99.99M \n(54) Min Vert Underclear ref N 00.00M \n(55) Min Lat Underclear RT ref N 00.0M \n(56) Min Lat Underclear LT 00.0M \nNavigation Data \n(38) Navigation Control - No navigation control on waterway Code 0 \n(111) Pier Protection Code \n(39) Navigation Vertical Clearance 000.0M \n(116) Vert-lift Bridge Nav Min Vert Clear M \n(40) Navigation Horizontal Clearance 0000.0M \nClassification Code \n(112) NBIS Bridge Length Y \n(104) Highway System N \n(26) Functional Class - Urban Local 19 \n(100) Defense Highway 0 \n(101) Parallel Structure N \n(102) Direction of Traffic - One lane for 2-way traffic 3 \n(103) Temporary Structure N \n(105) Federal Lands Highways 0 \n(110) Designated National Network N \n(20) Toll - On free road 3 \n(21) Maintain - City/Municipal Highway A 04 \n(22) Owner - City/Municipal Highway A 04 \n(37) Historical Significance \nCondition Code \n(58) Deck 9 \n(59) Superstructure 9 \n(60) Substructure 9 \n(61) Channel & Channel Protection 9 \n(62) Culverts N \nLoad Rating and Posting Code \n(31) Design Load - HL 93 A \n(63) Operating Rating Method -\n(64) Operating Rating 0 \n(65) Inventory Rating Method -\n(66) Inventory Rating 0 \n(70) Bridge Posting 0 \n(41) Structure - Open with shoring D \nAppraisal Code \n(67) Structural Evaluation 3 \n(68) Deck Geometry 2 \n(69) Underclearances, vert. and horiz. N \n(71) Waterway adequacy 7 \n(72) Approach Roadway Alignment 7 \n(36) Traffic Safety Features 0 0 0 0 \n(113) Scour Critical Bridges \nInspections \n(90) Inspection Date 02/28/24 (91) Frequency 24 MO \n(92) Critical Feature Inspection: (93) CFI DATE \n(A) Fracture Critical Detail N 00 MO A) 00/00/00 \n(B) Underwater Inspection N 00 MO B) 00/00/00 \n(C) Other Special Inspection N 00 MO C) 00/00/00 \n(*) Other Inspection () N 00 MO *) 00/00/00 \n(*) Closed Bridge N 00 MO *) 00/00/00 \n(*) UW Special Inspection N 00 MO *) 00/00/00 \n(*) Damage Inspection MO *) 00/00/00 \nRating Loads \nReport Date 00/00/00 H20 Type 3 Type 3S2 Type HS \nOperating 0.0 0.0 0.0 0.0 \nInventory 0.0 0.0 0.0 0.0 \nField Posting \nStatus Posting Date 00/00/00 \n2 Axle 3 Axle 5 Axle Single \nActual \nRecommended \nMissing Signs N \nMisc. \nBridge Name \nN Anti-missile fence N Acrow Panel Y Jointless Bridge \nFreeze/Thaw \n# Stairs On/Adjacent 0 Stair Owner(s) \nAccessibility (Needed/Used) \nN / N Liftbucket N / N Rigging Other \nN / N Ladder N / N Staging \nN / N Boat N / N Traffic Control \nInspectionP / N Wader N / N RR Flagperson Hours: 008 \nN / N Inspector 50 N / N Police",
+  "24": "TOWN OF LEE R. Christopher Brittain, \n32 Main Street, Lee, MA 01238 Town Administrator \nwww.lee.ma. us \nJuly 29, 2025 \nMr. Josh Fontaine \nEPA New England \n10 Lyman Street, Suite 2 \nPittsfield, MA O1201 \nDear Mr. Fontaine: \nPlease find comments from the Town of Lee regarding the Road Assessment Work \nPlan: \nTable 1 of the work plan lists several roads in the Town of Lee. The Town requests \nfurther details on the following: \nThe previously presented transportation plan indicated that reach 7 materials would be \nmoved by hydraulic dredging. Please provide the proposed use ofColumbia, Center \nand Bradley Streets for 7 Band C ifmaterials are moved hydraulically. Also please \nindicate how Columbia, Center and Bradly Street will be used for UDF Construction \nwith out the use ofother roads in town in order to connect to a major highway. For \nexample, if equipment or materials for the UDF need to connect to Interstate 90 through \nCenter or Columbia Street they would also need to pass through Main Street and \nHousatonic Street in Lee. \nTable 1 also indicated Orchard and Greylock as \"included for background information -\nnot anticipated to be used\". Please clarify why these roads are being evaluated if they \nare not being used. The Town ofLee is particularly concerned about potential use of \nthese roads, especially for reach 7 materials, as they are a populated residential area and \ninclude 3 schools (Lee High School, Lee Elementary School and St. Mary's \nSchool). \nR. Christopher Brittain \nTown Administrator \nPage 1 of1",
+  "25": "TOWN OF LENOX Jay R. Green,J.D. \n6 Walker Street, Lenox, MA 01240 Town Manager \nwww.townoflenox.com \nMr. Josh Fontaine \nRemedial Project Manager \nRest ofRiver \n5 Post Office Sq. Suite 100 \nBoston, MA 02109-3912 \nRe: Town ofLenox Comments on Road Assessment Work Plan \nDear Mr. Fontaine and EPA staff: \nThe Town ofLenox submits this letter to communicate its concerns and comments regarding the proposed \nRoad Assessment \\X'ork Plan (hereinafter, work plan) by General Electric (GE) for roads identified and \nassociated with the construction of the Upland Disposal Facility (UDF) and Rest ofRiver (ROR) cleanup \noperations. Lenox will be impacted by GE trucking activity and other associated vehicular traffic during the \nconstruction of the UDF and ROR remediation work. This type ofactivity will affect the quality of life for \nour residents and businesses that live on, near and use these public ways. \nThe work plan indicates that some roads are not in sufficient condition to stand up to the loads that GE \nneeds to put on them. It is assumed that GE will be responsible for the construction ofnew roads, the \nimprovement of existing roads and maintaining affected roads in a state ofgood repair during ROR \noperations and at the conclusion of the ROR project. However, these responsibilities appear vague. Lenox \nrequests that these expectations and responsibilities be clearly spelled out in order to assess accountability and \nresponsibility. \nFrequency & Type ofVehicles Anticipated to be Used \nNotwithstanding the assessment methodology and scope as discussed below, Lenox requests that GE provide \nEPA and Lenox estimates on the number of truck trips it anticipates daily during UDF construction and \nidentify the type ofvehicles reasonably anticipated to be used for hauling UDF construction materials. \nEstimated weight and frequencies will help Lenox assess road construction methodologies as proposed by \nGE and anticipate potential road and infrastructure damage in addition to any assessment work performed by \nGE. Similarly, Lenox requests the same data for those vehicles proposed to be used for moving materials to \nthe UDF from the Woods Pond rail transfer yard during the clean-up phase ofwork. Should rail \ntransportation not be feasible at any given time during cleanup operations as discussed in EPA's Conditional \nApproval of the Transportation and Disposal Plan, these trucks will be using roadways identified as \nalternative routes in the Transportation and Disposal Plan to move material from work sites to the UDF. \nHours of Operation & Public Communication \nLenox also has concerns as to when truck traffic will be present on routes associated with UDF construction \nand cleanup operations as this will directly impact quality of life. Lenox is requesting that EPA set reasonable \nhours of operation and require GE to provide information on how it plans to mobilize equipment and",
+  "26": "TOWN OF LENOX Jay R. Green,J.D. \n6 Walker Street, Lenox, MA 01240 Town Manager \nwww.townoflenox.com \nmaterials for construction of the UDF. This information will assist the Town ofLenox in setting \nexpectations, communicating to its residents and monitoring and responding to quality-of-life issues around \ntruck traffic. Similarly, Lenox is requesting that GE provide weekly public notices via media channels and \ndirectly to municipalities on reasonably anticipated trucking activities or transportation changes during UDF \nconstruction and cleanup operations. \nComments & Concerns in Section 1 Introduction and Background \nThe Work Plan includes assessment of planned primary and alternative routes for trucking during the ROR \nproject. Lenox is seeking clarity in the work plan that the same schedule of assessments be performed on \nalternative routes should those routes be used and notice provided to Lenox if those routes become active. \nThe work plan should also include what controls, accountability and assessment will be put in place should \nnon-authorized routes be used. Lenox requests that EPA and/or GE establish a method to directly receive \nresident/community concerns regarding ROR transportation activities. \nThe Town of Lenox requests that GE make a commitment to meet with municipalities regularly regarding \nchanges to trucking routes as they are identified prior to publishing them in future design documents. Our \ncommunity is very concerned about the impact to the community infrastructure and quality of life from \ntrucking during the performance of the project. Lenox wants to be sure GE and EPA effectively \ncommunicate to its residents the where, when, why and how trucks and other traffic will be moving through \ntheir neighborhoods. \nComments & Concerns in Section 2.1 Paved Roads \nThe assessment methods for paved roads as proposed are considered to be insufficient to assess the totality \nofimpact ofROR activities on the roadways, especially within the subgrade. Consistent with its previous \nrequest and contained in the Settlement Agreement, Lenox is requesting that ground penetrating radar (GPR) \nbe used during all phases of assessment to determine ifsubgrade materials and/or infrastructure has been \naffected. Surface treatment via overlay will not address and may mask underlying failures that will eventually \ndegrade the road. \nIn addition to GPR, Lenox is requesting that mobile LiDAR be used during all phases of assessment in \naddition to the proposed methods to document the existing and post activity surface for evaluation of rutting \nand shoving, which are typical roadway failure modes from heavy truck traffic, that may result from the ROR \nproject-related transportation. \nShould GE install new pavement down on a road, the proposed assessment methods will not be sufficient to \nevaluate damage to the road and/or subbase. Lenox is requesting the use ofLiDAR to give elevation \ninformation that can better assess potential future failure. \nComments & Concerns in Section 2.3 Infrastructure \nThis section is unclear in what specific infrastructure will be assessed. Lenox is requesting tl1at infrastructure \nsuch as drainage structures, culverts and manholes be clearly identified as requiring assessment. All \nassessments should include video inspection with internal measurements due to the potential of structural",
+  "27": "TOWN OF LENOX Jay R. Green,J.D. \n6 Walker Street, Lenox, MA 01240 Town Manager \nwww.townoflenox.com \nfailure of these structures being exposed to the significantly high volume ofheavy truck traffic. GE should \nresearch and consult with the municipalities to obtain any existing data as to the number, location, size, and \nmaterial of any of these structures. A survey should be completed for the identified and agreed upon \ninfrastructure to determine if settlement is occurring using accepted engineering practices, such as LlDAR, \nGPR, etc. \nAssessment ofinfrastructure should also include other roadway infrastructure that may be present and \naffected such as guide railing, signs, drainage ditches, traffic control devices, curbing, sidewalks, sidewalk \nramps, etc. \nUnderground utilities that serve businesses and residents may be affected by overhead truck traffic. Lenox is \nrequesting that GE identify and inventory utility services such as lateral sewer connections and water service \nconnections and identify an assessment methodology to identify any impact and that GE be responsible for \nthe repair and restoration of such underground utility services. \nComments & Concerns in Section 3 Schedule, Data Evaluation, and Reporting \nThe proposed work plan states that \"Ifa notable trend divergence occurs on a road or road segment subject \nto ROR project transportation activities, GE will conduct additional analysis to assess whether the increased \nrate ofroad degradation can be attributed to the ROR project or some other factor.\" The term \"notable\" is \nvague and should be further defined with clear metrics. Furthermore, \"additional analysis\" should also be \ndefined. The responsibility for determining what is a \"notable trend\" or if the additional analysis is sufficient \nshould be made clear. Acceptability criteria and the opportunity for municipalities to evaluate should be \nestablished. \nThe proposed work plan provides that by February 15 of each year of the ROR project, \"GE will submit to \nEPA, with copies to the pertinent municipalities, an annual report summarizing the road assessment and \nassociated evaluations performed during the prior year. In accordance with Paragraph VI.A.3 of the February \n2020 Settlement Agreement, such report will include photographic documentation of the condition of \nassessed infrastructure and roads for review by the affected municipality as appropriate.\" The Town ofLenox \nis requesting that all data assessments, data collected, analysis and/or computations made, conclusions, \nresults, and reports be provided to the municipality with adequate time for comment prior to acceptance. \nAnd lastly, throughout the proposed work plan, there are references that \"further details will be included in \nfuture reports and communications with effected municipalities in future meetings.\" This language is vague \nand more detail and expectations should be set. \nThank you for the opportunity to comment and for your attention to these concerns. \nTown Manager"
+ }
+}

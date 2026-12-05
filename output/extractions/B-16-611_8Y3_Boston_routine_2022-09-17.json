@@ -1,0 +1,118 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-611_8Y3_Boston_routine_2022-09-17.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "87935dff6646f701c35aaf5a08b0429663c28eecfe5b7af8895794cb28e8f645",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:02:56+00:00",
+ "usage": {
+  "prompt_tokens": 3520,
+  "completion_tokens": 495,
+  "total_tokens": 5828,
+  "prompt_tokens_details": {
+   "text_tokens": 3520,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1813,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 172400000
+ },
+ "est_cost_usd": 0.01001,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-611",
+   "bin": "8Y3",
+   "structure_number": "B166118Y3DOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "US 1 RAMP S-TB"
+  },
+  "inspection": {
+   "date": "2022-09-17",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 6 SATISFACTORY"
+   },
+   "substructure": {
+    "value": "7",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 7 GOOD"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "quantity": "62 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Deck Spalls with exposed rebar in wheel paths 62 SF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "17 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 17 EA Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "429 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "3 SUB / Abutments Vertical cracks with efflorescence at abutment stem 429 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-611 8Y3 BOSTON B166118Y3DOTNBI SEP 17, 2022 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nUS  1 RAMP S-TB COMB  RMP NS CT TL&MBTA 2001 - Prestressed concrete continuous\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 15137 2 4 A N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nD. Ferreira S. Nakamura MassDOT District inspection team (simulated) Light rain 46 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 6 SATISFACTORY\n59 SUPERSTRUCTURE 6 SATISFACTORY\n60 SUBSTRUCTURE 7 GOOD\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Deck Spalls with exposed rebar in wheel paths 62 SF Minor Schedule\n2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 17 EA Minor Schedule\n3 SUB / Abutments Vertical cracks with efflorescence at abutment stem 429 LF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in satisfactory condition. Deck:\nSpalls with exposed rebar in wheel paths (approximately 62 SF).\nSUPERSTRUCTURE: Overall the superstructure is in satisfactory condition. Diaphragms: Diaphragm connections with\nrusted-through bolts (approximately 17 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in good\ncondition. Abutments: Vertical cracks with efflorescence at abutment stem (approximately 429 LF).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of us 1 ramp s-tb looking east.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Deck: Spalls with exposed rebar in wheel paths\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Abutments: Vertical cracks with efflorescence at abutment stem",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by D. Ferreira for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

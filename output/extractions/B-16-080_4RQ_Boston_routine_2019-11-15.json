@@ -1,0 +1,98 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports_prior/B-16-080_4RQ_Boston_routine_2019-11-15.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "885166c321fd48d9f05dc3ce9ba3e70303b5a98a7fba85477c9666e088eb0012",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:04:46+00:00",
+ "usage": {
+  "prompt_tokens": 3414,
+  "completion_tokens": 359,
+  "total_tokens": 5418,
+  "prompt_tokens_details": {
+   "text_tokens": 3414,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1645,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 171240000
+ },
+ "est_cost_usd": 0.00898,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-080",
+   "bin": "4RQ",
+   "structure_number": "B160804RQDOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY SHAWMUT AVE"
+  },
+  "inspection": {
+   "date": "2019-11-15",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "4",
+    "page": 1,
+    "quote": "58 DECK 4 POOR"
+   },
+   "superstructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 6 SATISFACTORY"
+   },
+   "substructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 4 POOR"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "27 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 27 EA Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 12 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states the report is synthetic/simulated; identity and NBI ratings are described as real, findings and narrative as synthetic. Photos and sketches are not included."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-080 4RQ BOSTON B160804RQDOTNBI NOV 15, 2019 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   SHAWMUT AVE COMB  I 90 & AMTRK/ORNG 1965 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 10100 4 2 A N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nA. Castellanos, P.E. M. Lindqvist MassDOT District inspection team (simulated) Sunny 79 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 4 POOR\n59 SUPERSTRUCTURE 6 SATISFACTORY\n60 SUBSTRUCTURE 4 POOR\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 27 EA Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in poor condition. No significant\nchanges since the previous inspection.\nSUPERSTRUCTURE: Overall the superstructure is in satisfactory condition. Diaphragms: Diaphragm connections with\nrusted-through bolts (approximately 27 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in poor\ncondition. No significant changes since the previous inspection.\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 12 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy shawmut ave looking south.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Diaphragms: Diaphragm connections with rusted-through bolts",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by A. Castellanos, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

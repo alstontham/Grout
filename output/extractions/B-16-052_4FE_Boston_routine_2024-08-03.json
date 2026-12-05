@@ -1,0 +1,224 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-052_4FE_Boston_routine_2024-08-03.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "bd79a68da8e712f04a867c761195c541d5c26e6d353df51f378ffbb33c2ec3f0",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:02:38+00:00",
+ "usage": {
+  "prompt_tokens": 4058,
+  "completion_tokens": 1175,
+  "total_tokens": 6976,
+  "prompt_tokens_details": {
+   "text_tokens": 4058,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1743,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 219760000
+ },
+ "est_cost_usd": 0.01517,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-052",
+   "bin": "4FE",
+   "structure_number": "B160524FEDOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY BOWKER INT"
+  },
+  "inspection": {
+   "date": "2024-08-03",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "4",
+    "page": 1,
+    "quote": "58 DECK 4 POOR"
+   },
+   "superstructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 4 POOR"
+   },
+   "substructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 4 POOR"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "quantity": "166 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "1 DECK / Deck Spalls with exposed rebar in wheel paths 166 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "quantity": "415 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "2 DECK / Deck Map cracking and efflorescence on underside 415 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "quantity": "405 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "3 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 405 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "390 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "4 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 390 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "36 EA",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "5 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 36 EA Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "25 EA",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "6 SUPER / Beams/girders Section loss on bottom flanges near bearings 25 EA Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "quantity": "252 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "7 SUB / Wingwalls Wingwall rotation and open joint 252 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "277 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "8 SUB / Abutments Vertical cracks with efflorescence at abutment stem 277 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "406 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "9 SUB / Abutments Spalled bridge seat; bearing area reduced 406 SF Severe ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "address deck - Spalls with exposed rebar in wheel paths",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address deck - Map cracking and efflorescence on underside",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address joints - Joint seal torn; debris-filled; leaking onto bearings",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address beams/girders - Paint system failed; active corrosion at fascia beams",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address diaphragms - Diaphragm connections with rusted-through bolts",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address beams/girders - Section loss on bottom flanges near bearings",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address wingwalls - Wingwall rotation and open joint",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address abutments - Vertical cracks with efflorescence at abutment stem",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "address abutments - Spalled bridge seat; bearing area reduced",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 12 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Facility carried taken from 'HWY   BOWKER INT'; features intersected listed separately as COMB I 90 & MBTA."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-052 4FE BOSTON B160524FEDOTNBI AUG 03, 2024 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   BOWKER INT COMB  I 90 & MBTA 1965 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 55075 1 5 A N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nM. Lindqvist D. Ferreira Pioneer Valley Structures LLC (fictional) Clear 68 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 4 POOR\n59 SUPERSTRUCTURE 4 POOR\n60 SUBSTRUCTURE 4 POOR\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Deck Spalls with exposed rebar in wheel paths 166 SF Severe ASAP\n2 DECK / Deck Map cracking and efflorescence on underside 415 SF Severe ASAP\n3 DECK / Joints Joint seal torn; debris-filled; leaking onto bearings 405 LF Severe ASAP\n4 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 390 LF Severe ASAP\n5 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 36 EA Severe ASAP\n6 SUPER / Beams/girders Section loss on bottom flanges near bearings 25 EA Severe ASAP\n7 SUB / Wingwalls Wingwall rotation and open joint 252 LF Severe ASAP\n8 SUB / Abutments Vertical cracks with efflorescence at abutment stem 277 LF Severe ASAP\n9 SUB / Abutments Spalled bridge seat; bearing area reduced 406 SF Severe ASAP\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in poor condition. Deck: Spalls\nwith exposed rebar in wheel paths (approximately 166 SF). Deck: Map cracking and efflorescence on underside (approximately 415\nSF). Joints: Joint seal torn; debris-filled; leaking onto bearings (approximately 405 LF).\nSUPERSTRUCTURE: Overall the superstructure is in poor condition. Beams/girders: Paint system failed; active corrosion at fascia\nbeams (approximately 390 LF). Diaphragms: Diaphragm connections with rusted-through bolts (approximately 36 EA).\nBeams/girders: Section loss on bottom flanges near bearings (approximately 25 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in poor\ncondition. Wingwalls: Wingwall rotation and open joint (approximately 252 LF). Abutments: Vertical cracks with efflorescence at\nabutment stem (approximately 277 LF). Abutments: Spalled bridge seat; bearing area reduced (approximately 406 SF).\nRECOMMENDATIONS\n\u007f ASAP: address deck - Spalls with exposed rebar in wheel paths\n\u007f ASAP: address deck - Map cracking and efflorescence on underside\n\u007f ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings\n\u007f ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams\n\u007f ASAP: address diaphragms - Diaphragm connections with rusted-through bolts\n\u007f ASAP: address beams/girders - Section loss on bottom flanges near bearings\n\u007f ASAP: address wingwalls - Wingwall rotation and open joint\n\u007f ASAP: address abutments - Vertical cracks with efflorescence at abutment stem\n\u007f ASAP: address abutments - Spalled bridge seat; bearing area reduced\n\u007f Continue inspections at the current frequency of 12 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy bowker int looking south.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Deck: Spalls with exposed rebar in wheel paths\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Deck: Map cracking and efflorescence on underside\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Joints: Joint seal torn; debris-filled; leaking onto bearings",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Beams/girders: Paint system failed; active corrosion at fascia beams\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Beams/girders: Section loss on bottom flanges near bearings",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by M. Lindqvist for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

@@ -1,18 +1,20 @@
 {
- "reports": 3,
+ "reports": 113,
  "unparsed": 0,
- "findings": 16,
+ "findings": 655,
  "quote_checks": {
-  "verified": 10,
-  "scan_check_visually": 6
+  "verified": 619,
+  "scan_check_visually": 36
  },
- "rating_mismatches": 2,
+ "rating_mismatches": 22,
  "mismatch_kinds": {
-  "report newer and WORSE: NBI record may be out of date": 2
+  "report newer and WORSE: NBI record may be out of date": 9,
+  "older report: NBI has changed since (for information)": 12,
+  "same inspection, different value: extraction or NBI coding error": 1
  },
- "pending_review": 16,
- "decided": 0,
- "est_llm_cost_usd": 0.044,
+ "pending_review": 483,
+ "decided": 172,
+ "est_llm_cost_usd": 1.821,
  "reports_detail": [
   {
    "report": "A-13-001_0KB_Ashfield_special_2026-08-07.pdf",
@@ -24,6 +26,24 @@
    "notes": "Synthetic/simulated hackathon report. P.2 scour recommendation truncated at 'riprap displaced downs'. Scour Critical/Immediate is deficiency #5 on p.1; description quote is the continuous p.2 sentence. Channel NBI 3 and substructure NBI 4, while bank erosion and abutment spall rows are listed Minor."
   },
   {
+   "report": "A-13-014_0FN_Ashfield_routine_2021-08-19.pdf",
+   "bridge": "A130140FNMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Substructure and channel remarks note no significant changes; no defects listed for those components."
+  },
+  {
+   "report": "A-13-014_0FN_Ashfield_routine_2023-07-25.pdf",
+   "bridge": "A130140FNMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 6,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; findings and narrative are synthetic, identity and NBI ratings described as real. Photos and sketches not included in source text."
+  },
+  {
    "report": "A-13-014_0FN_Ashfield_routine_2023-07-25_SCANNED.pdf",
    "bridge": "A130140FNMUNNBI",
    "matched_by": "report content (BR. DEPT. NO. + BIN)",
@@ -33,6 +53,51 @@
    "notes": "Labeled SIMULATED FORMAT. Footer states findings and narrative are synthetic; bridge identity and NBI ratings are real. Photos and sketches not included. Consultant/unit marked fictional."
   },
   {
+   "report": "A-13-027_0FP_Ashfield_routine_2021-06-28.pdf",
+   "bridge": "A130270FPMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states synthetic/simulated report; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Substructure and channel remarks state no significant changes and list no defects."
+  },
+  {
+   "report": "A-13-027_0FP_Ashfield_routine_2023-07-08.pdf",
+   "bridge": "A130270FPMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 6,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; findings and narrative are synthetic. Photos and sketches not included. NBI ratings taken from this inspection's table on page 1."
+  },
+  {
+   "report": "B-03-052_0DA_Becket_routine_2023-04-05.pdf",
+   "bridge": "B030520DADOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 7,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Every page is marked SYNTHETIC/SIMULATED; identity and NBI ratings are described as real, findings and narrative as synthetic. Photo and sketch images were not included. YR REBUILT is a dash."
+  },
+  {
+   "report": "B-16-016_37R_Boston_routine_2022-02-10.pdf",
+   "bridge": "B1601637RMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED hackathon report; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-016_37R_Boston_routine_2024-02-21.pdf",
+   "bridge": "B1601637RMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
    "report": "B-16-017_4X2_Boston_routine_2023-11-21.pdf",
    "bridge": "B160174X2DOTNBI",
    "matched_by": "report content (BR. DEPT. NO. + BIN)",
@@ -40,6 +105,948 @@
    "flags": [],
    "synthetic": true,
    "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-034_38B_Boston_routine_2024-05-21.pdf",
+   "bridge": "B1603438BMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC / SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Same five defects repeated in remarks; no conflicting ratings."
+  },
+  {
+   "report": "B-16-043_4TF_Boston_routine_2021-11-12.pdf",
+   "bridge": "B160434TFDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 8,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC - NOT A REAL INSPECTION; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-044_4TE_Boston_routine_2019-11-17.pdf",
+   "bridge": "B160444TEDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 2,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Consultant listed as fictional. Substructure rated poor with no specific defect listed."
+  },
+  {
+   "report": "B-16-044_4TE_Boston_routine_2021-11-06.pdf",
+   "bridge": "B160444TEDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 6,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Labeled synthetic/simulated; identity and NBI ratings stated as real, findings and narrative synthetic. Photos and sketches omitted. Deck QTY column is 240 SF; description also states full-depth repair at 35 SY."
+  },
+  {
+   "report": "B-16-052_4FE_Boston_routine_2022-07-27.pdf",
+   "bridge": "B160524FEDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 0,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Deficiency summary: no deficiencies requiring action. Remarks say deck, superstructure, and substructure are poor with no significant changes, but list no distinct defects."
+  },
+  {
+   "report": "B-16-052_4FE_Boston_routine_2024-08-03.pdf",
+   "bridge": "B160524FEDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 9,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Facility carried taken from 'HWY   BOWKER INT'; features intersected listed separately as COMB I 90 & MBTA."
+  },
+  {
+   "report": "B-16-061_4RM_Boston_routine_2022-04-20.pdf",
+   "bridge": "B160614RMDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-061_4RM_Boston_routine_2024-03-20.pdf",
+   "bridge": "B160614RMDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states synthetic/simulated; identity and NBI ratings called real, findings and narrative synthetic. Fascia-beam quote taken from page 2 (page 1 row wraps). Photo 7 caption truncated."
+  },
+  {
+   "report": "B-16-061_4RM_Boston_routine_2024-03-20_SCANNED.pdf",
+   "bridge": "B160614RMDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header/footer label the report SIMULATED; footer says bridge identity and NBI ratings are real and findings and narrative are synthetic. Photos 1-7 and sketches are not included; Photo 7 caption is truncated. Consultant/unit is marked fictional."
+  },
+  {
+   "report": "B-16-068_3GW_Boston_routine_2019-11-20.pdf",
+   "bridge": "B160683GWDOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Substructure remarks: fair, no significant changes; no defect listed."
+  },
+  {
+   "report": "B-16-068_3GW_Boston_routine_2021-11-01.pdf",
+   "bridge": "B160683GWDOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 6,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-078_4RN_Boston_routine_2021-10-25.pdf",
+   "bridge": "B160784RNDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-080_4RQ_Boston_routine_2019-11-15.pdf",
+   "bridge": "B160804RQDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 1,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states the report is synthetic/simulated; identity and NBI ratings are described as real, findings and narrative as synthetic. Photos and sketches are not included."
+  },
+  {
+   "report": "B-16-080_4RQ_Boston_routine_2021-11-23.pdf",
+   "bridge": "B160804RQDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 7,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Facility carried taken from column text HWY SHAWMUT AVE."
+  },
+  {
+   "report": "B-16-081_3HP_Boston_routine_2024-12-05.pdf",
+   "bridge": "B160813HPDOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 8,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Labeled SYNTHETIC/SIMULATED; document states identity and NBI ratings are real and findings/narrative are synthetic. Load-rating recommendation on page 2 is truncated ('be inst'). Photos and sketches not included."
+  },
+  {
+   "report": "B-16-095_4VC_Boston_routine_2022-03-24.pdf",
+   "bridge": "B160954VCMBTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED hackathon report; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Recommendation has no urgency code."
+  },
+  {
+   "report": "B-16-095_4VC_Boston_routine_2022-03-24_SCANNED.pdf",
+   "bridge": "B160954VCMBTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Footer states this is a SIMULATED report: bridge identity and NBI ratings are real; findings and narrative are synthetic. Photo images and sketches are not included."
+  },
+  {
+   "report": "B-16-097_4VE_Boston_routine_2020-08-27.pdf",
+   "bridge": "B160974VEMBTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED hackathon report; identity and NBI ratings claimed real, findings synthetic. Facility carried taken as HWY BOYLSTON ST (line also lists features intersected)."
+  },
+  {
+   "report": "B-16-097_4VE_Boston_routine_2022-09-18.pdf",
+   "bridge": "B160974VEMBTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-117_3HF_Boston_routine_2023-10-15.pdf",
+   "bridge": "B161173HFDOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED hackathon report; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Facility carried taken from the 07 field as HWY BELLEVUE ST."
+  },
+  {
+   "report": "B-16-117_3HF_Boston_special_2023-12-03.pdf",
+   "bridge": "B161173HFDOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 1,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings synthetic. Page 2 recommendation and Photo 3 caption are truncated. Finding flagged as not consistent with routine report rating."
+  },
+  {
+   "report": "B-16-126_3FH_Boston_routine_2024-12-04.pdf",
+   "bridge": "B161263FHDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 4,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states synthetic/simulated; identity and NBI ratings described as real, findings and narrative as synthetic. Facility carried spacing in the header is columnar (HWY W FOURTH ST)."
+  },
+  {
+   "report": "B-16-129_4VM_Boston_routine_2018-05-11.pdf",
+   "bridge": "B161294VMMBTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 2,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Document labeled synthetic/simulated; identity and NBI ratings stated as real, findings and narrative as synthetic. Superstructure rated 3/serious with no itemized defect. Recommendation has no coded urgency."
+  },
+  {
+   "report": "B-16-129_4VM_Boston_routine_2020-04-18.pdf",
+   "bridge": "B161294VMMBTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-129_4VM_Boston_routine_2020-04-18_SCANNED.pdf",
+   "bridge": "B161294VMMBTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header and footer mark this as a SIMULATED report; findings and narrative are synthetic, while bridge identity and NBI ratings are stated as real. Photos and sketches are not included. Schedule deficiencies (railing, abutments) are not repeated in the Recommendations section."
+  },
+  {
+   "report": "B-16-177_2KY_Boston_routine_2024-11-23.pdf",
+   "bridge": "B161772KYDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Four pages present; no conflicting rating values."
+  },
+  {
+   "report": "B-16-181_4EN_Boston_routine_2022-08-11.pdf",
+   "bridge": "B161814ENDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Substructure rated 4/POOR with no discrete defect in the deficiency summary."
+  },
+  {
+   "report": "B-16-181_4EN_Boston_routine_2024-07-16.pdf",
+   "bridge": "B161814ENDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 7,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC / SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Facility carried spacing normalized from form layout."
+  },
+  {
+   "report": "B-16-365_4FD_Boston_routine_2021-06-02.pdf",
+   "bridge": "B163654FDDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED for a hackathon; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included. No conflicting values."
+  },
+  {
+   "report": "B-16-365_4FD_Boston_routine_2023-06-20.pdf",
+   "bridge": "B163654FDDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 9,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED hackathon report; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Prioritize/Schedule items appear in the deficiency table but not in the recommendations list."
+  },
+  {
+   "report": "B-16-385_4VW_Boston_routine_2020-10-20.pdf",
+   "bridge": "B163854VWMBTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Review signature and date blank. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-385_4VW_Boston_routine_2022-09-20.pdf",
+   "bridge": "B163854VWMBTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-385_4VW_Boston_routine_2022-09-20_SCANNED.pdf",
+   "bridge": "B163854VWMBTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Labeled simulated/synthetic hackathon report. Footer states bridge identity and NBI ratings are real; findings and narrative are synthetic. Photo images and sketches not included."
+  },
+  {
+   "report": "B-16-457_4EE_Boston_routine_2022-05-13.pdf",
+   "bridge": "B164574EEMDCNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 7,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Prioritize items appear only in the deficiency summary, not the recommendations list."
+  },
+  {
+   "report": "B-16-558_A8U_Boston_routine_2023-09-25.pdf",
+   "bridge": "B16558A8UMPANBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-562_9GV_Boston_routine_2023-09-09.pdf",
+   "bridge": "B165629GVMPANBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states synthetic/simulated report; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. No conflicting ratings."
+  },
+  {
+   "report": "B-16-586_58K_Boston_routine_2023-03-13.pdf",
+   "bridge": "B1658658KMPANBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 4,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED hackathon report; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-586_58K_Boston_routine_2023-03-13_SCANNED.pdf",
+   "bridge": "B1658658KMPANBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 4,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header/footer mark this a SIMULATED hackathon report; identity and NBI ratings stated as real, findings and narrative synthetic. Photos 1-6 and sketches not included. Signs row is printed Minor with Immediate urgency."
+  },
+  {
+   "report": "B-16-590_57V_Boston_routine_2023-02-06.pdf",
+   "bridge": "B1659057VMPANBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. No missing pages or conflicting ratings."
+  },
+  {
+   "report": "B-16-596_5VR_Boston_routine_2022-05-22.pdf",
+   "bridge": "B165965VRDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-596_5VR_Boston_routine_2024-05-25.pdf",
+   "bridge": "B165965VRDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Facility carried spacing is columnar (HWY / D ST COMB). No conflicting ratings."
+  },
+  {
+   "report": "B-16-611_8Y3_Boston_routine_2020-08-31.pdf",
+   "bridge": "B166118Y3DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic."
+  },
+  {
+   "report": "B-16-611_8Y3_Boston_routine_2022-09-17.pdf",
+   "bridge": "B166118Y3DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-645_7LF_Boston_routine_2021-02-18.pdf",
+   "bridge": "B166457LFDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-645_7LF_Boston_routine_2023-02-16.pdf",
+   "bridge": "B166457LFDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC / SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Recommendation has no urgency code."
+  },
+  {
+   "report": "B-16-649_91G_Boston_routine_2024-12-14.pdf",
+   "bridge": "B1664991GDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-649_91G_Boston_routine_2024-12-14_SCANNED.pdf",
+   "bridge": "B1664991GDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Labeled simulated/synthetic (Agents for Owners hackathon). Footer: bridge identity and NBI ratings are real; findings and narrative are synthetic. Photos and sketches not included; consultant marked fictional. All three deficiencies are reported Minor/Schedule."
+  },
+  {
+   "report": "B-16-659_8MD_Boston_routine_2022-01-17.pdf",
+   "bridge": "B166598MDDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED for a hackathon; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-16-667_9QP_Boston_routine_2023-04-12.pdf",
+   "bridge": "B166679QPDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; findings and narrative synthetic, identity and NBI ratings stated as real. Facility carried and features intersected share one data line."
+  },
+  {
+   "report": "B-16-671_8TL_Boston_routine_2024-09-05.pdf",
+   "bridge": "B166718TLDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED hackathon report; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "B-28-004_0KH_Buckland_routine_2024-08-15.pdf",
+   "bridge": "B280040KHDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 8,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included. Recommendations list only the three ASAP items plus continued 12-month inspections."
+  },
+  {
+   "report": "C-01-031_4DR_Cambridge_routine_2025-02-07.pdf",
+   "bridge": "C010314DRDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 8,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Facility carried copied from header spacing. 6-month inspection recommendation has no coded urgency. No conflicting ratings."
+  },
+  {
+   "report": "C-01-039_4DN_Cambridge_routine_2022-05-13.pdf",
+   "bridge": "C010394DNDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "C-01-039_4DN_Cambridge_routine_2024-06-03.pdf",
+   "bridge": "C010394DNDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 8,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED for a hackathon; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "C-10-003_03H_Cheshire_routine_2022-06-15.pdf",
+   "bridge": "C1000303HMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Channel rated 4 (poor) with no distinct channel defect listed."
+  },
+  {
+   "report": "C-10-003_03H_Cheshire_routine_2024-07-01.pdf",
+   "bridge": "C1000303HMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 10,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included. Facility carried taken from column-aligned line HWY SAND MILL RD."
+  },
+  {
+   "report": "C-15-003_042_Clarksburg_routine_2021-07-31.pdf",
+   "bridge": "C15003042MUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED hackathon report; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Deck and substructure called poor with no distinct defects listed."
+  },
+  {
+   "report": "C-15-003_042_Clarksburg_routine_2023-08-17.pdf",
+   "bridge": "C15003042MUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 9,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings/narrative synthetic. Photos and sketches not included. Facility carried printed as HWY CROSS RD."
+  },
+  {
+   "report": "C-18-036_0GE_Colrain_routine_2022-08-12.pdf",
+   "bridge": "C180360GEMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC / SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "C-18-036_0GE_Colrain_routine_2024-08-14.pdf",
+   "bridge": "C180360GEMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "C-20-004_0F1_Conway_routine_2025-02-07.pdf",
+   "bridge": "C200040F1MUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 9,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states synthetic/simulated report; identity and NBI ratings stated as real, findings and narrative as synthetic. Photos and sketches not included. Facility carried spacing in source is column-aligned (HWY N POLAND RD)."
+  },
+  {
+   "report": "H-05-010_010_Hancock_routine_2022-01-23.pdf",
+   "bridge": "H05010010DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Channel has no listed defect."
+  },
+  {
+   "report": "H-05-010_010_Hancock_routine_2024-02-13.pdf",
+   "bridge": "H05010010DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 4,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings real, findings and narrative synthetic. All four deficiencies coded Minor/Schedule. Recommendation has no urgency code. Photos and sketches not included."
+  },
+  {
+   "report": "N-05-009_0A1_New_Ashford_routine_2021-10-21.pdf",
+   "bridge": "N050090A1DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Item 07/06 line is space-packed ('US  7 NEW ASHFORD WATER GREEN RIVER'); facility_carried taken as US 7. Substructure and channel: no defects listed, only 'no significant changes.'"
+  },
+  {
+   "report": "N-05-009_0A1_New_Ashford_routine_2023-11-12.pdf",
+   "bridge": "N050090A1DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 6,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Document states it is synthetic/simulated. Items 07/06 share one undelimited line (US  7 NEW ASHFORD WATER GREEN RIVER); facility_carried recorded as US 7 NEW ASHFORD. Ratings from the page 1 condition table for this inspection."
+  },
+  {
+   "report": "N-08-005_06B_New_Marlborough_routine_2024-06-13.pdf",
+   "bridge": "N0800506BMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 8,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Facility carried printed as HWY CAMPBEL FALL."
+  },
+  {
+   "report": "N-14-007_01G_North_Adams_routine_2023-09-09.pdf",
+   "bridge": "N1400701GMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "P-10-060_079_Pittsfield_routine_2023-01-18.pdf",
+   "bridge": "P10060079MUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 1,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings stated as real, findings and narrative synthetic. One deficiency listed. Recommendation has no I/A/P/S urgency."
+  },
+  {
+   "report": "P-10-060_079_Pittsfield_routine_2025-01-18.pdf",
+   "bridge": "P10060079MUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 1,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states synthetic/simulated hackathon report; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "P-10-060_079_Pittsfield_routine_2025-01-18_SCANNED.pdf",
+   "bridge": "P10060079MUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 1,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Labeled SIMULATED; footer says identity and NBI ratings are real, findings and narrative are synthetic. Photos and sketches not included. Pier cap quantity is 252 SF in the deficiency table and approximately 252 SF in remarks."
+  },
+  {
+   "report": "P-10-065_0B3_Pittsfield_routine_2022-09-17.pdf",
+   "bridge": "P100650B3DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "P-10-065_0B3_Pittsfield_routine_2024-09-18.pdf",
+   "bridge": "P100650B3DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 6,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC - NOT A REAL INSPECTION; findings and narrative simulated, identity and NBI ratings stated as real. Photos and sketches not included."
+  },
+  {
+   "report": "S-03-002_02B_Sandisfield_routine_2022-10-13.pdf",
+   "bridge": "S0300202BMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; bridge identity and NBI ratings are real, findings and narrative are synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "S-03-002_02B_Sandisfield_routine_2024-10-11.pdf",
+   "bridge": "S0300202BMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Page 2 quantities match page 1 but say 'approximately'."
+  },
+  {
+   "report": "S-10-034_09Q_Sheffield_routine_2024-05-19.pdf",
+   "bridge": "S1003409QDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "S-17-009_3G6_Somerville_routine_2022-11-12.pdf",
+   "bridge": "S170093G6DOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 4,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC / SIMULATED; identity and NBI ratings said to be real, findings and narrative synthetic. Photo and sketch images not included."
+  },
+  {
+   "report": "S-17-009_3G6_Somerville_routine_2022-11-12_SCANNED.pdf",
+   "bridge": "S170093G6DOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 4,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header/footer and watermark state SIMULATED/synthetic. Footer says bridge identity and NBI ratings are real; findings and narrative are synthetic. Photos and sketches marked not included. Item 61 is labeled CHANNEL & CHANNEL PROTECTION."
+  },
+  {
+   "report": "S-17-011_AW2_Somerville_routine_2022-10-17.pdf",
+   "bridge": "S17011AW2DOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Severity Minor and urgency Schedule taken from deficiency summary."
+  },
+  {
+   "report": "S-17-012_AE7_Somerville_routine_2021-11-10.pdf",
+   "bridge": "S17012AE7DOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED hackathon report; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "S-17-012_AE7_Somerville_routine_2023-10-17.pdf",
+   "bridge": "S17012AE7DOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 4,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Facility carried printed as \"HWY CEDAR ST\" beside features \"RR MBTA/BMRR\"."
+  },
+  {
+   "report": "S-17-019_3GC_Somerville_routine_2024-05-09.pdf",
+   "bridge": "S170193GCDOT634",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states synthetic/simulated hackathon report; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "S-17-036_3BK_Somerville_routine_2024-05-20.pdf",
+   "bridge": "S170363BKDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 7,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Every page is marked SYNTHETIC/SIMULATED for a hackathon; the report states bridge identity and NBI ratings are real and findings/narrative are synthetic. Photo and sketch images are not included. Facility-carried spacing in the header is irregular (I  93 NB OFFRAMP)."
+  },
+  {
+   "report": "S-17-039_4E6_Somerville_routine_2022-06-07.pdf",
+   "bridge": "S170394E6DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states synthetic/simulated hackathon report; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Substructure remarks state no significant changes; no defect listed."
+  },
+  {
+   "report": "S-17-039_4E6_Somerville_routine_2024-05-11.pdf",
+   "bridge": "S170394E6DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC - NOT A REAL INSPECTION; identity and NBI ratings stated as real, findings and narrative synthetic. Photos and sketches not included. Remarks on page 2 repeat the same five deficiencies."
+  },
+  {
+   "report": "S-26-015_4H2_Stockbridge_routine_2023-04-11.pdf",
+   "bridge": "S260154H2DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 4,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "W-09-009_BU0_Washington_routine_2021-11-27.pdf",
+   "bridge": "W09009BU0MUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 2,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included. Recommendation has no urgency code."
+  },
+  {
+   "report": "W-09-009_BU0_Washington_routine_2023-11-13.pdf",
+   "bridge": "W09009BU0MUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings synthetic. Page 2 ASAP recommendation is truncated after 'since the'. Narrative says condition dropped since the 2023 inspection; this inspection date is 2023-11-13."
+  },
+  {
+   "report": "W-22-007_AUH_West_Stockbridge_routine_2022-06-24.pdf",
+   "bridge": "W22007AUHDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 2,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "W-22-007_AUH_West_Stockbridge_routine_2024-06-15.pdf",
+   "bridge": "W22007AUHDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 2,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Photos and sketches not included."
+  },
+  {
+   "report": "W-22-007_AUH_West_Stockbridge_routine_2024-06-15_SCANNED.pdf",
+   "bridge": "W22007AUHDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 2,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header/footer label the report SIMULATED; footer says identity and NBI ratings are real, findings and narrative synthetic. Photos and sketches not included. Remarks call quantities approximate; table lists 339 SF and 90 SF."
+  },
+  {
+   "report": "ashfield_A-13-015_beldingville_rd_2025.pdf",
+   "bridge": "A130150FKMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 40,
+   "flags": [],
+   "synthetic": false,
+   "notes": "Items 58/59/60 are the page 1 form codes 5, 5, and 6. Item 61 and Item 62 were not clearly printed; page 2 '6 6 6' is prior rating data (2017/2018) and was not used. Page 1 M-P/S-P codes were applied to findings for those elements. Sketch pages 10-16 are titles only. Conflicts: Photo 20 caption says Beam 4 bearing, remarks say Beam 1; photo log says moderate section loss on Bay 3 Panel 2 rebar, remarks say negligible. Paint line reads '5 NM-P'; wingwall codes are ambiguous. No repair-recommendation list was stated. Some lesser defects omitted."
+  },
+  {
+   "report": "ashfield_A-13-023_bullitt_rd_2025.pdf",
+   "bridge": "A130230FLMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 23,
+   "flags": [],
+   "synthetic": false,
+   "notes": "Items 58/59/60 taken from p.1 condition-table header triplet '5 5 6' (deck/super/sub). P.2 '5 6 7' is inspection data at time of existing rating, not this inspection. Item 61 and Item 62 not found. Paint line OCR '4 NS-P' ambiguous, so paint severity/urgency left not_stated. Railing coded 5 M-P; narrative says severe section loss on nuts (severity from that wording, urgency from M-P). Photo 17 caption says sheared anchor bolt; narrative says missing anchor bolt and nut. Typo 'Nouth Abutment' quoted as printed. Timber formwork conceals north deck underside and backwall top. Sketch pages are titles only. Rerating reason text present; Y/N not clearly legible. Status printed A:OPEN."
+  },
+  {
+   "report": "ashfield_A-13-024_williamsburg_rd_2025.pdf",
+   "bridge": "A130240EFMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 3,
+   "flags": [],
+   "synthetic": false,
+   "notes": "Page 3 is blank. Digit groups (6 4 6; 7 7; N) are not clearly tied to NBI 58-62, so ratings are null. Item 60.1.a Pedestals is coded S-A on page 1. Mar 21, 2025 is the prior report date cited for Sketch 3, not this inspection (Jul 8, 2025)."
+  },
+  {
+   "report": "ashfield_A-13-025_burton_hill_rd_2025.pdf",
+   "bridge": "A130250FJMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 26,
+   "flags": [],
+   "synthetic": false,
+   "notes": "NBI 58/59/60 taken from the page 1 header triplet 7 6 7 for this inspection, not the 11/01/2015 rating-data block. Item 61 is not clearly labeled (unlabeled N 6 on page 2 left null); Item 62 is not printed. Header 7/6/7 does not match every element code (railing 4 S-A, paint 5 M-P, pedestals/seats/scour 6). Severity/urgency are from those codes only. Sketches 5-8 show beam-end loss not fully quantified in text. Bearings coded H and embedded; footings hidden by design. Some south-rail welds were repaired since 3/1/2023. No written repair recommendations. Form facility is BURTON HLL R; remarks say Burton Hill Road over South River."
+  },
+  {
+   "report": "ashfield_A-13-028_watson_rd_2025.pdf",
+   "bridge": "A13028C6VMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 10,
+   "flags": [],
+   "synthetic": false,
+   "notes": "Items 58/59/60 taken in that order from page 1 column-header line '8 8 8'. Item 61 is not clearly labeled (unlabeled '8' and 'N 8' on page 2); Item 62 not printed. Chart 1 is referenced on page 3 but page 6 is blank. No I/A/P/S urgency codes in the remarks."
+  },
+  {
+   "report": "ashfield_apple_valley_upper_clesson_brook_2025.pdf",
+   "bridge": "A130200FMMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 39,
+   "flags": [],
+   "synthetic": false,
+   "notes": "Pages 8-9 blank; charts and photos on pages 10-16 are not transcribed, so sketch/chart dimensions were not extracted. Items 58/59/60 taken as current 7/4/4 (page 1 triplet, also page 3 current), not previous 7/6/4 or rating-era 7/6/7. Item 61 and Item 62 not unambiguously labeled. Same-day routine and special-member inspection. Status P:POSTED, while page 2 prints WEIGHT POSTING Not Applicable. Rerating reason is printed but the Y/N mark is unclear. Paint line reads '5 NM-P'. Page 2 has 0 S-P codes that may belong to missing item 36 rail features; those urgencies were not assigned because the columns are not clearly aligned."
+  },
+  {
+   "report": "bernardston_B-10-001_2026-10-21.pdf",
+   "bridge": "not matched",
+   "matched_by": "none",
+   "findings": 2,
+   "flags": [
+    "Bridge not in the 200-bridge set (report says B-10-001/None)",
+    "No inspection date found in report"
+   ],
+   "synthetic": false,
+   "notes": "Not an inspection report: staff summary and bid documents for Contract 136484 (prepared 2026-10-07; bids opened 2026-10-06). No NBI 58-62, BIN, or item 8. Also states failing deck on B-10-018. Page 35 proposal no. 612195-136484 conflicts with 612159-136484 elsewhere. Filename date 2026-10-21 is not in the document."
+  },
+  {
+   "report": "deerfield_D-06-001_2026-07-15.pdf",
+   "bridge": "not matched",
+   "matched_by": "none",
+   "findings": 0,
+   "flags": [
+    "Bridge not in the 200-bridge set (report says D-06-001/None)",
+    "No inspection date found in report"
+   ],
+   "synthetic": false,
+   "notes": "Not an inspection report: 2026-07-01 staff summary, bid tabs, and quantity review for contract 608634-134590. No BIN, NBI item 8, or NBI 58-62 digits. Word conditions are from a prior 2024-07-11 routine inspection (deck fair, superstructure satisfactory, substructure fair), not this document. Posted 17/21/25 tons (H/Type 3/Type 3S2). Header says Page 1 of 3; later pages say of 4. Bid item 114.1 names bridge D-01-006, not D-06-001. No defect-level findings stated."
+  },
+  {
+   "report": "lunenburg_bridge_assessment_ranking_BSC_2024-05.pdf",
+   "bridge": "not matched",
+   "matched_by": "none",
+   "findings": 11,
+   "flags": [
+    "Bridge not in the 200-bridge set (report says L-17-025/6T4)"
+   ],
+   "synthetic": false,
+   "notes": "Record is priority-1 bridge L-17-025 only. Same PDF also ranks L-17-029 (BIN 767), L-17-014 (BIN 6T3), L-17-031 (BIN 6T7), L-17-030 (BIN 768), and L-17-001 (BIN 6RY); those are not in this single-bridge record. Ratings and remarks are from the 3/8/2024 MassDOT routine inspection in the appendix. Item 62 is N on the p.57 SI&A sheet (condition values listed 5, 5, 5, 7, N for items 58-62; label and value are not on one line). Conflicts: west spall width 13 in. on p.10 vs up to 16 in. on p.50; functional class Rural Minor Arterial on p.10 vs Urban Minor Arterial on p.48 and p.57. Severe/prioritize is from Deck Condition 5 S-P (p.48), which says see Item 59.15; minor/prioritize is from Breastwalls 5 M-P and Appr. pavement condition 6 M-P. Narrative has no I/A/S urgency tags."
+  },
+  {
+   "report": "pittsfield_P-10-023_routine_epa693676.pdf",
+   "bridge": "P1002301RMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 35,
+   "flags": [],
+   "synthetic": false,
+   "notes": "Extracted P-10-023 routine inspection 2023-10-24 only; PDF also contains P-10-055 and comment letters. Items 58/59/60 overall digits are not legible in the field-report header. Page 5 'I 58: 8 I 59: 8 I 60: 7' is existing-rating data (10/01/2002), not this inspection. Item 62 not printed. Page 3 city summary calls deck, superstructure, substructure, and channel Good. Approach sidewalk settlement DEF column is M-P (page 4); remarks do not state urgency."
+  },
+  {
+   "report": "plymouth_brook_rd_condition_assessment_2010.pdf",
+   "bridge": "not matched",
+   "matched_by": "none",
+   "findings": 22,
+   "flags": [
+    "Bridge not in the 200-bridge set (report says None/None)"
+   ],
+   "synthetic": false,
+   "notes": "No BR. DEPT. NO., B.I.N., NBI item 8, or NBI items 58-62 numeric ratings. Qualitative conditions only: overall fair/poor (p.1) and Fair (p.8); deck fair; superstructure satisfactory; substructure fair to poor (p.1) and poor (p.6); channel satisfactory; approaches poor. 30-inch tree at Northeast wing wall (p.1) vs Northwest wing wall (p.7). Bearings, girder ends, and bridge seats encased and obscured (p.4-5). Underwater areas not inspected (p.6); no scour or undermining reported at probed areas (p.7). No numeric load rating; limited width about 17 ft 4 in, one lane, and restricted allowable live loading stated (p.1, p.4, p.8). East breast wall settlement wording is ambiguous. Appendices B and C do not include the 1990 or 1999 forms. Source spellings (chincking, facia) kept in quotes."
+  },
+  {
+   "report": "plymouth_brook_rd_routine_2020-08-10.pdf",
+   "bridge": "not matched",
+   "matched_by": "none",
+   "findings": 25,
+   "flags": [
+    "Bridge not in the 200-bridge set (report says P-13-011/9KM)"
+   ],
+   "synthetic": false,
+   "notes": "Item 58/59/60 digits taken from the field form codes (Deck Condition 6; Girders or Beams 5S-A; Breastwalls N6 M-P) and confirmed on the SI&A sheet (6/5/6/7, culvert N). Channel 7 is the Item 61 field code on page 2; the SI&A sheet also shows 7. Beam numbering was reversed from the previous inspection (south-to-north this inspection). Photo 6 caption calls the Bay 6 spall minor, while the narrative does not assign a severity letter. No separate recommendation list is in the report; urgency letters are only on the coded form. Structure number on the SI&A sheet is P130119KMMUNBRI (headers print P13011-9KM-MUN-BRI)."
+  },
+  {
+   "report": "revere_R-05-015_2026-10-21.pdf",
+   "bridge": "not matched",
+   "matched_by": "none",
+   "findings": 0,
+   "flags": [
+    "Bridge not in the 200-bridge set (report says R-05-015/None)",
+    "No inspection date found in report"
+   ],
+   "synthetic": false,
+   "notes": "Not an inspection report: MassDOT staff summary and bid package for Contract 136414 (bridge replacement). No NBI items 58-62, no inspection date, and no defect findings. Bridge no. printed as R-05-015 and once as R-05-15 (p.1). Parenthetical codes (4DD) and (CPJ) are not labeled B.I.N. Date prepared 2026-10-07; bids opened 2026-09-29. Pages 51-55 blank."
   }
  ]
 }

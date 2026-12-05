@@ -1,0 +1,506 @@
+{
+ "source_file": "data/bridges/docs/PUBLIC_inspection_reports/ashfield_A-13-015_beldingville_rd_2025.pdf",
+ "source_label": "PUBLIC",
+ "source_sha256": "c849b494177154f893cf5b4274cf6f36701d74853cae9fa15b74fe9fdafdb22c",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:14:54+00:00",
+ "usage": {
+  "prompt_tokens": 12051,
+  "completion_tokens": 4910,
+  "total_tokens": 52644,
+  "prompt_tokens_details": {
+   "text_tokens": 12051,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 12032
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 35683,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 2496120000
+ },
+ "est_cost_usd": 0.05356,
+ "result": {
+  "bridge": {
+   "bdept": "A-13-015",
+   "bin": "0FK",
+   "structure_number": "A13015-0FK-MUN-NBI",
+   "town": "ASHFIELD",
+   "facility_carried": "BELDNGVIL RD"
+  },
+  "inspection": {
+   "date": "2025-03-21",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "5",
+    "page": 1,
+    "quote": "5 5 6"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "5 5 6"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "5 5 6"
+   },
+   "channel": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "culvert": {
+    "value": null,
+    "page": null,
+    "quote": null
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Beam 4",
+    "description": "Heavy rust with section loss throughout Beam 4, referenced to Sketches 5-7.",
+    "quantity": null,
+    "severity": "severe",
+    "urgency": "prioritize",
+    "quote": "There is heavy rust with section loss throughout Beam 4 (Sketches 5 - 7 and Photos 14, 15, 18, & 19) .",
+    "page": 5
+   },
+   {
+    "component": "superstructure",
+    "element": "South Abutment Beam 4 bearing",
+    "description": "Both anchor bolt nuts have up to 100% section loss; west anchor bolt has 7/16 in diameter remaining.",
+    "quantity": "up to 100% section loss on both anchor bolt nuts; west anchor bolt 7/16 in diameter remaining",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Beam 4 Bearing: Both anchor bolt nuts have up to 100% section loss and the west anchor bolt has 7/16\" diameter remaining.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "Southwest Wingwall",
+    "description": "Southwest wingwall is undermined.",
+    "quantity": "4'-4\" wide x 1'-5\" high x 2'-0\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The Southwest Wingwall is undermined 4'-4\" wide x 1'-5\" high x 2'-0\" deep (Photo 22) .",
+    "page": 7
+   },
+   {
+    "component": "substructure",
+    "element": "Northeast Wingwall",
+    "description": "Northeast wingwall is undermined.",
+    "quantity": "4'-3\" wide x 7\" high x 1'-1\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The Northeast Wingwall is undermined 4'-3\" wide x 7\" high x 1'-1\" deep.",
+    "page": 7
+   },
+   {
+    "component": "substructure",
+    "element": "South Abutment cap beam / slope paving",
+    "description": "Fill removed below the South Abutment cap beam, leaving a void and erosion near the abutment centerline.",
+    "quantity": "full width x 1'-6\" high x up to 3'-5\" deep void; 6'-0\" long x 2'-6\" wide x 9\" deep erosion",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Below the South Abutment Cap Beam, fill has been removed resulting in a full width x 1'-6\" high x up to 3'-5\" deep void with 6'-0\" long x 2'-6\" wide x 9\" deep erosion near the centerline of the abutment (Photo 21) .",
+    "page": 7
+   },
+   {
+    "component": "substructure",
+    "element": "North Abutment cap beam / slope paving",
+    "description": "Fill removed below the North Abutment cap beam, leaving a void.",
+    "quantity": "full width x 1'-1\" high x 2'-10\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Below the North Abutment Cap Beam, fill has been removed resulting in a full width x 1'-1\" high x 2'-10\" deep void.",
+    "page": 7
+   },
+   {
+    "component": "channel",
+    "element": "Embankment at Southwest Wingwall",
+    "description": "Embankment erosion at the south face of the Southwest Wingwall.",
+    "quantity": "3'-6\" long x 7'-0\" wide x 2'-6\" deep and adjacent 6'-0\" long x 8'-0\" wide x 2'-0\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "South Face of Southwest Wingwall, there is 3'-6\" long x 7'-0\" wide x 2'-6\" deep erosion and adjacent 6'-0\" long x 8'-0\" wide x 2'-0\" deep erosion (Photo 23) .",
+    "page": 7
+   },
+   {
+    "component": "channel",
+    "element": "Embankment near Northeast Wingwall",
+    "description": "Embankment erosion near the Northeast Wingwall.",
+    "quantity": "15'-0\" long x 15'-0\" wide x 2'-0\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Near the Northeast Wingwall, there is 15'-0\" long x 15'-0\" wide x 2'-0\" deep erosion.",
+    "page": 8
+   },
+   {
+    "component": "substructure",
+    "element": "South Abutment breastwall",
+    "description": "Delamination and spall with exposed rebar and horizontal cracks below Bay 1-Bay 2.",
+    "quantity": "9'-0\" wide x up to 6\" high delamination; 3'-9\" wide x 5'-6\" high x up to 1-1/2\" deep spall",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Below Bay 1 - Bay 2: 9'-0\" wide x up to 6\" high delamination with 3'-9\" wide x 5'-6\" high x up to 1-1/2\" deep spall with exposed rebar and horizontal cracks up to 1/8\" wide with rust and dampness.",
+    "page": 7
+   },
+   {
+    "component": "substructure",
+    "element": "South Abutment breastwall",
+    "description": "Random spalls with exposed rebar, heavy rust, and negligible section loss.",
+    "quantity": "up to 8\" wide x full height x 3/4\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "There are random spalls with exposed rebar up to 8\" wide x full height x 3/4\" deep with heavy rust with negligible section loss.",
+    "page": 7
+   },
+   {
+    "component": "deck",
+    "element": "West deck overhang",
+    "description": "Spall with exposed rebar at the south end of the west deck overhang.",
+    "quantity": "7'-0\" long x 6\" wide x up to 5\" deep",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "West Deck Overhang, south end: 7'-0\" long x 6\" wide x up to 5\" deep spall with exposed rebar (Photo 15) .",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "East deck overhang",
+    "description": "Spalls with exposed rebar and a full-height delamination at the south end of the east deck overhang.",
+    "quantity": "6'-0\" x 6\" x 3\" deep spall; 2'-4\" x 6\" full-height delamination; 2'-0\" x 6\" x 2\" deep spall",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "East Deck Overhang, south end (from south to north): 6'-0\" long x 6\" wide x 3\" deep spall with exposed rebar, 2'-4\" long x 6\" wide  x full height delamination, and 2'-0\" long x 6\" wide x 2\" deep spall with exposed rebar (Photo 13) .",
+    "page": 3
+   },
+   {
+    "component": "deck",
+    "element": "Bay 3 Panel 2 deck",
+    "description": "Spalls with exposed rebar, including heavy rust and negligible section loss along a leaking drain pipe.",
+    "quantity": "5'-0\" long x 1'-6\" wide x up to 2\" deep, plus smaller spalls",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "5'-0\" long x 1'-6\" wide x up to 2\" deep spall with exposed rebar with heavy rust and negligible section loss along leaking drain pipe",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "Bay 3 Panel 4 deck",
+    "description": "Spall with exposed and corroded rebar.",
+    "quantity": "6'-0\" long x 1'-6\" wide x 1\" deep",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Bay 3, Panel 4: 6'-0\" long x 1'-6\" wide x 1\" deep spall with exposed and corroded rebar.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "Bay 3 Panel 1 deck",
+    "description": "Area of spalls with exposed rebar and a spall/delamination along Beam 3.",
+    "quantity": "4'-0\" long x 3'-0\" wide area up to 1\" deep; 3'-0\" x 1'-0\" x 1/2\" deep",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Bay 3, Panel 1: 4'-0\" long x 3'-0\" wide area of spalls with exposed rebar up to 1\" deep and a 3'-0\" long x 1'-0\" wide x 1/2\" deep spall / delamination along Beam 3.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "West curb",
+    "description": "Spall with exposed and debonded rebar at the south end of the west curb.",
+    "quantity": "9'-0\" long x full width x full height x 3\" deep",
+    "severity": "severe",
+    "urgency": "prioritize",
+    "quote": "South end: 9'-0\" long x full width x full height x 3\" deep spall with exposed and debonded rebar (Photo 12) .",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "West curb",
+    "description": "Spall with exposed rebar near midspan of the west curb.",
+    "quantity": "18'-0\" long x full width x full height x 2\" deep",
+    "severity": "severe",
+    "urgency": "prioritize",
+    "quote": "Near midspan: 18'-0\"  long x full width x full height x 2\" deep spall with exposed rebar.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "West curb",
+    "description": "Spall with exposed rebar near the north end of the west curb.",
+    "quantity": "8'-0\" long x full width x full height x 1\" deep",
+    "severity": "severe",
+    "urgency": "prioritize",
+    "quote": "Near north end: 8'-0\" long x full width x full height x 1\" deep spall with exposed rebar.",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "East curb",
+    "description": "Full-height spall between the 6th and 7th posts from the south end.",
+    "quantity": "4'-0\" long x 6\" wide x full height x 1\" deep",
+    "severity": "severe",
+    "urgency": "prioritize",
+    "quote": "Between 6th and 7th post from south end: 4'-0\" long x 6\" wide x full height x 1\" deep spall.",
+    "page": 4
+   },
+   {
+    "component": "superstructure",
+    "element": "Fascia beam top flanges",
+    "description": "Pack rust between the deck and the fascia beam top flanges at the south end.",
+    "quantity": "up to 7'-0\" long x up to 1/2\" thick",
+    "severity": "severe",
+    "urgency": "prioritize",
+    "quote": "There is up to 7'-0\" long x up to 1/2\" thick pack rust between the deck and the fasciae beam top flanges at the south end.",
+    "page": 5
+   },
+   {
+    "component": "deck",
+    "element": "Deck drain pipe",
+    "description": "Deck drain pipe in Bay 3 adjacent to the first diaphragm from the South Abutment is short and leaking onto Beam 4.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The deck drain pipe in Bay 3 adjacent to the 1st Diaphragm from the South Abutment is short and leaking onto Beam 4 (Photo 14) .",
+    "page": 5
+   },
+   {
+    "component": "superstructure",
+    "element": "North Abutment Beam 1 bearing",
+    "description": "West side anchor bolt nut backed off 3 in and wrapped with barbed wire. Remarks identify Beam 1.",
+    "quantity": "backed off 3\"",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Beam 1 Bearing: West side anchor bolt nut is backed off 3\" (tight) and wrapped with barbed wire (Photo 20) .",
+    "page": 6
+   },
+   {
+    "component": "channel",
+    "element": "Rip-rap, Right Bank",
+    "description": "Area of missing rip rap below the bridge at the top of the Right Bank.",
+    "quantity": "5'-0\" long x 14'-0\" wide",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "There is a 5'-0\" long x 14'-0\" wide area of missing rip rap below the bridge at the top of the Right Bank (Photo 21) .",
+    "page": 8
+   },
+   {
+    "component": "approach",
+    "element": "Northeast transition",
+    "description": "Northeast transition is missing both timber rails.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The Northeast Transition is missing both timber rails (Photo 24) .",
+    "page": 8
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Pothole in the wearing surface along the west curb near the south deck end at the drain pipe.",
+    "quantity": "2'-0\" long x 1'-2\" wide x 5\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Along the West Curb, near the South Deck End, at the drain pipe: 2'-0\" long x 1'-2\" wide x 5\" deep pothole (Photo 12) .",
+    "page": 3
+   },
+   {
+    "component": "superstructure",
+    "element": "Beam 4 paint/coating",
+    "description": "Paint has failed at Beam 4 below the drain pipes and at the south end.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "At Beam 4, below the drain pipes and at the south end, the paint has failed (Photos 14 & 15) .",
+    "page": 6
+   },
+   {
+    "component": "superstructure",
+    "element": "Bay 1 diaphragm",
+    "description": "Delamination and spall on the first diaphragm from the south end in Bay 1.",
+    "quantity": "up to 3'-4\" wide x up to 5\" high x full length delamination; 6\" x 2\" x 3\" deep spall",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The 1st diaphragm from the south end in Bay 1 has an up to 3'-4\" wide x up to 5\" high x full length (underside) delamination with a 6\" wide x 2\" high x 3\" deep spall at the bottom southeast corner.",
+    "page": 6
+   },
+   {
+    "component": "superstructure",
+    "element": "Beam 4 diaphragm connection hardware",
+    "description": "Diaphragm connection hardware on Beam 4 west elevation near the south end has heavy rust.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Beam 4, West Elevation, the diaphragm connection hardware near the south end has heavy rust (Photo 15) .",
+    "page": 6
+   },
+   {
+    "component": "approach",
+    "element": "South approach roadway",
+    "description": "South approach pavement heaved up to 3 in higher than the bridge pavement near the southwest corner.",
+    "quantity": "up to 3\" higher",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Near the southwest corner of the bridge: Pavement is gradually heaved up to 3\" higher than the bridge pavement.",
+    "page": 5
+   },
+   {
+    "component": "approach",
+    "element": "North approach roadway",
+    "description": "North approach pavement heaved up to 3 in higher than the bridge pavement near the northwest corner.",
+    "quantity": "up to 3\" higher",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Near the northwest corner of the bridge: Pavement is heaved up to 3\" higher than the bridge pavement.",
+    "page": 5
+   },
+   {
+    "component": "other",
+    "element": "South Approach advanced weight posting sign",
+    "description": "South Approach advanced weight posting sign is incorrectly posted 31 tons on five axles.",
+    "quantity": "31 tons on five axles",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "the Advanced weight posting sign at the South Approach, which is incorrectly posted as 18 tons on two axles, 21 tons on three axles, and 31 tons on five axles (Photo 9)",
+    "page": 3
+   },
+   {
+    "component": "other",
+    "element": "South Approach at-bridge weight posting sign",
+    "description": "South Approach at-bridge weight posting sign is tilted east away from the roadway.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The At-Bridge weight posting sign at the South Approach is tilted to the east away from the roadway (Photo 10) .",
+    "page": 3
+   },
+   {
+    "component": "approach",
+    "element": "Transitions",
+    "description": "Several transition posts are tipped and/or loose, with edge spalls, some with exposed rebar, cracks, and tilted connection bolts.",
+    "quantity": "edge spalls up to 2\" wide x 2'-0\" high x 1\" deep",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Several of the posts are tipped and/or loose, and have edge spalls up to 2\" wide x 2'-0\" high x 1\" deep, some with exposed rebar, cracks, and tilted connection bolts to the rails.",
+    "page": 8
+   },
+   {
+    "component": "approach",
+    "element": "Northwest transition",
+    "description": "Northwest transition steel W-beam terminal end is not attached to the bridge railing.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The Northwest Transition consists of single steel W-beam panels with a steel terminal end, not attached to the bridge railing, mounted on steel posts with no blockouts, spaced at 6'-0\".",
+    "page": 8
+   },
+   {
+    "component": "approach",
+    "element": "Approach guardrail ends",
+    "description": "Remaining approaches have no guardrail ends in place.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The remaining approaches have no guardrail ends in place (Photos 4 & 6) .",
+    "page": 8
+   },
+   {
+    "component": "deck",
+    "element": "East railing",
+    "description": "East railing 7th post from the south end has a tear at the bottom of the west face.",
+    "quantity": "2'-6\" long tear",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "7th post from south end: 2'-6\" long tear at the bottom of west face (Photo 16) .",
+    "page": 4
+   },
+   {
+    "component": "deck",
+    "element": "West railing",
+    "description": "West railing 7th post from the south end is cracked at the bottom of the east face and warped at the bottom of the west face.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "7th post from south end: Crack at bottom of east face and warped at bottom of west face (Photo 17) .",
+    "page": 4
+   },
+   {
+    "component": "superstructure",
+    "element": "Bearing devices",
+    "description": "Bearings have missing or deteriorated paint with rust; corner bearings have moderate delamination.",
+    "quantity": null,
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "The bearings have missing / deteriorated paint with rust, and the corner bearings have moderate delamination.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "South Abutment backwall",
+    "description": "Spall at the top of the south abutment backwall below Bay 3, with adjacent hairline map cracks.",
+    "quantity": "4'-0\" wide x 3\" high x 2\" deep spall",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Below Bay 3: 4'-0\" wide x 3\" high x 2\" deep spall at the top and adjacent 3'-0\" wide x 1'-6\" high area of hairline map cracks.",
+    "page": 6
+   },
+   {
+    "component": "approach",
+    "element": "South approach pavement",
+    "description": "Area of alligator cracks near the bridge on the south approach.",
+    "quantity": "16'-0\" long x 9'-0\" wide, cracks open up to 2\" wide",
+    "severity": "minor",
+    "urgency": "prioritize",
+    "quote": "Near the bridge: 16'-0\" long x 9'-0\" wide area of alligator cracks open up to 2\" wide.",
+    "page": 5
+   }
+  ],
+  "recommendations": [],
+  "document_is_synthetic": false,
+  "notes": "Items 58/59/60 are the page 1 form codes 5, 5, and 6. Item 61 and Item 62 were not clearly printed; page 2 '6 6 6' is prior rating data (2017/2018) and was not used. Page 1 M-P/S-P codes were applied to findings for those elements. Sketch pages 10-16 are titles only. Conflicts: Photo 20 caption says Beam 4 bearing, remarks say Beam 1; photo log says moderate section loss on Bay 3 Panel 2 rebar, remarks say negligible. Paint line reads '5 NM-P'; wingwall codes are ambiguous. No repair-recommendation list was stated. Some lesser defects omitted."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "1. Abutments\n3. Pile Bents\n2. Piers or Bents\nDive Cur\nOVERHEAD SIGNS\n(Attached to bridge)\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\n16.\nDEFDECK SUPERSTRUCTURE SUBSTRUCTURE\n1.\n2.\n3.\n4.\na.\nb.\nc.\nd.\ne.\nf.\ng.\n6.\n7.\n8.\n5.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\nYear Painted\nCOLLISION DAMAGE: Please explain\nLOAD DEFLECTION: Please explain\nLOAD VIBRATION: Please explain\nCURB REVEAL\nITEM 58\n(In millimeters)\nAPPROACHES DEF\nDEF\n(Y/N)\na.\nb.\nc.\na.\nb.\nc.\nAny Cracks:\n(Y/N)\n(Y/N)\nCOLLISION DAMAGE:\nUNDERMINING (Y/N) If YES please explain\nSCOUR: Please explain\nI-60 (Dive Report):\nAny Fracture Critical Member:\n93B-U/W (DIVE)  Insp\na.\nb.\nc.\nd.\ne.\nf.\ng.\nDEF DEF\nX=UNKNOWN N=NOT APPLICABLE H=HIDDEN/INACCESSIBLE R=REMOVED\nITEM 59 ITEM 60\nRTN(1)7-96\nh.\ni.\nj.\nk.\na.\nb.\nc.\nd.\ne.\nf.\ng.\nh.\ni.\na.\nb.\nc.\nd.\ne.\nI-60 (This Report):\nl.\nm.\nj.\nk.\nd.\nSTRUCTURES INSPECTION FIELD REPORT2-DIST B.I.N. BR. DEPT. NO.\nCITY/TOWN 8.-STRUCTURE NO. 41-STATUS 90-ROUTINE INSP. DATE\nMEMORIAL NAME/LOCAL NAME 27-YR BUILT 106-YR REBUILT YR REHAB'D (NON 106)\n06-FEATURES INTERSECTED 26-FUNCTIONAL CLASS\n43-STRUCTURE TYPE 22-OWNER 21-MAINTAINER\nWEATHER TEMP. (air)\nTEAM LEADER\n07-FACILITY CARRIED\nTEAM MEMBERS107-DECK TYPE\n1PAGE OF\nPROJ MGR\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\n)None ( Minor ( Moderate ( Severe ()))\nDIST. BRIDGE INSPECTION ENGINEER\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION\nROUTINE INSPECTION01 0FK\n28\nA-13-015\n11-Kilo. POINT\nASHFIELD A13015-0FK-MUN-NBI 000.000 P:POSTED MAR 21, 2025\nM. P.E. McCabe\nRural Local\nM. Estrada Michael Baker Intl Inc\n302 : Steel Stringer/Girder Town Agency Town Agency\n1 : Concrete Cast-in-Place R. YOUSSEF\n5 5 6\nWearing Surface 7 - Stringers N - 6\nDeck Condition 5 M-P Floorbeams N - Pedestals N 7 -\nBridge Seats N 7 -\nStay in Place Forms N - Floor System Bracing N - Backwalls N 7 -\nCurbs 4 S-P Girders or Beams 5 S-P Breastwall N 6 -\nN 7 -\nN - Trusses - General N - Wingwalls Median N 4 M-PN Slope Paving/Rip-Rap -N - Upper Chords Sidewalks Pointing N N -\nLower Chords N - N H -\nParapets N -\nFootings\nWeb Members N - Piles N N -\nRailing 5 M-P Scour N 7 -\nLateral Bracing N -\nN - Settlement N 7 -Anti Missile Fence Sway Bracings N - N N -\nDrainage System 6 - Portals N - N N -\nLighting Standards N - N End Posts N -\nN - N N -Utilities Pin & Hangers N Pedestals - Caps N N -\nDeck Joints N - Conn Plt's, Gussets & Angles N - Columns N N -\nCover Plates N N NN - - Stems/Webs/Pierwalls - Pointing N N -\nN - Bearing Devices 5 M-P Footing N N -\nDiaphragms/Cross Frames 7 - Piles N N -N -\n7 N NRivets & Bolts - Scour - Settlement N NE W - Welds N - N N -\n270 200 Member Alignment 7 - N N -\nPaint/Coating 5 NM-P\nN N -N Pile Caps -\nAppr. Pavement Condition 6 M-P Piles N N -\nDiagonal Bracing N N -\nAppr. Roadway Settlement 6 M-P Horizontal Bracing N N -\nAppr. Sidewalk Settlement N - Fasteners N N -\nXN - Y\nN X\nX\nX\nCondition of Welds N - X\nCondition of Bolts N - N N 6\nCondition of Signs N - N 00/00/0000\nHWY   BELDNGVIL RD Br.No. 15 Leon Hall 1940 0000 0000\nWATER BEAR RIVER\nCloudy 2\u00b0C\nX",
+  "2": "RATING If YES please give priority:\nHIGH ( MEDIUM ( LOW  ( )))\nCLEARANCE POSTING\nOut of service - beyond corrective action.\nITEM 61 (This Report):\nDEFECTS\nExcellent condition.\nNo problem noted.\nSome minor problems.\nMajor deterioration or section loss present in critical structural components or obvious vertical or horizontal movement affecting structure stablility.\nBridge is closed to traffic but corrective action may put it back in light service.\nStructural elements show some minor deterioration.\nAll primary structural elements are sound but may have minor section loss, cracking, spalling or scour.\nAdvanced section loss, deterioration, spalling or scour.\nLoss of section, deterioration, spalling or scour have seriously affected primary structural components.  Local failures are possible. Fatigue cracks\nin steel or shear cracks in concrete may be present.\nAdvanced deterioration of primary structural elements. Fatigue cracks in steel or shear cracks in concrete may be present or scour may have\nremoved substructure support. Unless closely monitored it may be necessary to close the bridge until corrective action is taken.\nREASON:\nRecommend for Rating or Rerating (Y/N):\nDate:\nRating Report (Y/N):\nCHANNEL &\nCHANNEL PROTECTION\nRTB(2)04-07\nACCESSIBILITY\nLift Bucket\nLadder\nBoat\nWaders\nInspector 50\nRigging\nStaging\nTraffic Control\nRR Flagger\nPolice\nOther:\n(Y/N/P)\nDEF\nITEM 36 TRAFFIC SAFETY\n36 COND\nA. Bridge Railing\nB. Transitions\nC. Approach Guardrail\nD. Approach Guardrail Ends\nITEM 61\nWEIGHT POSTING Not Applicable\nActual Posting\nRecommended Posting\nWaived Date:\nSigns In Place\nEJDMT Date:\n(Y=Yes,N=No,\nNR=NotRequired)\nLegibility/\nVisibility\nAt  bridge Other Advance\nSTREAM FLOW VELOCITY:\nITEM 61 (Dive Report):\n93b-U/W INSP. DATE:\nPLANS (Y/N):\nTOTAL HOURS\nSigns In Place\nLegibility/\nVisibility\nNot\nActual Field Measurement\nPosted Clearance\ninft\nList of field tests performed:\nS= Severe/Major Deficiency\nC-S= Critical Structural Deficiency -\nM= Minor Deficiency\nCATEGORIES OF DEFICIENCIES:\nURGENCY OF REPAIR:\nDEFICIENCY:\nI = Immediate-\nA = ASAP-\nP = Prioritize-\nAt  bridge Advance\n(For Items 58, 59, 60 and 61)\nDive Cur DEF\nDeficiencies which are more extensive in nature and need more planning and effort to repair. Examples include but are not limited to: Moderate to major deterioration in concrete, Exposed and\ncorroded rebars, Considerable settlement, Considerable scouring or undermining, Moderate to extensive corrosion to structural steel with measurable loss of section, etc.\nDeficiencies which are minor in nature, generally do not impact the structural integrity of the bridge and could easily be repaired. Examples include but are not limited to: Spalled concrete, Minor pot\nholes, Minor corrosion of steel, Minor scouring, Clogged drainage, etc.\nA defect in a structure that requires corrective action.\n [Shall be prioritized by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) and repairs made when funds and/or manpower is available].\n [Action/Repair should be initiated by District Maintenance Engineer or the Responsible Party (if not a State owned bridge) upon receipt of the Inspection Report].\nA deficiency in a structural element of a bridge that poses an extreme unsafe condition due to the failure or imminent failure of the element which will affect the structural integrity\nof the bridge.\nC-H= Critical Hazard Deficiency A deficiency in a component or element of a bridge that poses an extreme hazard or unsafe condition to the public, but does not impair the structural integrity of the bridge. Examples include but are not limited to: Loose concrete hanging down over traffic or pedestrians, A hole in a sidewalk that may cause injuries to pedestrians, Missing section of bridge railing,\netc.\n [Inspector(s) immediately contact District Bridge Inspection Engineer (DBIE) to report the Deficiency and to receive further instruction from him/her].\nmeterinft\nSERIOUS\nCRITICAL\n\"IMMINENT\" FAILURE\nFAILED\nNOT APPLICABLE\nCODE CONDITION\nG\nG\nG\nF\nF\nP\nP\nC\nC\nN\n9\n8\n7\n6\n5\n4\n3\n2\n1\n0\nEXCELLENT\nVERY GOOD\nGOOD\nSATISFACTORY\nFAIR\nPOOR\nNeeded Used\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\n(Y=Yes,N=No,\nNR=Not Required)\n2PAGE OF\nDEFICIENCY REPORTING GUIDE\nInspection data at time of existing rating\nI 58: I 59: I 60: Date :\n(V.C.R.)\nTAPE#:\n(Y/N):\n1.\n2.\n3.\n5.\n6.\n7.\n8.\n4.\nCONDITION RATING GUIDE\nTidal ( High ( Moderate ( Low ( None ( )))))\n3S2 SingleH 3\n7\n5 M-P N N\n5 M-P P Y\n5 M-P N N\nN 7 - 0 M-P P Y\nN 6 - N N\nN 7 - N N\nN NN 7 -\nN N\nN N - N N\nN 7 - N N\nN 7 -\nN N - N NY Y Y Y\nY\nX\nN\nX\nY N\n6 6 6\n0\n0\n0\n0\n18 21 33 N\n18 21 33 N\n00/00/0000 00/00/0000\n718 6 8 8 8 5 8 8\n0 0\n0 0\nN 7\nVisual, Hands on and D-Meter00/00/0000\n06/01/2018\n28\nN S N S\nE W E W\nE W\n0FK A13015-0FK-MUN-NBIASHFIELD MAR 21, 2025A-13-015\n03/13/2017\nChannel Scour\nFender System\nAggradation\nRip-Rap/Slope Protection\nUtilities\nVegetation\nDebris\nEmbankment Erosion",
+  "3": "PAGE\nREM.(2)7-96\nREMARKS\n0FK A13015-0FK-MUN-NBI\n3 28\nASHFIELD MAR 21, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-015\nBRIDGE ORIENTATION\nBIN 0FK is oriented from south to north an elevations are east to west. The Bear River flows from west to\neast. The orientation is consistent with the plans, previous inspection reports, and the 2018 Rating Report.\nGENERAL REMARKS\nStructure A-13-015 (0FK) carries Beldingville Road over the Bear River in the town of Ashfield (Sketch 1) .\nThe bridge is a simple single-span structure comprised of four (4) rolled-shaped steel beams (24 WF 94 per\nplans), with Cast-in-Place concrete deck overlaid with an asphalt wearing surface. The beams are designated\nas Beam 1 through 4 and the bays are designated as Bay 1 through 3 from east to west, downstream to\nupstream. The substructure consists of two (2) reinforced concrete abutments labeled South Abutment and\nNorth Abutment (Sketch 2 and Photos 1-8) .\nWork Access\nThe underside of deck, superstructure, and substructure elements were inspected during the daytime hours\non foot. Waders and a 24' extension ladder were utilized to inspect the underside.\nChannel Profiles\nChannel profile measurements were taken on the upstream and downstream fasciae of the bridge from the\ntop of the rail base to the ground (Sketch 3) .\nWeight Posting\nThe bridge has two (2) At-Bridge and two (2) Advanced weight posting signs posted for 18 tons on two axles,\n21 tons on three axles, and 33 tons on five axles, with the exception of the Advanced weight posting sign at\nthe South Approach, which is incorrectly posted as 18 tons on two axles, 21 tons on three axles, and 31 tons\non five axles (Photo 9) . The At-Bridge weight posting sign at the South Approach is tilted to the east away\nfrom the roadway (Photo 10) .\nITEM 58 - DECK\nItem 58.1 - Wearing Surface\nThere are random gouges up to 3'-8\" long x 3\" wide x 1/4\" deep and moderate sand accumulation. The South\nDeck End has isolated potholes, patches, and cracks (Photo 11) . See the following for specific locations and\nconditions:\n\u25cf Southwest corner: 2'-6\" long x 4'-0\" wide area of alligator cracks open up to 1/4\" wide.\n\u25cf Near the centerline of the roadway at the South Deck: 9\" long x 3'-0\" wide x 2\" deep pothole, 10\"\nlong x 1'-4\" wide x 3/4\" deep pothole, and adjacent patches with cracks up to 1'-4\" long x 3'-4\"\nwide.\n\u25cf Along the West Curb, near the South Deck End, at the drain pipe: 2'-0\" long x 1'-2\" wide x 5\" deep\npothole (Photo 12) .\nItem 58.2 - Deck Condition\nThe underside of the deck has scattered hairline map cracks, some with efflorescence throughout the\nunderside of deck. There are several spalls, some with exposed and corroded rebar, delaminations, and\nscale in the bays and overhangs. See the following for specific locations and conditions:\n\u25cf East Deck Overhang, south end (from south to north): 6'-0\" long x 6\" wide x 3\" deep spall with\nexposed rebar, 2'-4\" long x 6\" wide  x full height delamination, and 2'-0\" long x 6\" wide x 2\" deep\nspall with exposed rebar (Photo 13) .",
+  "4": "PAGE\nREM.(2)7-96\nREMARKS\n0FK A13015-0FK-MUN-NBI\n4 28\nASHFIELD MAR 21, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-015\n\u25cf Bay 1, Panel 2: 7'-0\" long x 4\" wide delamination.\n\u25cf Bay 3, Panel 1: 4'-0\" long x 3'-0\" wide area of spalls with exposed rebar up to 1\" deep and a 3'-0\"\nlong x 1'-0\" wide x 1/2\" deep spall / delamination along Beam 3.\n\u25cf Bay 3, Panel 2: Two (2) spalls up to 1'-0\" long x 7\" wide x up to 1\" deep along Beam 3, 5'-0\" long x\n1'-6\" wide x up to 2\" deep spall with exposed rebar with heavy rust and negligible section loss\nalong leaking drain pipe, and scattered spalls with exposed rebar up to full length x 6\" wide x 1/2\"\ndeep (Photo 14) .\n\u25cf Bay 3, Panel 4: 6'-0\" long x 1'-6\" wide x 1\" deep spall with exposed and corroded rebar.\n\u25cf West Deck Overhang, south end: 7'-0\" long x 6\" wide x up to 5\" deep spall with exposed rebar\n(Photo 15) .\nItem 58.4 - Curbs\nThe curbs have spalls, some with exposed and debonded rebar and hairline map cracks with efflorescence.\nSee the following for specific locations and conditions:\nEast Curb\n\u25cf Adjacent to 5th post from south end: 3'-0\" long x 2\" wide x 6\" high x 1\" deep spall.\n\u25cf Between 6th and 7th post from south end: 4'-0\" long x 6\" wide x full height x 1\" deep spall.\nWest Curb\n\u25cf South end: 9'-0\" long x full width x full height x 3\" deep spall with exposed and debonded rebar\n(Photo 12) .\n\u25cf Near midspan: 18'-0\"  long x full width x full height x 2\" deep spall with exposed rebar.\n\u25cf Near north end: 8'-0\" long x full width x full height x 1\" deep spall with exposed rebar.\nItem 58.8 - Railing\nThe horizontal rails have scattered areas of minor splits, checks, and rot. The posts have rust and isolated\ndamage. Select locations of noted advanced rot to the rails have been replaced since the previous Routine\nInspection report (3/6/23) . See the following for specific locations and conditions:\nEast Railing\n\u25cf The previously noted several rotted rails have been repaired.\n\u25cf 7th post from south end: 2'-6\" long tear at the bottom of west face (Photo 16) .\nWest Railing\n\u25cf The previously noted rotted rails at the north end have been repaired.\n\u25cf 1st post from south end: 2\" long tear at bottom of east face.\n\u25cf 3rd post from south end: Sloppy weld at bottom of east face.\n\u25cf 7th post from south end: Crack at bottom of east face and warped at bottom of west face (Photo\n17) .",
+  "5": "PAGE\nREM.(2)7-96\nREMARKS\n0FK A13015-0FK-MUN-NBI\n5 28\nASHFIELD MAR 21, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-015\nItem 58.10 - Drainage System\nSelect locations of noted short deck drain pipes have been repaired since the last Routine Inspection report\n(3/6/23) . See the following for specific locations and conditions:\n\u25cf  The deck drain pipe in Bay 3 adjacent to the 1st Diaphragm from the South Abutment is short and\nleaking onto Beam 4 (Photo 14) .\n\u25cf The previously noted remaining short deck drain pipes in Bay 3 have been repaired (Photo 19) .\nAPPROACHES\nApproaches a - Appr. Pavement Condition\nThere are gouges, up to 2\" alligator cracks, an isolated pothole, and moderate sand accumulation. See the\nfollowing for specific locations and conditions:\nSouth Approach (Photo 11)\n\u25cf There are random gouges up to 3'-8\" long x 3\" wide x 1/4\" deep.\n\u25cf Near the bridge, near centerline of roadway: 1'-0\" long x 1'-0\" wide x 3/4\" deep pothole.\n\u25cf Near the bridge: 16'-0\" long x 9'-0\" wide area of alligator cracks open up to 2\" wide.\nNorth Approach\n\u25cf Near north end of East Railing: 2'-0\" long x 5'-0\" wide area of alligator cracks open up to 1/4\" wide.\nApproaches b - Appr. Roadway Settlement\nThere is heaving near the bridge. See the following for specific locations and conditions:\nSouth Approach\n\u25cf Near the southwest corner of the bridge: Pavement is gradually heaved up to 3\" higher than the\nbridge pavement.\nNorth Approach\n\u25cf Near the northwest corner of the bridge: Pavement is heaved up to 3\" higher than the bridge\npavement.\nITEM 59 - SUPERSTRUCTURE\nItem 59.4 - Girders or Beams\nThe beam properties vary from 24 WF 94 beams specified in the design plans (Sketch 4) .\nThe beams have scattered areas of light rust throughout the bridge. There is up to 7'-0\" long x up to 1/2\" thick\npack rust between the deck and the fasciae beam top flanges at the south end.\nThere is heavy rust with section loss throughout Beam 4 (Sketches 5 - 7 and Photos 14, 15, 18, & 19) .",
+  "6": "PAGE\nREM.(2)7-96\nREMARKS\n0FK A13015-0FK-MUN-NBI\n6 28\nASHFIELD MAR 21, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-015\nItem 59.9 - Bearing Devices\nThe bearings have missing / deteriorated paint with rust, and the corner bearings have moderate\ndelamination. See the following for specific locations and conditions:\nSouth Abutment (Fixed Bearings)\n\u25cf Beam 1 Bearing: Up to 1/4\" thick pack rust between masonry and sole plates.\n\u25cf Beam 3 Bearing: West side anchor bolt has two (2) square washers.\n\u25cf Beam 4 Bearing: Both anchor bolt nuts have up to 100% section loss and the west anchor bolt has\n7/16\" diameter remaining.\nNorth Abutment (Expansion Bearings)\n\u25cf The bearings are in expansion mode up to 1/2\" at 2\u00b0 Celsius.\n\u25cf Beam 1 Bearing: West side anchor bolt nut is backed off 3\" (tight) and wrapped with barbed wire\n(Photo 20) .\nItem 59.10 - Diaphragms/Cross Frames\nThe diaphragms have isolated delaminations up to 1 sq. ft.\nThe 1st diaphragm from the south end in Bay 1 has an up to 3'-4\" wide x up to 5\" high x full length\n(underside) delamination with a 6\" wide x 2\" high x 3\" deep spall at the bottom southeast corner.\nItem 59.11 - Rivets & Bolts\nBeam 4, West Elevation, the diaphragm connection hardware near the south end has heavy rust (Photo 15) .\nItem 59.14 - Paint/Coating\nAt Beam 4, below the drain pipes and at the south end, the paint has failed (Photos 14 & 15) .  At the\nremainder of the structure, the paint is chalky with areas of light rust (Photo 8) .\nITEM 60 - SUBSTRUCTURE\nItem 60.1 - Abutments\nItem 60.1.a - Pedestals\nAt the North Abutment, Pedestals 1 - 3 have random hairline cracks.\nItem 60.1.b - Bridge Seats\nAt the South Abutment, the bridge seat is damp full width x full length.\nItem 60.1.c - Backwalls\nSouth Abutment\n\u25cf The backwall is damp throughout, mostly noticeably at the east end.\n\u25cf Below Bay 3: 4'-0\" wide x 3\" high x 2\" deep spall at the top and adjacent 3'-0\" wide x 1'-6\" high\narea of hairline map cracks.\nItem 60.1.d - Breastwall\nThe abutment breastwalls have spalls, some with exposed rebar, cracks, delaminations, and scale. See the\nfollowing for specific locations and conditions:",
+  "7": "PAGE\nREM.(2)7-96\nREMARKS\n0FK A13015-0FK-MUN-NBI\n7 28\nASHFIELD MAR 21, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-015\nSouth Abutment (Photo 21)\n\u25cf There are random spalls with exposed rebar up to 8\" wide x full height x 3/4\" deep with heavy rust\nwith negligible section loss.\n\u25cf The upper interior sections of the abutment columns have heavy scale.\n\u25cf East end: 3\" wide x 6\" high x up to 2\" deep spall.\n\u25cf Below Bay 1 - Bay 2: 9'-0\" wide x up to 6\" high delamination with 3'-9\" wide x 5'-6\" high x up to\n1-1/2\" deep spall with exposed rebar and horizontal cracks up to 1/8\" wide with rust and\ndampness.\n\u25cf Below Beam 4: 2'-8\" wide x 6\" high delamination with 1/16\" wide crack with efflorescence, rust,\nand dampness.\nNorth Abutment\n\u25cf There are scattered hairline cracks up to 2'-0\" long.\n\u25cf The upper interior section of the east column has heavy scale.\n\u25cf West end: 9\" wide x 9\" high x 3\" deep spall and 2'-0\" wide x 2'-0\" high area of hairline map cracks\nwith efflorescence.\nItem 60.1.e - Wingwalls\n\u25cf The Southeast Wingwall has heavy vegetation and vine growth and an isolated 5\" wide x 6\" high x\n1\" deep spall at the top of the west end.\n\u25cf The Southwest Wingwall is undermined 4'-4\" wide x 1'-5\" high x 2'-0\" deep (Photo 22) .\n\u25cf The Northeast Wingwall is undermined 4'-3\" wide x 7\" high x 1'-1\" deep.\nItem 60.1.f - Slope Paving/Rip-Rap\nBelow the South Abutment Cap Beam, fill has been removed resulting in a full width x 1'-6\" high x up to 3'-5\"\ndeep void with 6'-0\" long x 2'-6\" wide x 9\" deep erosion near the centerline of the abutment (Photo 21) .\nBelow the North Abutment Cap Beam, fill has been removed resulting in a full width x 1'-1\" high x 2'-10\" deep\nvoid.\nItem 60.1.h - Footings\nThe footings are hidden by design.\nSubStructure Undermining Notes\nThere is 4'-4\" wide x 1'-5\" high x 2'-0\" deep undermining at the Southwest Wingwall (Photo 22)  and 4'-3\"\nwide x 7\" high x 1'-1\" deep undermining at the Northeast Wingwall.\nITEM 61 - CHANNEL AND CHANNEL PROTECTION\nItem 61.2 - Embankment Erosion\nSouth Face of Southwest Wingwall, there is 3'-6\" long x 7'-0\" wide x 2'-6\" deep erosion and adjacent 6'-0\"\nlong x 8'-0\" wide x 2'-0\" deep erosion (Photo 23) .",
+  "8": "PAGE\nREM.(2)7-96\nREMARKS\n0FK A13015-0FK-MUN-NBI\n8 28\nASHFIELD MAR 21, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-015\nNear the Northeast Wingwall, there is 15'-0\" long x 15'-0\" wide x 2'-0\" deep erosion.\nItem 61.4 - Vegetation\nThe channel embankments are well vegetated.\nThere is heavy vine growth below the embankments and upstream of the bridge along the Left Bank.\nItem 61.6 - Rip-Rap/Slope Protection\nThere is a 5'-0\" long x 14'-0\" wide area of missing rip rap below the bridge at the top of the Right Bank (Photo\n21) .\nTRAFFIC SAFETY\nItem 36a - Bridge Railing\nThe bridge railings consist of two timber rails, mounted on steel I-posts which are cast into the concrete rail\nbases. Refer to Item 58.8 - Railing.\nItem 36b - Transitions\nThe Northwest Transition consists of single steel W-beam panels with a steel terminal end, not attached to\nthe bridge railing, mounted on steel posts with no blockouts, spaced at 6'-0\". The Northwest Transition W-\nbeam has 7'-0\" long minor impact damage.\nThe remaining transitions consist of two (2) timber rails mounted on concrete posts, spaced at 8'-0\". Several\nof the posts are tipped and/or loose, and have edge spalls up to 2\" wide x 2'-0\" high x 1\" deep, some with\nexposed rebar, cracks, and tilted connection bolts to the rails. The timber rails have checks, splits, and rot.\nThe Northeast Transition is missing both timber rails (Photo 24) .\nItem 36c - Approach Guardrail\nThe Northwest Approach Guardrail consists of single steel W-beam panels, mounted on steel posts with steel\nblockouts, spaced at 6'-0\".\nThe remaining approach guardrails end in the transition area (Photos 4 & 6) .\nItem 36d - Approach Guardrail Ends\nThe Northwest Approach Guardrail is continuous along Beldingville Road.\nThe remaining approaches have no guardrail ends in place (Photos 4 & 6) .\nSketch / Photo Log\nSketch 1 : Location Map.\nSketch 2 : Framing Plan.\nSketch 3 : Channel Profile Measurements.\nSketch 4 : Beam Cross Section Sketch.\nSketch 5 : Beam 4 Section Loss - East Elevation, South End.\nSketch 6 : Beam 4 Section Loss - East Elevation, Midspan.\nSketch 7 : Beam 4 Section Loss - East Elevation, North End.\nPhoto 1 : East Elevation of bridge, looking west.\nPhoto 2 : West Elevation of bridge, looking east.\nPhoto 3 : Bridge from South Approach, looking north.\nPhoto 4 : South Approach from bridge, looking south.",
+  "9": "PAGE\nREM.(2)7-96\nREMARKS\n0FK A13015-0FK-MUN-NBI\n9 28\nASHFIELD MAR 21, 2025\nOF\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nA-13-015\nPhoto 5 : Bridge from North Approach, looking south.\nPhoto 6 : North Approach from bridge, looking north.\nPhoto 7 : Typical Topside, looking south.\nPhoto 8 : Typical Underside, looking north.\nPhoto 9 : South Approach Advanced weight posting sign, looking north.\nPhoto 10 : South Approach At-Bridge weight posting sign, looking north, rotated away from the roadway.\nPhoto 11 : Wearing Surface, at South Deck End and South Approach, with gouges, potholes, patches,\nand map cracks.\nPhoto 12 : Wearing Surface near South Deck End along West Curb with potholes at drain pipe, West\nCurb at south end with spall with exposed and debonded rebar.\nPhoto 13 : East Deck Overhang at south end with spalls with exposed rebar and delamination.\nPhoto 14 : Bay 3 Panel 2 with spalls with exposed rebar with moderate section loss and leaking drain\npipe, and Beam 4, East Elevation north of 1st Diaphragm from the South Abutment with rust\nand section loss.\nPhoto 15 : West Deck Overhang at south end with spall with exposed rebar, and Beam 4 West Elevation\nat the south end with rust and section loss.\nPhoto 16 : East Railing at 7th post from south end.\nPhoto 17 : West Railing at 7th post from south end.\nPhoto 18 : Beam 4 East Elevation at south end with rust and section loss.\nPhoto 19 : Beam 4 East Elevation at midspan with rust and section loss.\nPhoto 20 : Beam 4 Bearing at North Abutment with backed off anchor bolt nut and wrapped with barbed\nwire.\nPhoto 21 : South Abutment with spalls with exposed rebar, delaminations, scale, cracks with\nefflorescence, rust, and dampness, and void below Cap Beam, and Right Bank with missing rip\nrap.\nPhoto 22 : Southwest Wingwall with undermining.\nPhoto 23 : Embankment at South Face of Southwest Wingwall with erosion.\nPhoto 24 : Northeast transition with missing rails.",
+  "10": "REM.(2)7-96\nSKETCHES\nLocation Map.Sketch 1:\nMAR 21, 2025ASHFIELD 0FK A13015-0FK-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF10 28\nA-13-015",
+  "11": "REM.(2)7-96\nSKETCHES\nFraming Plan.Sketch 2:\nMAR 21, 2025ASHFIELD 0FK A13015-0FK-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF11 28\nA-13-015",
+  "12": "REM.(2)7-96\nSKETCHES\nChannel Profile Measurements.Sketch 3:\nMAR 21, 2025ASHFIELD 0FK A13015-0FK-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF12 28\nA-13-015",
+  "13": "REM.(2)7-96\nSKETCHES\nBeam Cross Section Sketch.Sketch 4:\nMAR 21, 2025ASHFIELD 0FK A13015-0FK-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF13 28\nA-13-015",
+  "14": "REM.(2)7-96\nSKETCHES\nBeam 4 Section Loss - East Elevation, South End.Sketch 5:\nMAR 21, 2025ASHFIELD 0FK A13015-0FK-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF14 28\nA-13-015",
+  "15": "REM.(2)7-96\nSKETCHES\nBeam 4 Section Loss - East Elevation, Midspan.Sketch 6:\nMAR 21, 2025ASHFIELD 0FK A13015-0FK-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF15 28\nA-13-015",
+  "16": "REM.(2)7-96\nSKETCHES\nBeam 4 Section Loss - East Elevation, North End.Sketch 7:\nMAR 21, 2025ASHFIELD 0FK A13015-0FK-MUN-NBI\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE OF16 28\nA-13-015",
+  "17": "REM.(2)7-96\nEast Elevation of bridge, looking west.\nWest Elevation of bridge, looking east.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 2:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 17 28OF\nPhoto 1:",
+  "18": "REM.(2)7-96\nBridge from South Approach, looking north.\nSouth Approach from bridge, looking south.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 4:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 18 28OF\nPhoto 3:",
+  "19": "REM.(2)7-96\nBridge from North Approach, looking south.\nNorth Approach from bridge, looking north.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 6:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 19 28OF\nPhoto 5:",
+  "20": "REM.(2)7-96\nTypical Topside, looking south.\nTypical Underside, looking north.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 8:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 20 28OF\nPhoto 7:",
+  "21": "REM.(2)7-96\nSouth Approach Advanced weight posting sign, looking north.\nSouth Approach At-Bridge weight posting sign, looking north, rotated\naway from the roadway.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 10:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 21 28OF\nPhoto 9:",
+  "22": "REM.(2)7-96\nWearing Surface, at South Deck End and South Approach, with\ngouges, potholes, patches, and map cracks.\nWearing Surface near South Deck End along West Curb with potholes\nat drain pipe, West Curb at south end with spall with exposed and\ndebonded rebar.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 12:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 22 28OF\nPhoto 11:",
+  "23": "REM.(2)7-96\nEast Deck Overhang at south end with spalls with exposed rebar and\ndelamination.\nBay 3 Panel 2 with spalls with exposed rebar with moderate section\nloss and leaking drain pipe, and Beam 4, East Elevation north of 1st\nDiaphragm from the South Abutment with rust and section loss.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 14:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 23 28OF\nPhoto 13:",
+  "24": "REM.(2)7-96\nWest Deck Overhang at south end with spall with exposed rebar, and\nBeam 4 West Elevation at the south end with rust and section loss.\nEast Railing at 7th post from south end.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 16:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 24 28OF\nPhoto 15:",
+  "25": "REM.(2)7-96\nWest Railing at 7th post from south end.\nBeam 4 East Elevation at south end with rust and section loss.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 18:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 25 28OF\nPhoto 17:",
+  "26": "REM.(2)7-96\nBeam 4 East Elevation at midspan with rust and section loss.\nBeam 4 Bearing at North Abutment with backed off anchor bolt nut\nand wrapped with barbed wire.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 20:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 26 28OF\nPhoto 19:",
+  "27": "REM.(2)7-96\nSouth Abutment with spalls with exposed rebar, delaminations, scale,\ncracks with efflorescence, rust, and dampness, and void below Cap\nBeam, and Right Bank with missing rip rap.\nSouthwest Wingwall with undermining.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 22:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 27 28OF\nPhoto 21:",
+  "28": "REM.(2)7-96\nEmbankment at South Face of Southwest Wingwall with erosion.\nNortheast transition with missing rails.\nMAR 21, 2025ASHFIELD A-13-015\nPhoto 24:\n0FK A13015-0FK-MUN-NBI\nPHOTOS\nB.I.N. BR. DEPT. NO.CITY/TOWN 8.-STRUCTURE NO. INSPECTION DATE\nPAGE 28 28OF\nPhoto 23:"
+ }
+}

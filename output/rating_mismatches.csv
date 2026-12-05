@@ -1,3 +1,23 @@
 structure_number,bdept,bin,report,report_date,nbi_inspection,component,report_rating,nbi_rating,kind,page,quote_check,source_label
 A130010KBDOTNBI,A-13-001,0KB,A-13-001_0KB_Ashfield_special_2026-08-07.pdf,2026-08-07,2024-09-01,substructure,4,6,report newer and WORSE: NBI record may be out of date,1,verified,SIMULATED
 A130010KBDOTNBI,A-13-001,0KB,A-13-001_0KB_Ashfield_special_2026-08-07.pdf,2026-08-07,2024-09-01,channel,3,6,report newer and WORSE: NBI record may be out of date,1,verified,SIMULATED
+A130140FNMUNNBI,A-13-014,0FN,A-13-014_0FN_Ashfield_routine_2021-08-19.pdf,2021-08-19,2023-07-01,deck,7,6,older report: NBI has changed since (for information),1,verified,SIMULATED
+A130140FNMUNNBI,A-13-014,0FN,A-13-014_0FN_Ashfield_routine_2021-08-19.pdf,2021-08-19,2023-07-01,superstructure,6,5,older report: NBI has changed since (for information),1,verified,SIMULATED
+A130270FPMUNNBI,A-13-027,0FP,A-13-027_0FP_Ashfield_routine_2021-06-28.pdf,2021-06-28,2023-07-01,deck,7,6,older report: NBI has changed since (for information),1,verified,SIMULATED
+B161173HFDOT634,B-16-117,3HF,B-16-117_3HF_Boston_special_2023-12-03.pdf,2023-12-03,2023-10-01,substructure,4,6,report newer and WORSE: NBI record may be out of date,1,verified,SIMULATED
+C1000303HMUNNBI,C-10-003,03H,C-10-003_03H_Cheshire_routine_2022-06-15.pdf,2022-06-15,2024-07-01,deck,6,4,older report: NBI has changed since (for information),1,verified,SIMULATED
+C1000303HMUNNBI,C-10-003,03H,C-10-003_03H_Cheshire_routine_2022-06-15.pdf,2022-06-15,2024-07-01,superstructure,6,5,older report: NBI has changed since (for information),1,verified,SIMULATED
+C1000303HMUNNBI,C-10-003,03H,C-10-003_03H_Cheshire_routine_2022-06-15.pdf,2022-06-15,2024-07-01,substructure,6,5,older report: NBI has changed since (for information),1,verified,SIMULATED
+C180360GEMUNNBI,C-18-036,0GE,C-18-036_0GE_Colrain_routine_2022-08-12.pdf,2022-08-12,2024-08-01,channel,6,5,older report: NBI has changed since (for information),1,verified,SIMULATED
+P10060079MUNNBI,P-10-060,079,P-10-060_079_Pittsfield_routine_2023-01-18.pdf,2023-01-18,2025-01-01,substructure,7,6,older report: NBI has changed since (for information),1,verified,SIMULATED
+S0300202BMUNNBI,S-03-002,02B,S-03-002_02B_Sandisfield_routine_2022-10-13.pdf,2022-10-13,2024-10-01,deck,8,7,older report: NBI has changed since (for information),1,verified,SIMULATED
+S0300202BMUNNBI,S-03-002,02B,S-03-002_02B_Sandisfield_routine_2022-10-13.pdf,2022-10-13,2024-10-01,superstructure,6,5,older report: NBI has changed since (for information),1,verified,SIMULATED
+S170394E6DOTNBI,S-17-039,4E6,S-17-039_4E6_Somerville_routine_2022-06-07.pdf,2022-06-07,2024-05-01,substructure,6,5,older report: NBI has changed since (for information),1,verified,SIMULATED
+W09009BU0MUNNBI,W-09-009,BU0,W-09-009_BU0_Washington_routine_2021-11-27.pdf,2021-11-27,2023-11-01,culvert,6,7,older report: NBI has changed since (for information),1,verified,SIMULATED
+W09009BU0MUNNBI,W-09-009,BU0,W-09-009_BU0_Washington_routine_2023-11-13.pdf,2023-11-13,2023-11-01,culvert,3,7,"same inspection, different value: extraction or NBI coding error",1,verified,SIMULATED
+A130150FKMUNNBI,A-13-015,0FK,ashfield_A-13-015_beldingville_rd_2025.pdf,2025-03-21,2023-03-01,deck,5,6,report newer and WORSE: NBI record may be out of date,1,verified,PUBLIC
+A130150FKMUNNBI,A-13-015,0FK,ashfield_A-13-015_beldingville_rd_2025.pdf,2025-03-21,2023-03-01,superstructure,5,6,report newer and WORSE: NBI record may be out of date,1,verified,PUBLIC
+A130230FLMUNNBI,A-13-023,0FL,ashfield_A-13-023_bullitt_rd_2025.pdf,2025-03-31,2023-03-01,deck,5,6,report newer and WORSE: NBI record may be out of date,1,verified,PUBLIC
+A130230FLMUNNBI,A-13-023,0FL,ashfield_A-13-023_bullitt_rd_2025.pdf,2025-03-31,2023-03-01,superstructure,5,6,report newer and WORSE: NBI record may be out of date,1,verified,PUBLIC
+A130230FLMUNNBI,A-13-023,0FL,ashfield_A-13-023_bullitt_rd_2025.pdf,2025-03-31,2023-03-01,substructure,6,7,report newer and WORSE: NBI record may be out of date,1,verified,PUBLIC
+A130200FMMUNNBI,A-13-020,0FM,ashfield_apple_valley_upper_clesson_brook_2025.pdf,2025-07-07,2023-07-01,superstructure,4,6,report newer and WORSE: NBI record may be out of date,1,verified,PUBLIC

@@ -1,0 +1,139 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/S-17-039_4E6_Somerville_routine_2024-05-11.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "5b4a58e08091751e1890c3e3e9eced011d1a674a15ec64814ce5de7649ca12cd",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:04:12+00:00",
+ "usage": {
+  "prompt_tokens": 3741,
+  "completion_tokens": 666,
+  "total_tokens": 6500,
+  "prompt_tokens_details": {
+   "text_tokens": 3741,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2093,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 203880000
+ },
+ "est_cost_usd": 0.01148,
+ "result": {
+  "bridge": {
+   "bdept": "S-17-039",
+   "bin": "4E6",
+   "structure_number": "S170394E6DOTNBI",
+   "town": "SOMERVILLE",
+   "facility_carried": "ST 28 SB/MCGRATH HWY"
+  },
+  "inspection": {
+   "date": "2024-05-11",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 5 FAIR"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "18 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "2 SUPER / Beams/girders Section loss on bottom flanges near bearings 18 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "236 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 236 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "27 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "4 SUB / Abutments Spalled bridge seat; bearing area reduced 27 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "260 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "5 SUB / Piers Pier cap spalling with exposed rebar 260 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "580 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Wearing surface Potholes and delaminated patches 580 SF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC - NOT A REAL INSPECTION; identity and NBI ratings stated as real, findings and narrative synthetic. Photos and sketches not included. Remarks on page 2 repeat the same five deficiencies."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nS-17-039 4E6 SOMERVILLE S170394E6DOTNBI MAY 11, 2024 04\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nST 28 SB/MCGRATH HWY   MEDFORD ST 1951 2015 Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 18135 10 0 D N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nM. Lindqvist R. Thibodeau, P.E. MassDOT District inspection team (simulated) Overcast 73 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 6 SATISFACTORY\n59 SUPERSTRUCTURE 5 FAIR\n60 SUBSTRUCTURE 5 FAIR\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Wearing surface Potholes and delaminated patches 580 SF Minor Schedule\n2 SUPER / Beams/girders Section loss on bottom flanges near bearings 18 EA Moderate Prioritize\n3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 236 LF Moderate Prioritize\n4 SUB / Abutments Spalled bridge seat; bearing area reduced 27 SF Moderate Prioritize\n5 SUB / Piers Pier cap spalling with exposed rebar 260 SF Moderate Prioritize\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in satisfactory condition.\nWearing surface: Potholes and delaminated patches (approximately 580 SF).\nSUPERSTRUCTURE: Overall the superstructure is in fair condition. Beams/girders: Section loss on bottom flanges near bearings\n(approximately 18 EA). Beams/girders: Paint system failed; active corrosion at fascia beams (approximately 236 LF).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in fair condition.\nAbutments: Spalled bridge seat; bearing area reduced (approximately 27 SF). Piers: Pier cap spalling with exposed rebar\n(approximately 260 SF).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of st 28 sb/mcgrath looking east.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Wearing surface: Potholes and delaminated patches\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Beams/girders: Section loss on bottom flanges near bearings\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Beams/girders: Paint system failed; active corrosion at fascia beams",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Abutments: Spalled bridge seat; bearing area reduced\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Piers: Pier cap spalling with exposed rebar",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by M. Lindqvist for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

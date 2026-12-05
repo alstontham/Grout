@@ -1,0 +1,118 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-177_2KY_Boston_routine_2024-11-23.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "5ab71b49a82c4b8530ea070b1b5a4ccec5421ce57580238271daeb853b72fd9a",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:47:13+00:00",
+ "usage": {
+  "prompt_tokens": 3476,
+  "completion_tokens": 484,
+  "total_tokens": 5984,
+  "prompt_tokens_details": {
+   "text_tokens": 3476,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2024,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 202720000
+ },
+ "est_cost_usd": 0.00986,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-177",
+   "bin": "2KY",
+   "structure_number": "B161772KYDOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "ST109 SPRING ST"
+  },
+  "inspection": {
+   "date": "2024-11-23",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "N",
+    "page": 1,
+    "quote": "58 DECK N NOT APPLICABLE"
+   },
+   "superstructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 6 SATISFACTORY"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "6",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 6 SATISFACTORY"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "90 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 90 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "quantity": "268 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "2 SUB / Wingwalls Wingwall rotation and open joint 268 LF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "quantity": "38 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "3 CHANNEL / Channel Debris accumulation at upstream face 38 EA Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Four pages present; no conflicting rating values."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-177 2KY BOSTON B161772KYDOTNBI NOV 23, 2024 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nST109 SPRING ST WATER CHARLES RIVER 1861 2002 Concrete Arch - deck\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 40200 2 3 A 7\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nS. Nakamura D. Ferreira Northgate Bridge Engineers (fictional) Light rain 56 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK N NOT APPLICABLE\n59 SUPERSTRUCTURE 6 SATISFACTORY\n60 SUBSTRUCTURE 6 SATISFACTORY\n61 CHANNEL & CHANNEL PROTECTION 6 SATISFACTORY\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 90 LF Minor Schedule\n2 SUB / Wingwalls Wingwall rotation and open joint 268 LF Minor Schedule\n3 CHANNEL / Channel Debris accumulation at upstream face 38 EA Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nSUPERSTRUCTURE: Overall the superstructure is in satisfactory condition. Beams/girders: Paint system failed; active corrosion at\nfascia beams (approximately 90 LF).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in satisfactory\ncondition. Wingwalls: Wingwall rotation and open joint (approximately 268 LF).\nCHANNEL: Overall the channel is in satisfactory condition. Channel: Debris accumulation at upstream face (approximately 38 EA).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of st109 spring st looking north.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Beams/girders: Paint system failed; active corrosion at fascia beams\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Wingwalls: Wingwall rotation and open joint\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Channel: Debris accumulation at upstream face",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by S. Nakamura for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

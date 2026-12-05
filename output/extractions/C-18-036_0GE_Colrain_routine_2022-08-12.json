@@ -1,0 +1,118 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports_prior/C-18-036_0GE_Colrain_routine_2022-08-12.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "4921da66936a979c9fd7a03bc648890d24520b82af60b8c7ea2d34806da2bbcf",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:49:08+00:00",
+ "usage": {
+  "prompt_tokens": 3541,
+  "completion_tokens": 488,
+  "total_tokens": 5795,
+  "prompt_tokens_details": {
+   "text_tokens": 3541,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1766,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 169580000
+ },
+ "est_cost_usd": 0.01001,
+ "result": {
+  "bridge": {
+   "bdept": "C-18-036",
+   "bin": "0GE",
+   "structure_number": "C180360GEMUNNBI",
+   "town": "COLRAIN",
+   "facility_carried": "HWY HEATH RD"
+  },
+  "inspection": {
+   "date": "2022-08-12",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "7",
+    "page": 1,
+    "quote": "58 DECK 7 GOOD"
+   },
+   "superstructure": {
+    "value": "7",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 7 GOOD"
+   },
+   "substructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 6 SATISFACTORY"
+   },
+   "channel": {
+    "value": "6",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 6 SATISFACTORY"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "quantity": "314 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Deck Spalls with exposed rebar in wheel paths 314 SF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "5 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 5 EA Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "180 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "3 SUB / Piers Pier cap spalling with exposed rebar 180 SF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC / SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nC-18-036 0GE COLRAIN C180360GEMUNNBI AUG 12, 2022 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   HEATH RD WATER TAYLOR BROOK 1939 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nTown or Township Highway Agency 387 6 2 A 4\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nA. Castellanos, P.E. K. Byrne Pioneer Valley Structures LLC (fictional) Overcast 44 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 7 GOOD\n59 SUPERSTRUCTURE 7 GOOD\n60 SUBSTRUCTURE 6 SATISFACTORY\n61 CHANNEL & CHANNEL PROTECTION 6 SATISFACTORY\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Deck Spalls with exposed rebar in wheel paths 314 SF Minor Schedule\n2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 5 EA Minor Schedule\n3 SUB / Piers Pier cap spalling with exposed rebar 180 SF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in good condition. Deck: Spalls\nwith exposed rebar in wheel paths (approximately 314 SF).\nSUPERSTRUCTURE: Overall the superstructure is in good condition. Diaphragms: Diaphragm connections with rusted-through bolts\n(approximately 5 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in satisfactory\ncondition. Piers: Pier cap spalling with exposed rebar (approximately 180 SF).\nCHANNEL: Overall the channel is in satisfactory condition. No significant changes since the previous inspection.\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy heath rd looking west.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Deck: Spalls with exposed rebar in wheel paths\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Piers: Pier cap spalling with exposed rebar",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by A. Castellanos, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

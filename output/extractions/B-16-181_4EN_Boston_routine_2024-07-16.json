@@ -1,0 +1,174 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-181_4EN_Boston_routine_2024-07-16.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "df0ea426f89e9be950970859d4c0435f747445d5db701642c05d13b6edc226cf",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:03:17+00:00",
+ "usage": {
+  "prompt_tokens": 3883,
+  "completion_tokens": 868,
+  "total_tokens": 7091,
+  "prompt_tokens_details": {
+   "text_tokens": 3883,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2340,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 233660000
+ },
+ "est_cost_usd": 0.01297,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-181",
+   "bin": "4EN",
+   "structure_number": "B161814ENDOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY W ROXBRY PKY"
+  },
+  "inspection": {
+   "date": "2024-07-16",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "5",
+    "page": 1,
+    "quote": "58 DECK 5 FAIR"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 4 POOR"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "512 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "5 SUB / Abutments Vertical cracks with efflorescence at abutment stem 512 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "137 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "6 SUB / Abutments Spalled bridge seat; bearing area reduced 137 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "quantity": "283 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "7 SUB / Wingwalls Wingwall rotation and open joint 283 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "quantity": "188 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "1 DECK / Railing Railing posts loose; section collision-damaged 188 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "quantity": "375 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "2 DECK / Deck Map cracking and efflorescence on underside 375 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "462 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 462 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "35 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "4 SUPER / Beams/girders Section loss on bottom flanges near bearings 35 EA Moderate Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address wingwalls - Wingwall rotation and open joint",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 12 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC / SIMULATED; identity and NBI ratings called real, findings and narrative synthetic. Photos and sketches not included. Facility carried spacing normalized from form layout."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-181 4EN BOSTON B161814ENDOTNBI JUL 16, 2024 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   W ROXBRY PKY RR    MBTA 1921 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 27414 6 2 A N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nR. Thibodeau, P.E. D. Ferreira Pioneer Valley Structures LLC (fictional) Light rain 60 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 5 FAIR\n59 SUPERSTRUCTURE 5 FAIR\n60 SUBSTRUCTURE 4 POOR\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Railing Railing posts loose; section collision-damaged 188 LF Moderate Prioritize\n2 DECK / Deck Map cracking and efflorescence on underside 375 SF Moderate Prioritize\n3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 462 LF Moderate Prioritize\n4 SUPER / Beams/girders Section loss on bottom flanges near bearings 35 EA Moderate Prioritize\n5 SUB / Abutments Vertical cracks with efflorescence at abutment stem 512 LF Severe ASAP\n6 SUB / Abutments Spalled bridge seat; bearing area reduced 137 SF Severe ASAP\n7 SUB / Wingwalls Wingwall rotation and open joint 283 LF Severe ASAP\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in fair condition. Railing: Railing\nposts loose; section collision-damaged (approximately 188 LF). Deck: Map cracking and efflorescence on underside (approximately\n375 SF).\nSUPERSTRUCTURE: Overall the superstructure is in fair condition. Beams/girders: Paint system failed; active corrosion at fascia\nbeams (approximately 462 LF). Beams/girders: Section loss on bottom flanges near bearings (approximately 35 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in poor\ncondition. Abutments: Vertical cracks with efflorescence at abutment stem (approximately 512 LF). Abutments: Spalled bridge seat;\nbearing area reduced (approximately 137 SF). Wingwalls: Wingwall rotation and open joint (approximately 283 LF).\nRECOMMENDATIONS\n\u007f ASAP: address abutments - Vertical cracks with efflorescence at abutment stem\n\u007f ASAP: address abutments - Spalled bridge seat; bearing area reduced\n\u007f ASAP: address wingwalls - Wingwall rotation and open joint\n\u007f Continue inspections at the current frequency of 12 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy w roxbry pky looking south.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Railing: Railing posts loose; section collision-damaged\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Deck: Map cracking and efflorescence on underside\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Beams/girders: Paint system failed; active corrosion at fascia beams",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Beams/girders: Section loss on bottom flanges near bearings\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Abutments: Vertical cracks with efflorescence at abutment stem\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Abutments: Spalled bridge seat; bearing area reduced",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by R. Thibodeau, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

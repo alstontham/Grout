@@ -9,5 +9,16 @@
   "prompt_version": "explain-v1",
   "generated_at": "2026-12-05T18:30:27+00:00",
   "facts": "{\"bridge\": \"A-13-001 (BIN 0KB), Ashfield\", \"carries\": \"ST112 ASHFIELD MT\", \"condition_ratings_0_to_9\": {\"channel\": 6, \"deck\": 6, \"substructure\": 6, \"superstructure\": 6}, \"consequence_0_to_1\": 0.66, \"crosses\": \"WATER CLESSON BROOK\", \"daily_traffic\": 3376, \"data_flags\": [], \"detour_km\": 10.0, \"district\": \"District 1 (Western MA)\", \"immediate_reasons\": [], \"likelihood_0_to_1\": 0.29, \"rank_in_district\": 27, \"reasons_ranked_by_weight\": [\"3,376 vehicles/day, 10 km detour (33,760 extra vehicle-km/day if closed)\", \"Superstructure rated 6 (satisfactory)\", \"5 flood event(s) in Franklin County since last inspection (latest Jul 2026)\"], \"risk_score_out_of_100\": 19.2, \"tier\": \"Ranked\", \"truck_percent\": 6.0}"
+ },
+ "S170224E2DOTNBI": {
+  "text": "This bridge is in the Immediate tier because it is open only on temporary shoring. It ranks first in the district with risk score 70.7 due to 32,000 vehicles/day and 5 km detour plus superstructure (the beams that carry the deck) rated 4.",
+  "source": "llm",
+  "rejected_text": null,
+  "unsupported_numbers": [],
+  "label": "AI-generated summary: verify before use",
+  "model": "grok-4.3",
+  "prompt_version": "explain-v1",
+  "generated_at": "2026-12-05T18:57:06+00:00",
+  "facts": "{\"bridge\": \"S-17-022 (BIN 4E2), Somerville\", \"carries\": \"ST 28 MCGRATH HWY\", \"condition_ratings_0_to_9\": {\"deck\": 6, \"substructure\": 5, \"superstructure\": 4}, \"consequence_0_to_1\": 0.86, \"crosses\": \"RR MBTA/BMRR\", \"daily_traffic\": 32000, \"data_flags\": [], \"detour_km\": 5.0, \"district\": \"District 4\", \"immediate_reasons\": [\"Open only on temporary shoring\"], \"likelihood_0_to_1\": 0.82, \"rank_in_district\": 1, \"reasons_ranked_by_weight\": [\"32,000 vehicles/day, 5 km detour (160,000 extra vehicle-km/day if closed)\", \"Superstructure rated 4 (poor)\", \"32% of element quantity in poor/severe state (avg of 9 elements)\", \"Fracture-critical members (one failure can drop a span)\"], \"risk_score_out_of_100\": 70.7, \"tier\": \"Immediate\", \"truck_percent\": 2.0}"
  }
 }

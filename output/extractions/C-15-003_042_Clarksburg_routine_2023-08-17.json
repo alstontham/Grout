@@ -1,0 +1,209 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/C-15-003_042_Clarksburg_routine_2023-08-17.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "fd9d119ad1e0544c9816c3ca54c6398c186885a3917c9ab57fdcc34b1ba3935a",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:03:38+00:00",
+ "usage": {
+  "prompt_tokens": 3994,
+  "completion_tokens": 1066,
+  "total_tokens": 8404,
+  "prompt_tokens_details": {
+   "text_tokens": 3994,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3344,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 308000000
+ },
+ "est_cost_usd": 0.01438,
+ "result": {
+  "bridge": {
+   "bdept": "C-15-003",
+   "bin": "042",
+   "structure_number": "C15003042MUNNBI",
+   "town": "CLARKSBURG",
+   "facility_carried": "HWY CROSS RD"
+  },
+  "inspection": {
+   "date": "2023-08-17",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "4",
+    "page": 1,
+    "quote": "58 DECK 4 POOR"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 4 POOR"
+   },
+   "channel": {
+    "value": "7",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 7 GOOD"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "quantity": "577 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "1 DECK / Deck Spalls with exposed rebar in wheel paths 577 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "474 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "2 DECK / Wearing surface Potholes and delaminated patches 474 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "quantity": "214 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "3 DECK / Deck Map cracking and efflorescence on underside 214 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "quantity": "576 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "6 SUB / Wingwalls Wingwall rotation and open joint 576 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "409 LF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "7 SUB / Abutments Vertical cracks with efflorescence at abutment stem 409 LF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "318 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "8 SUB / Abutments Spalled bridge seat; bearing area reduced 318 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "304 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "4 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 304 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "35 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "5 SUPER / Beams/girders Section loss on bottom flanges near bearings 35 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "quantity": "558 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "9 CHANNEL / Channel Bank erosion near abutment 558 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "ASAP: address deck - Spalls with exposed rebar in wheel paths",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address wearing surface - Potholes and delaminated patches",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address deck - Map cracking and efflorescence on underside",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address wingwalls - Wingwall rotation and open joint",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 12 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings called real, findings/narrative synthetic. Photos and sketches not included. Facility carried printed as HWY CROSS RD."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nC-15-003 042 CLARKSBURG C15003042MUNNBI AUG 17, 2023 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   CROSS RD WATER HUDSON BROOK 1928 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nTown or Township Highway Agency 714 5 5 P 4\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nR. Thibodeau, P.E. M. Lindqvist MassDOT District inspection team (simulated) Light rain 51 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 4 POOR\n59 SUPERSTRUCTURE 5 FAIR\n60 SUBSTRUCTURE 4 POOR\n61 CHANNEL & CHANNEL PROTECTION 7 GOOD\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Deck Spalls with exposed rebar in wheel paths 577 SF Severe ASAP\n2 DECK / Wearing surface Potholes and delaminated patches 474 SF Severe ASAP\n3 DECK / Deck Map cracking and efflorescence on underside 214 SF Severe ASAP\n4 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 304 LF Moderate Prioritize\n5 SUPER / Beams/girders Section loss on bottom flanges near bearings 35 EA Moderate Prioritize\n6 SUB / Wingwalls Wingwall rotation and open joint 576 LF Severe ASAP\n7 SUB / Abutments Vertical cracks with efflorescence at abutment stem 409 LF Severe ASAP\n8 SUB / Abutments Spalled bridge seat; bearing area reduced 318 SF Severe ASAP\n9 CHANNEL / Channel Bank erosion near abutment 558 LF Minor Schedule\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in poor condition. Deck: Spalls\nwith exposed rebar in wheel paths (approximately 577 SF). Wearing surface: Potholes and delaminated patches (approximately 474\nSF). Deck: Map cracking and efflorescence on underside (approximately 214 SF).\nSUPERSTRUCTURE: Overall the superstructure is in fair condition. Beams/girders: Paint system failed; active corrosion at fascia\nbeams (approximately 304 LF). Beams/girders: Section loss on bottom flanges near bearings (approximately 35 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in poor\ncondition. Wingwalls: Wingwall rotation and open joint (approximately 576 LF). Abutments: Vertical cracks with efflorescence at\nabutment stem (approximately 409 LF). Abutments: Spalled bridge seat; bearing area reduced (approximately 318 SF).\nCHANNEL: Overall the channel is in good condition. Channel: Bank erosion near abutment (approximately 558 LF).\nRECOMMENDATIONS\n\u007f ASAP: address deck - Spalls with exposed rebar in wheel paths\n\u007f ASAP: address wearing surface - Potholes and delaminated patches\n\u007f ASAP: address deck - Map cracking and efflorescence on underside\n\u007f ASAP: address wingwalls - Wingwall rotation and open joint\n\u007f ASAP: address abutments - Vertical cracks with efflorescence at abutment stem\n\u007f ASAP: address abutments - Spalled bridge seat; bearing area reduced\n\u007f Continue inspections at the current frequency of 12 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy cross rd looking south.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Deck: Spalls with exposed rebar in wheel paths\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Wearing surface: Potholes and delaminated patches\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Deck: Map cracking and efflorescence on underside",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Beams/girders: Paint system failed; active corrosion at fascia beams\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Beams/girders: Section loss on bottom flanges near bearings\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Wingwalls: Wingwall rotation and open joint",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by R. Thibodeau, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

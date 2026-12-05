@@ -1,0 +1,174 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-457_4EE_Boston_routine_2022-05-13.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "a7b12cd68aee1424ef811a94dfd839d82edfbb560b9fff11631bf9625e84e3f6",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:03:07+00:00",
+ "usage": {
+  "prompt_tokens": 3874,
+  "completion_tokens": 865,
+  "total_tokens": 6925,
+  "prompt_tokens_details": {
+   "text_tokens": 3874,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 2432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2186,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 224060000
+ },
+ "est_cost_usd": 0.01294,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-457",
+   "bin": "4EE",
+   "structure_number": "B164574EEMDCNBI",
+   "town": "BOSTON",
+   "facility_carried": "HWY STORRW DR WB"
+  },
+  "inspection": {
+   "date": "2022-05-13",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "4",
+    "page": 1,
+    "quote": "58 DECK 4 POOR"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 5 FAIR"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "quantity": "267 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "1 DECK / Deck Spalls with exposed rebar in wheel paths 267 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "quantity": "53 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "2 DECK / Deck Map cracking and efflorescence on underside 53 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "quantity": "127 SF",
+    "severity": "severe",
+    "urgency": "asap",
+    "quote": "3 DECK / Wearing surface Potholes and delaminated patches 127 SF Severe ASAP",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "quantity": "33 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "4 SUPER / Bearings Bearings frozen and tipped; masonry plate corroded 33 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "24 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "5 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 24 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "quantity": "54 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "6 SUB / Abutments Vertical cracks with efflorescence at abutment stem 54 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "307 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "7 SUB / Abutments Spalled bridge seat; bearing area reduced 307 SF Moderate Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "ASAP: address deck - Spalls with exposed rebar in wheel paths",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address deck - Map cracking and efflorescence on underside",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "ASAP: address wearing surface - Potholes and delaminated patches",
+    "urgency": "asap",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 12 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings claimed real, findings and narrative synthetic. Prioritize items appear only in the deficiency summary, not the recommendations list."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-457 4EE BOSTON B164574EEMDCNBI MAY 13, 2022 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nHWY   STORRW DR WB HWY   STORROW DR EB 1951 - Steel Stringer/multi-beam or girder\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nOther State Agencies 57770 1 2 R N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nA. Castellanos, P.E. K. Byrne Northgate Bridge Engineers (fictional) Sunny 38 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 4 POOR\n59 SUPERSTRUCTURE 5 FAIR\n60 SUBSTRUCTURE 5 FAIR\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Deck Spalls with exposed rebar in wheel paths 267 SF Severe ASAP\n2 DECK / Deck Map cracking and efflorescence on underside 53 SF Severe ASAP\n3 DECK / Wearing surface Potholes and delaminated patches 127 SF Severe ASAP\n4 SUPER / Bearings Bearings frozen and tipped; masonry plate corroded 33 EA Moderate Prioritize\n5 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 24 EA Moderate Prioritize\n6 SUB / Abutments Vertical cracks with efflorescence at abutment stem 54 LF Moderate Prioritize\n7 SUB / Abutments Spalled bridge seat; bearing area reduced 307 SF Moderate Prioritize\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in poor condition. Deck: Spalls\nwith exposed rebar in wheel paths (approximately 267 SF). Deck: Map cracking and efflorescence on underside (approximately 53\nSF). Wearing surface: Potholes and delaminated patches (approximately 127 SF).\nSUPERSTRUCTURE: Overall the superstructure is in fair condition. Bearings: Bearings frozen and tipped; masonry plate corroded\n(approximately 33 EA). Diaphragms: Diaphragm connections with rusted-through bolts (approximately 24 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in fair condition.\nAbutments: Vertical cracks with efflorescence at abutment stem (approximately 54 LF). Abutments: Spalled bridge seat; bearing area\nreduced (approximately 307 SF).\nRECOMMENDATIONS\n\u007f ASAP: address deck - Spalls with exposed rebar in wheel paths\n\u007f ASAP: address deck - Map cracking and efflorescence on underside\n\u007f ASAP: address wearing surface - Potholes and delaminated patches\n\u007f Continue inspections at the current frequency of 12 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of hwy storrw dr wb looking south.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Deck: Spalls with exposed rebar in wheel paths\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Deck: Map cracking and efflorescence on underside\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Wearing surface: Potholes and delaminated patches",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Bearings: Bearings frozen and tipped; masonry plate corroded\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 8 - image not included in hackathon dataset]\nPhoto 8: Abutments: Vertical cracks with efflorescence at abutment stem",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by A. Castellanos, P.E. for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

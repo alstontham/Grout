@@ -1,0 +1,403 @@
+{
+ "source_file": "data/bridges/docs/PUBLIC_inspection_reports/plymouth_brook_rd_condition_assessment_2010.pdf",
+ "source_label": "PUBLIC",
+ "source_sha256": "d599e0b636d5dfe4a9b03b7c201a6225f7a60c51537394f80cc485165ae082ee",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T19:12:52+00:00",
+ "usage": {
+  "prompt_tokens": 6998,
+  "completion_tokens": 3232,
+  "total_tokens": 35546,
+  "prompt_tokens_details": {
+   "text_tokens": 6998,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 25316,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 1835560000
+ },
+ "est_cost_usd": 0.03339,
+ "result": {
+  "bridge": {
+   "bdept": null,
+   "bin": null,
+   "structure_number": null,
+   "town": "Plymouth",
+   "facility_carried": "Brook Road"
+  },
+  "inspection": {
+   "date": "2010-02-19",
+   "type": "condition_assessment"
+  },
+  "ratings": {
+   "deck": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "superstructure": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "substructure": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "channel": {
+    "value": null,
+    "page": null,
+    "quote": null
+   },
+   "culvert": {
+    "value": null,
+    "page": null,
+    "quote": null
+   }
+  },
+  "findings": [
+   {
+    "component": "substructure",
+    "element": "West breast wall, Northwest corner",
+    "description": "Northwest corner of the West breast wall appears to have settled and displaced approximately 3/4 inch to the North.",
+    "quantity": "approximately \u00be inch to the North",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The Northwest corner of the West breast wall appears to have settled and displaced approximately \u00be inch to the North.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "Northwest wing wall",
+    "description": "Northwest wing wall leaning toward the North, with several large stones displaced approximately 8-13 inches northward.",
+    "quantity": "approximately 8 \u2013 13 inches northward",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The Northwest wing wall was observed to be leaning towards to the North with several large stones displaced approximately 8 \u2013 13 inches northward.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "West breast wall, Northwest corner",
+    "description": "Within about 2-3 feet of the Northwest corner, large voids, cracked stones, and missing chinking stones and mortar throughout the full height of the breast wall.",
+    "quantity": "2 \u2013 3 feet +/- of the Northwest corner; full height",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Within 2 \u2013 3 feet +/- of the Northwest corner of the breast wall is noted to have large voids, cracked stones, missing chinking stones and mortar throughout the full height of the breast wall.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "West breast wall",
+    "description": "Voids within the breast wall measured up to 22 inches in depth.",
+    "quantity": "up to 22 inches in depth",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Voids with the breast wall measured up to 22 inches in depth.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "West abutment breast wall",
+    "description": "Numerous chinking stones and mortar missing from joints, typically within the lower 3 feet of the breast wall.",
+    "quantity": "typically within the lower 3 feet",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The West abutment was found to have numerous chincking stones and mortar within the joints missing typically within the lower 3 feet of the breast wall.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "West abutment bridge seat",
+    "description": "Crack in the concrete-filled bridge seat below the 4th girder/stringer from the south edge of the deck.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The bridge seat has filled with concrete below the girders / stringers with a crack observed below the 4 th girder / stringer from the south edge of the deck.",
+    "page": 6
+   },
+   {
+    "component": "other",
+    "element": "Bridge railing",
+    "description": "Steel guard rail unsupported along the approximate 12-foot length of the structure; support condition not considered to provide adequate protection for vehicular traffic.",
+    "quantity": "approximate 12' length",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The bridge railing is provided by steel guard rail section unsupported along the approximate 12' length of the structure. The current support condition of the bridge rail is not considered to provide adequate protection for vehicular traffic.",
+    "page": 7
+   },
+   {
+    "component": "other",
+    "element": "Utility along southern edge",
+    "description": "7-inch diameter pipe, assumed to be a water main, along the southern edge is not considered adequately protected from vehicular traffic because the bridge railing is unsupported.",
+    "quantity": "7\" diameter",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Along the southern edge of the bridge exists 7\" diameter pipe, assumed to be a water main. Due to the unsupported nature of the bridge railing, the utility is not considered adequately protected from vehicular traffic.",
+    "page": 1
+   },
+   {
+    "component": "approach",
+    "element": "Approach guardrail posts",
+    "description": "Guard rail posts appear out of plumb or misaligned, particularly along the Northwest wing walls, and are not considered to comply with current standards or provide adequate protection.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "the guard rail posts appear out of plumb or otherwise misaligned, particularly along the Northwest wing walls. Hence, they not considered to comply with current standards or provide adequate protection to vehicular traffic on the bridge.",
+    "page": 7
+   },
+   {
+    "component": "approach",
+    "element": "East approach guardrail, north side",
+    "description": "Northern guard rail at the East approach near the end treatment is damaged.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The northern guard rail at the East approach near the end treatment is also damaged.",
+    "page": 7
+   },
+   {
+    "component": "approach",
+    "element": "West approach pavement",
+    "description": "West approach pavement severely cracked with areas of pavement failure.",
+    "quantity": null,
+    "severity": "severe",
+    "urgency": "not_stated",
+    "quote": "The West approach pavement severely cracked with areas of pavement failure.",
+    "page": 7
+   },
+   {
+    "component": "approach",
+    "element": "West approach, Northwest interface",
+    "description": "Approximately 1 inch of settlement at the Northwest interface between the bridge deck and the approach.",
+    "quantity": "Approximately 1 inch",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Approximately 1 inch of settlement was noted at the Northwest interface between the bridge deck and approach.",
+    "page": 7
+   },
+   {
+    "component": "substructure",
+    "element": "East abutment breast wall",
+    "description": "East abutment similar to the West abutment: cracked stones and missing chinking and mortar within the lower 3 feet of the breast wall.",
+    "quantity": "lower 3 feet of the breast wall",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The East abutment was found to be in similar condition to the West abutment. In general deficiencies include cracked stones, missing chinking and mortar. This condition is noted within the lower 3 feet of the breast wall.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "Wing walls, vegetation",
+    "description": "Roots of vegetation observed adjacent to or into masonry joints, including a 30-inch diameter tree at the Northwest wing wall.",
+    "quantity": "30 inch diameter tree",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Roots of the vegetation growth were observed adjacent or into the masonry joints including a 30 inch diameter tree at the Northwest wing wall.",
+    "page": 7
+   },
+   {
+    "component": "approach",
+    "element": "East approach pavement",
+    "description": "East approach pavement exhibited alligator cracking; no roadway settlement noted.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The east approach pavement exhibited alligator cracking with no roadway settlement noted.",
+    "page": 7
+   },
+   {
+    "component": "superstructure",
+    "element": "Interior girders / stringers",
+    "description": "Interior girders/stringers in satisfactory condition with surface pitting up to 1/8 inch and approximately 3/16 of flange width remaining.",
+    "quantity": "pitting up to 1/8\"; approximately 3/16 of flange width remaining",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The interior girders / stringers were found to be in satisfactory condition with surface pitting up to 1/8\" and approximately 3/16 of flange width remaining.",
+    "page": 6
+   },
+   {
+    "component": "superstructure",
+    "element": "North and South fascia girders",
+    "description": "North and South fascia girders in satisfactory condition but with slightly greater section loss and laminar oxidation.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "Both North and South facia girders were also found to be in satisfactory condition but suffer from slightly greater section loss and laminar oxidation.",
+    "page": 6
+   },
+   {
+    "component": "superstructure",
+    "element": "Girder / stringer concrete encasement",
+    "description": "Concrete encasement has spalled from below the bottom flange, typical for all members.",
+    "quantity": "typical for all members",
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The concrete encasement of the girders / stringers has spalled from below the bottom flange typical for all members.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "Southwest wing wall",
+    "description": "Missing chinking stones and mortar similar to the Northwest wall; any settlement and displacement appears to be minor.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "The Southwest wing wall was found to be missing chincking stones and mortar similar to the Northwest wall. However, any settlement and displacement of the wall appears to be minor.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "East abutment wing walls",
+    "description": "Both wing walls flanking the East abutment missing chinking and mortar patches, with minor dislodgment of stones.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "Both wing walls flanking the East abutment were found to be missing chinking, mortar patches and minor dislodgment of stones.",
+    "page": 6
+   },
+   {
+    "component": "substructure",
+    "element": "East breast wall",
+    "description": "Severity of structural distress due to settlement and displacement of the East breast wall was not noted or considered minor.",
+    "quantity": null,
+    "severity": "not_stated",
+    "urgency": "not_stated",
+    "quote": "The severity of structural distress due to settlement and displacement of the East breast wall was not noted or considered minor.",
+    "page": 6
+   },
+   {
+    "component": "channel",
+    "element": "Channel banks",
+    "description": "Banks of the unlined channel upstream and downstream exhibit minor erosion; stream aggradation and channel misalignment were not observed.",
+    "quantity": null,
+    "severity": "minor",
+    "urgency": "not_stated",
+    "quote": "The banks of unlined channel both up and downstream of the structure were noted to exhibit minor erosion although stream aggradation and channel misalignment were not observed.",
+    "page": 7
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Annual assessment of the condition of the structure",
+    "urgency": "not_stated",
+    "page": 1
+   },
+   {
+    "text": "The April 12, 1999 inspection report recommended an annual inspection of the bridge be conducted. CEI concurs with this recommendation based upon the advanced condition of some of the deficiencies noted within the inspection report.",
+    "urgency": "not_stated",
+    "page": 8
+   },
+   {
+    "text": "Installation of Deformation Monitoring Points (DMP) to monitor and record apparent movement of substructure.",
+    "urgency": "not_stated",
+    "page": 1
+   },
+   {
+    "text": "CEI suggests installation of deformation monitoring points and development of a deformation monitoring program to record movements of the structure and to determine the rate at which the movement is occurring.",
+    "urgency": "not_stated",
+    "page": 8
+   },
+   {
+    "text": "Removal of trees and other vegetation along the wingwalls.",
+    "urgency": "not_stated",
+    "page": 1
+   },
+   {
+    "text": "Removal of trees and other vegetation around the substructure elements should be completed to prevent further degradation of the masonry components elements leading to potential life safety issues. Particular attention should be given to remove the root system of the trees and vegetation that may have infiltrated the masonry joints.",
+    "urgency": "not_stated",
+    "page": 8
+   },
+   {
+    "text": "Rechincking and repointing of masonry breast and wing walls.",
+    "urgency": "not_stated",
+    "page": 1
+   },
+   {
+    "text": "Repointing and replacement of missing chinking within masonry elements to prevent further degradation of the substructure.",
+    "urgency": "not_stated",
+    "page": 8
+   },
+   {
+    "text": "Repair of pavement at West Approach",
+    "urgency": "not_stated",
+    "page": 1
+   },
+   {
+    "text": "Repair of the failed pavement of the West approach is recommended. CEI recommends continued monitoring of the condition.",
+    "urgency": "not_stated",
+    "page": 8
+   },
+   {
+    "text": "Design and implementation of remedial repairs to secure bridge railing to superstructure or revised bridge railing secured at each abutment.",
+    "urgency": "not_stated",
+    "page": 1
+   },
+   {
+    "text": "The bridge rail should be evaluated for conformance with current AASHTO standards. CEI recommends a revised bridge rail design be developed and secured to the superstructure. The approach guard rail should be reviewed for compatibility with the revised bridge rail.",
+    "urgency": "not_stated",
+    "page": 9
+   },
+   {
+    "text": "Repair of guard rail along approaches",
+    "urgency": "not_stated",
+    "page": 1
+   },
+   {
+    "text": "If the current approach guard rail is determined to be compatible with the revised bridge rail, then the damage to the guard rail on the Northern side of the East Approach should be repaired.",
+    "urgency": "not_stated",
+    "page": 9
+   },
+   {
+    "text": "Seasonal vegetation obscuring warning and regulatory signage for the bridge should be evaluated and removed if necessary.",
+    "urgency": "not_stated",
+    "page": 9
+   },
+   {
+    "text": "Correction of the above deficiencies would appear to require complete replacement of the structure. Hence, the Town of Plymouth may find it advantageous to consider such needs in their capital planning.",
+    "urgency": "not_stated",
+    "page": 8
+   }
+  ],
+  "document_is_synthetic": false,
+  "notes": "No BR. DEPT. NO., B.I.N., NBI item 8, or NBI items 58-62 numeric ratings. Qualitative conditions only: overall fair/poor (p.1) and Fair (p.8); deck fair; superstructure satisfactory; substructure fair to poor (p.1) and poor (p.6); channel satisfactory; approaches poor. 30-inch tree at Northeast wing wall (p.1) vs Northwest wing wall (p.7). Bearings, girder ends, and bridge seats encased and obscured (p.4-5). Underwater areas not inspected (p.6); no scour or undermining reported at probed areas (p.7). No numeric load rating; limited width about 17 ft 4 in, one lane, and restricted allowable live loading stated (p.1, p.4, p.8). East breast wall settlement wording is ambiguous. Appendices B and C do not include the 1990 or 1999 forms. Source spellings (chincking, facia) kept in quotes."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "EXECUTIVE SUMMARY \n \nChurchill Engineering, Inc (CEI) inspected the bridge located on Brook Road spanning the Beaver \nDam Brook within the Town of Plymouth, Massachusetts on February 19, 2010.  Previous Structures \nInspection Field Reports were completed on April, 12 1999 by Beta Group, Inc. and by the \nMassachusetts Department of Public Works January 17, 1990. Copies of both reports were made \navailable Churchill Engineering, Inc. prior to conducting the inspection and are included within this \nreport.  \n \nThe bridge is considered in fair/poor condition. The superstructure is considered in satisfactory \ncondition although the deck and the substructure are considered in fair to poor condition respectively. \nSignificant deficiencies include apparent settlement or Northwest corner of West breast wall and \napparent movement of Northwest wingwall. In addition the bridge railing is provided by guard rail \nunsupported along the length of the bridge. Support for the railing is provided by guard rail post along \nthe transitions. The approximate 12 foot length of unsupported bridge railing is not considered to \nprovide adequate protection to vehicular traffic. Along the southern edge of the bridge exists 7\u201d \ndiameter pipe, assumed to be a water main. Due to the unsupported nature of the bridge railing, the \nutility is not considered adequately protected from vehicular traffic. Vegetation growth, including a 30\u201d \ndiameter tree at the Northeast Wing Wall, is heavy along each of the wing walls where roots from the \nvegetation are suspected to have penetrated into the joints of the masonry walls. The width of the \nbridge is approximately 17\u2019 4\u201d, and as a result the limited width restricts the bridge support to one lane \nof traffic. \n \n \nRecommendations by CEI include the following: \n\u2022 Annual assessment of the condition of the structure \n\u2022 Installation of Deformation Monitoring Points (DMP) to monitor and record apparent \nmovement of substructure. \n\u2022 Removal of trees and other vegetation along the wingwalls. \n\u2022 Rechincking and repointing of masonry breast and wing walls. \n\u2022 Repair of pavement at West Approach \n\u2022 Design and implementation of remedial repairs to secure bridge railing to superstructure or \nrevised bridge railing secured at each abutment. \n\u2022 Repair of guard rail along approaches",
+  "2": "PREFACE \n \nThe assessment of the general condition of the bridge is based upon available data and visual inspections.  \nDetailed investigations and analyses involving topographic mapping, subsurface investigations, testing \nand detailed computational evaluations are beyond the scope of this report unless reported otherwise. \n \nIn reviewing this report, it should be realized that the reported condition of the bridge is based on \nobservations of field conditions at the time of inspection, along with data available to the inspection team.   \n \nIt is critical to note that the condition of the bridge depends on numerous and constantly changing internal \nand external conditions, and is evolutionary in nature.  It would be incorrect to assume that the present \ncondition of the bridge will continue to represent the condition of the bridge at some point in the future. \nOnly through continued care and inspection can there be any chance that unsafe conditions be detected. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n_____________________________________ \nAuthorized/Licensed Professional\u2019s Signature \n \nRichard M. Churchill, P.E. \nMassachusetts License No.: MA 40696 \nPrincipal \nChurchill Engineering, Inc.",
+  "3": "TABLE OF CONTENTS \n      \n \n   \n Page No. \nEXECUTIVE SUMMARY \n \nPREFACE \n \nSECTION 1  \n1.0 Description of Project        1 \n           \n1.1  General         1 \n1.1.1  Authority        1 \n1.1.2  Purpose of Work       1   \n        \n1.2  Description of Project       1 \n  1.2.1  Location        1 \n 1.2.2  Owner/Maintainer      1 \n 1.2.3  Description of the Bridge      1  \n  \nSECTION 2 \n2.0  Inspection         3 \n \n2.1 Visual Inspection        3 \n2.2  Superstructure        3 \n 2.3  Substructure        3 \n 2.4  Channel and Channel Protection      4 \n 2.5  Approaches         4 \n 2.6  Traffic Safety        4 \n \nSECTION 3 \n3.0   Assessments and Recommendations      5 \n \n3.1  General Assessment       5 \n3.2  Substructure Recommendations      5 \n3.3  Approaches Recommendations      5 \n3.4  Traffic Safety Recommendations      6 \n3.5  Cost Estimate        6 \n \nFIGURES \n \n Figure 1: Locus Plan \n  \n \nAPPENDICES \n \n Appendix A: Photographs \n Appendix B: Structures Inspection Field Report \n Appendix C: Previous Reports and References",
+  "4": "Brook Road over Beaver Dam Brook \nPlymouth, MA   1 Date of Inspection: February 19, 2010   \nSECTION 1 \n \n1.0 DESCRIPTION OF PROJECT \n \n1.1 General  \n \n1.1.1 Authority \n \nThe Town of Plymouth Massachusetts has retained Churchill Engineering, Inc. to perform a \nvisual inspection and develop a conditions assessment report for the bridge which carries Brook \nRoad over the Beaver Dam Brook in Plymouth, Massachusetts.   \n \n1.1.2 Purpose of Work \n \nThe purpose of this investigation is to inspect and assess the present condition of the bridge and \nappurtenant structures in accordance with Federal Highway Administration (FHWA) National \nBridge Inspection Standards (NBIS). \n \nThe investigation is divided into three parts: 1) obtain and review available reports, \ninvestigations, and data previously submitted to the owner pertaining to the bridge and \nappurtenant structures; 2) perform a visual inspection of the bridge; 3) prepare and submit a final \nreport presenting a condition assessment of the bridge, including recommendations and remedial \nrepairs. \n \n \n1.2 Description of Project  \n  \n1.2.1 Location \n \nThe Bridge is located on Brook Road spanning Beaver Dam Brook, within the Town of \nPlymouth, Massachusetts.  The bridge is at Latitude 41.9229  N degrees and Longitude -70.5628W \ndegrees. \n \n1.2.2 Owner/Maintainer \n \nThe owner of the bridge is the Town of Plymouth, Massachusetts. The point of contact \nconcerning the bridge is the Town Engineer, Mr. Sid Kashi PE, and can be contacted at 11 \nLincoln Street Plymouth, MA 02360.  The bridge is maintained by the Town of Plymouth\u2019s \nDepartment of Public Works and can be contacted at this same address. \n \n1.2.3 Description of the Bridge \n \nThe bridge is a single span of approximately 11\u2019-6\u201d spanning Beaver Dam Brook.  The date of \nconstruction is unknown and there were no plans for the structure available to CEI at the time of \ninspection. The superstructure consists of 8 longitudinal concrete encased steel girders / stringers \nsupporting a concrete deck. The width of the concrete deck is approximately 17\u2019-4\u201d supporting a \nsingle lane of traffic. The wearing surface on the deck consists of approximately 1\u201d of bituminous \nconcrete pavement. The bridge also carries a 7\u201d diameter pipe along the southern edge, assumed \nby be a water main. The end of the girders, bearings and bridge seat are encased in concrete and",
+  "5": "Brook Road over Beaver Dam Brook \nPlymouth, MA   2 Date of Inspection: February 19, 2010   \nobscured from view. The substructure is dry laid masonry with chinking and mortared joints \nforming breast walls and wing walls. Two deformation monitoring points are located on both the \nsoutheast and southwest wing walls.",
+  "6": "Brook Road over Beaver Dam Brook \nPlymouth, MA   3 Date of Inspection: February 19, 2010   \nSECTION 2 \n \n2.0 INSPECTION  \n \n2.1 Visual Inspection \n \nThe bridge was inspected on February 19, 2010.  At the time of the inspection, the weather was \nclear and in the 40\u2019s.  No significant rainfall had occurred the week prior to the inspection. \nHence, water level within Beaver Dam Brook was considered seasonal normal pool. Photographs \nto document the current conditions of the bridge were taken during the inspection and are \nincluded in Appendix A. Underwater areas were not inspected.  A copy of the structures field \ninspection report is included in Appendix B.   \n \n \n2.2 Superstructure \n \nThe interior girders / stringers were found to be in satisfactory condition with surface pitting up to \n1/8\u201d and approximately 3/16 of flange width remaining. Both North and South facia girders were \nalso found to be in satisfactory condition but suffer from slightly greater section loss and laminar \noxidation. This condition appears to have resulted from greater exposure to the elements. The \nconcrete encasement of the girders / stringers has spalled from below the bottom flange typical \nfor all members. The deck appeared in fair condition between the girders/ stringers with no \nsignificant defects beyond the spalling noted above. In general, sounding of the underside deck \nyielded the concrete sound with no voids, delimitations or other deficiencies noted.  \n \n2.3 Substructure \n \nThe substructure was found to be in poor condition. The West abutment was found to have \nnumerous chincking stones and mortar within the joints missing typically within the lower 3 feet \nof the breast wall. Voids with the breast wall measured up to 22 inches in depth.. The bridge seat \nhas filled with concrete below the girders / stringers with a crack observed below the 4 th  girder / \nstringer from the south edge of the deck. The Northwest corner of the West breast wall appears to \nhave settled and displaced approximately \u00be inch to the North. Within 2 \u2013 3 feet +/- of the \nNorthwest corner of the breast wall is noted to have large voids, cracked stones, missing chinking \nstones and mortar throughout the full height of the breast wall. It at this corner the largest voids \nare noted including the void measured to be 22 inches deep. The Northwest wing wall was also \nfound to suffer from the apparent settlement and resulting displacement as with the Northwest \ncorner on the breast wall. The Northwest wing wall was observed to be leaning towards to the \nNorth with several large stones displaced approximately 8 \u2013 13 inches northward. The Southwest \nwing wall was found to be missing chincking stones and mortar similar to the Northwest wall. \nHowever, any settlement and displacement of the wall appears to be minor. \n \nThe East abutment was found to be in similar condition to the West abutment. In general \ndeficiencies include cracked stones, missing chinking and mortar. This condition is noted within \nthe lower 3 feet of the breast wall. The bridge seat at the East abutment is also filled with concrete \nsimilar to the West, although no cracks were noted. The severity of structural distress due to \nsettlement and displacement of the East breast wall was not noted or considered minor. Both wing \nwalls flanking the East abutment were found to be missing chinking, mortar patches and minor \ndislodgment of stones. Heavy vegetation growth was noted along the width walls flanking both",
+  "7": "Brook Road over Beaver Dam Brook \nPlymouth, MA   4 Date of Inspection: February 19, 2010   \nabutments. Roots of the vegetation growth were observed adjacent or into the masonry joints \nincluding a 30 inch diameter tree at the Northwest wing wall. \n \n2.4 Channel and Channel Protection \n \nChannel and channel protection were considered in satisfactory condition. Beaver Dam Brook is a \nmeandering stream flowing below the bridge carrying Brook Road at a medium velocity. No \nsignificant rain events occurred within a week of the inspection. Hence, the water surface \nelevation at the time of the inspection was considered at seasonal normal pool. The banks of \nunlined channel both up and downstream of the structure were noted to exhibit minor erosion \nalthough stream aggradation and channel misalignment were not observed. Signs of channel \nscour or other streambed degradation were not observed and probing below the substructure did \nnot yield signs of undermining. \n \n2.5 Approaches \n \nThe approaches to the bridge were considered in poor condition. The east approach pavement \nexhibited alligator cracking with no roadway settlement noted. The West approach pavement \nseverely cracked with areas of pavement failure. Approximately 1 inch of settlement was noted at \nthe Northwest interface between the bridge deck and approach. Previous inspection reports \nindicate that warning and regulatory signs were obstructed by foliage. However, this condition \nwas not noted at the time of inspection due to the seasonal lack of foliage. \n \n2.6 Traffic Safety \n \nThe bridge railing is provided by steel guard rail section unsupported along the approximate 12\u2019 \nlength of the structure. The current support condition of the bridge rail is not considered to \nprovide adequate protection for vehicular traffic. Additionally, the utility located along the \nsouthern edge of the deck is also not considered to be adequately protected vehicular impact. \nApproach guardrails and end treatments are present although the guard rail posts appear out of \nplumb or otherwise misaligned, particularly along the Northwest wing walls. Hence, they not \nconsidered to comply with current standards or provide adequate protection to vehicular traffic on \nthe bridge. \n \nThe northern guard rail at the East approach near the end treatment is also damaged.",
+  "8": "Brook Road over Beaver Dam Brook \nPlymouth, MA   5 Date of Inspection: February 19, 2010   \n \nSECTION 3 \n \n3.0 ASSESSMENT & RECOMMENDATIONS \n \n3.1 General Assessment \n \nIn general, the bridge carrying Brook Road over the Beaver dam Brook is in Fair condition. \nAssessments of individual elements of the structure are presented above. The following \nrecommendations are provided to address deficiencies noted above to allow for the continued use \nof the structure.  \n \n\u2022 The April 12, 1999 inspection report recommended an annual inspection of the bridge be \nconducted. CEI concurs with this recommendation based upon the advanced condition of \nsome of the deficiencies noted within the inspection report. \n\u2022 Based upon the advanced age of the structure, Brook Road over Beaver Dam Brook is \nnearing or may have exceeded its expected useful life cycle. In addition, this structure is \nof limited width, restricted in allowable live loading and lacks a pedestrian walkway. \nImprovements to bring this structure into compliance with current design standards are \nconsidered beyond the scope of remedial repairs. Correction of the above deficiencies \nwould appear to require complete replacement of the structure. Hence, the Town of \nPlymouth may find it advantageous to consider such needs in their capital planning. \n \n3.2 Substructure \n \n\u2022 Apparent settlement and displacement of substructure elements should be monitored for \ncontinued movement. Misalignment of guard rail elements, particularly along the \nNorthwest wing wall, appears to be a result of this movement. CEI suggests installation \nof deformation monitoring points and development of a deformation monitoring program \nto record movements of the structure and to determine the rate at which the movement is \noccurring. Determination of the rate of movement and any acceleration in the rate of \nmovement may provide advance warning of major structural failure and resulting life \nsafety issues. \n\u2022 Removal of trees and other vegetation around the substructure elements should be \ncompleted to prevent further degradation of the masonry components elements leading to \npotential life safety issues. Particular attention should be given to remove the root system \nof the trees and vegetation that may have infiltrated the masonry joints. \n\u2022 Repointing and replacement of missing chinking within masonry elements to prevent \nfurther degradation of the substructure. \n \n3.3 Approaches \n \n\u2022 Repair of the failed pavement of the West approach is recommended. The settlement \nnoted during the inspection at the Northern edge of the West approach appears to be a \nresult of movement of the Northwest wing wall and West abutment. This movement may \nbe continuing resulting in repairs to the pavement to be ineffective. CEI recommends \ncontinued monitoring of the condition.",
+  "9": "Brook Road over Beaver Dam Brook \nPlymouth, MA   6 Date of Inspection: February 19, 2010   \n\u2022 Seasonal vegetation obscuring warning and regulatory signage for the bridge should be \nevaluated and removed if necessary. Although vegetation was not noted to obscure \nsignage in this report, previous inspection reports noted this deficiency. \n \n3.4 Traffic Safety \n \n\u2022 The bridge rail should be evaluated for conformance with current AASHTO standards. \nCEI recommends a revised bridge rail design be developed and secured to the \nsuperstructure. The approach guard rail should be reviewed for compatibility with the \nrevised bridge rail. \n\u2022 If the current approach guard rail is determined to be compatible with the revised bridge \nrail, then the damage to the guard rail on the Northern side of the East Approach should \nbe repaired. \n \n3.5 Cost Estimate \n \n\u2022 Annual Inspection  $       3,000.00 \n\u2022 Deformation Monitoring Program (annually)`  $     35,500.00 \n\u2022 Remedial Repairs \no Vegetation Removal  $       2,000.00 \no Masonry Repairs \n/square4 Engineering  $       2,500.00 \n/square4 Construction  $     11,000.00 \no Bridge Rail \n/square4 Bridge Rail Post Design  $       1,500.00 \n/square4 Bridge and Approach Guard Rail  $     25,083.00 \no Pavement Repairs  $       9,920.00 \n\u2022 Complete Replacement \no Engineering  $   200,000.00 \no Construction  $1,620,000.00",
+  "10": "Brook Road over Beaver Dam Brook \nPlymouth, MA   7 Date of Inspection: February 19, 2010   \n \nFigure 3 East Approach \n \nFigure 4 West Approach",
+  "11": "Brook Road over Beaver Dam Brook \nPlymouth, MA   8 Date of Inspection: February 19, 2010   \n \nFigure 5 Bridge Deck \n \nFigure 6 Girders (viewed from underside of bridge deck)",
+  "12": "Brook Road over Beaver Dam Brook \nPlymouth, MA   9 Date of Inspection: February 19, 2010   \n \nFigure 7 East Abutment \n \nFigure 8 West Abutment",
+  "13": "Brook Road over Beaver Dam Brook \nPlymouth, MA   10  Date of Inspection: February 19, 2010   \n \nFigure 9 Crack in West Abutment Bridge Seat (below girder 4) \n \nFigure 10 Lateral Displacement North End West Breast Wall",
+  "14": "Brook Road over Beaver Dam Brook \nPlymouth, MA   11  Date of Inspection: February 19, 2010   \n \nFigure 11 Settlement and Lateral Movement North West Wing Wall",
+  "15": "Brook Road over Beaver Dam Brook \nPlymouth, MA   12  Date of Inspection: February 19, 2010   \n \nFigure 12 Void West Breast Wall \n \n \nFigure 13 South East Wing Wall",
+  "16": "Brook Road over Beaver Dam Brook \nPlymouth, MA   13  Date of Inspection: February 19, 2010   \n \nFigure 14 North East Wing Wall \n \nFigure 15 Unsupported North Bridge Rail",
+  "17": "Brook Road over Beaver Dam Brook \nPlymouth, MA   14  Date of Inspection: February 19, 2010   \n \nFigure 16 Unsupported South Bridge Rail \n \nFigure 17 Pavement Failure West Approach",
+  "18": "Brook Road over Beaver Dam Brook \nPlymouth, MA   15  Date of Inspection: February 19, 2010   \n \nFigure 18 Settlement North Side West Approach \n \nFigure 19 Utility South Edge Bridge Deck",
+  "19": "Brook Road over Beaver Dam Brook \nPlymouth, MA   16  Date of Inspection: February 19, 2010   \n \nFigure 20 Vegetation North Elevation (looking West) \n \nFigure 21 Vegetation South Elevation (looking West)",
+  "20": "Brook Road over Beaver Dam Brook \nPlymouth, MA   17  Date of Inspection: February 19, 2010   \n \nFigure 22 Damaged Guard Rail East Approach North Side",
+  "21": "Brook Road over Beaver Dam Brook \nPlymouth, MA   18  Date of Inspection: February 19, 2010",
+  "22": "Brook Road over Beaver Dam Brook \nPlymouth, MA   19  Date of Inspection: February 19, 2010   \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nAPPENDIX B \n Structures Inspection Field Report",
+  "23": "Brook Road over Beaver Dam Brook \nPlymouth, MA   20  Date of Inspection: February 19, 2010   \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nAPPENDIX C \nPrevious Reports and References",
+  "24": "Brook Road over Beaver Dam Brook \nPlymouth, MA   21  Date of Inspection: February 19, 2010   \nPREVIOUS REPORTS AND REFERENCES \n \n \nThe following is a list of reports that were located during the file review, or were referenced in \nprevious reports. \n \n \n1.  Culvert Inspection Report, by Beta Group April 12, 1999. \n2.   Structures Field Inspection Report, by Massachusetts Dept. of Public Works January 17, 1990"
+ }
+}
