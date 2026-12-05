@@ -1,0 +1,5904 @@
+[
+ {
+  "file": "docs/SIMULATED_inspection_reports/A-13-001_0KB_Ashfield_special_2026-08-07.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "4",
+   "61": "3",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 183.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 18.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 143.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 365.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Following the July 29, 2026 flood, undermining up to 2 ft deep beneath the west abutment footing; riprap displaced downstream.",
+    "qty": 18.0,
+    "unit": "LF",
+    "severity": "Critical",
+    "urgency": "Immediate",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Immediate: address scour - Following the July 29, 2026 flood, undermining up to 2 ft deep beneath the west abutment footing; riprap displaced downs",
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Special (Post-Flood)",
+  "bdept": "A-13-001",
+  "bin": "0KB",
+  "town": "Ashfield",
+  "structure_no": "A130010KBDOTNBI",
+  "date": "2026-08-07",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/A-13-014_0FN_Ashfield_routine_2023-07-25.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "5",
+   "60": "7",
+   "61": "5",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 554.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 19.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 31.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 217.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 279.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 294.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "A-13-014",
+  "bin": "0FN",
+  "town": "Ashfield",
+  "structure_no": "A130140FNMUNNBI",
+  "date": "2023-07-25",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/A-13-027_0FP_Ashfield_routine_2023-07-08.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "5",
+   "60": "7",
+   "61": "5",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 318.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 23.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 8.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 540.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 372.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "qty": 29.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "A-13-027",
+  "bin": "0FP",
+  "town": "Ashfield",
+  "structure_no": "A130270FPMUNNBI",
+  "date": "2023-07-08",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-03-052_0DA_Becket_routine_2023-04-05.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "4",
+   "60": "6",
+   "61": "7",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 26.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 421.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 4.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 3.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 28.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 281.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 316.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address diaphragms - Diaphragm connections with rusted-through bolts",
+   "ASAP: address bearings - Bearings frozen and tipped; masonry plate corroded",
+   "ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-03-052",
+  "bin": "0DA",
+  "town": "Becket",
+  "structure_no": "B030520DADOT634",
+  "date": "2023-04-05",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-016_37R_Boston_routine_2024-02-21.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 555.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 9.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 32.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-016",
+  "bin": "37R",
+  "town": "Boston",
+  "structure_no": "B1601637RMUNNBI",
+  "date": "2024-02-21",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-017_4X2_Boston_routine_2023-11-21.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "5",
+   "60": "5",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 559.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 39.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 141.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 242.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 494.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-017",
+  "bin": "4X2",
+  "town": "Boston",
+  "structure_no": "B160174X2DOTNBI",
+  "date": "2023-11-21",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-034_38B_Boston_routine_2024-05-21.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "5",
+   "61": "6",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 520.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 37.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 425.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 348.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "qty": 10.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-034",
+  "bin": "38B",
+  "town": "Boston",
+  "structure_no": "B1603438BMUNNBI",
+  "date": "2024-05-21",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-043_4TF_Boston_routine_2021-11-12.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "5",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 588.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 48.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 257.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 32.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 13.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 254.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 195.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 350.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address deck - Map cracking and efflorescence on underside",
+   "ASAP: address deck - Spalls with exposed rebar in wheel paths",
+   "ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings",
+   "ASAP: address wingwalls - Wingwall rotation and open joint",
+   "ASAP: address piers - Pier cap spalling with exposed rebar",
+   "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-043",
+  "bin": "4TF",
+  "town": "Boston",
+  "structure_no": "B160434TFDOTNBI",
+  "date": "2021-11-12",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-044_4TE_Boston_routine_2021-11-06.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "6",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 19.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 366.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 455.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 352.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Partial-depth deck repair required over 240 SF of delaminated concrete; full-depth repair at 35 SY near joints.",
+    "qty": 240.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Replace 4 elastomeric bearings; jack superstructure.",
+    "qty": 4.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+   "ASAP: address wingwalls - Wingwall rotation and open joint",
+   "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-044",
+  "bin": "4TE",
+  "town": "Boston",
+  "structure_no": "B160444TEDOTNBI",
+  "date": "2021-11-06",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-052_4FE_Boston_routine_2024-08-03.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "4",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 166.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 415.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 405.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 390.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 36.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 25.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 252.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 277.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 406.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address deck - Spalls with exposed rebar in wheel paths",
+   "ASAP: address deck - Map cracking and efflorescence on underside",
+   "ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings",
+   "ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams",
+   "ASAP: address diaphragms - Diaphragm connections with rusted-through bolts",
+   "ASAP: address beams/girders - Section loss on bottom flanges near bearings",
+   "ASAP: address wingwalls - Wingwall rotation and open joint",
+   "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+   "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-052",
+  "bin": "4FE",
+  "town": "Boston",
+  "structure_no": "B160524FEDOTNBI",
+  "date": "2024-08-03",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-061_4RM_Boston_routine_2024-03-20.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "5",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 596.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 5.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 27.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 243.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Fascia beam 1: 100% section loss of bottom flange over 3 ft near south bearing; web perforated. Load path compromised.",
+    "qty": 1.0,
+    "unit": "EA",
+    "severity": "Critical",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address beams/girders - Fascia beam 1: 100% section loss of bottom flange over 3 ft near south bearing; web perforated. Load path compromised.",
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-061",
+  "bin": "4RM",
+  "town": "Boston",
+  "structure_no": "B160614RMDOTNBI",
+  "date": "2024-03-20",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-068_3GW_Boston_routine_2021-11-01.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "5",
+   "60": "5",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 254.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 171.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 14.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 10.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 563.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 272.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-068",
+  "bin": "3GW",
+  "town": "Boston",
+  "structure_no": "B160683GWDOT634",
+  "date": "2021-11-01",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-078_4RN_Boston_routine_2021-10-25.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "6",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 507.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 296.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 216.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 131.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 169.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+   "ASAP: address piers - Pier cap spalling with exposed rebar",
+   "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-078",
+  "bin": "4RN",
+  "town": "Boston",
+  "structure_no": "B160784RNDOTNBI",
+  "date": "2021-10-25",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-080_4RQ_Boston_routine_2021-11-23.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "6",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 217.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 565.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 218.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 27.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 75.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 160.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 473.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address wearing surface - Potholes and delaminated patches",
+   "ASAP: address deck - Map cracking and efflorescence on underside",
+   "ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings",
+   "ASAP: address piers - Pier cap spalling with exposed rebar",
+   "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+   "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-080",
+  "bin": "4RQ",
+  "town": "Boston",
+  "structure_no": "B160804RQDOTNBI",
+  "date": "2021-11-23",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-081_3HP_Boston_routine_2024-12-05.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "5",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 358.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 425.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 6.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 8.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 390.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 546.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 225.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Load rating",
+    "description": "Re-rating with measured section loss indicates posting required: H 20 tons, 3S2 33 tons. Recommend posting signs be installed.",
+    "qty": 1.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address wingwalls - Wingwall rotation and open joint",
+   "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+   "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+   "ASAP: address load rating - Re-rating with measured section loss indicates posting required: H 20 tons, 3S2 33 tons. Recommend posting signs be inst",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-081",
+  "bin": "3HP",
+  "town": "Boston",
+  "structure_no": "B160813HPDOT634",
+  "date": "2024-12-05",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-095_4VC_Boston_routine_2022-03-24.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 548.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 14.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 511.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-095",
+  "bin": "4VC",
+  "town": "Boston",
+  "structure_no": "B160954VCMBTNBI",
+  "date": "2022-03-24",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-097_4VE_Boston_routine_2022-09-18.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 35.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 39.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 187.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-097",
+  "bin": "4VE",
+  "town": "Boston",
+  "structure_no": "B160974VEMBTNBI",
+  "date": "2022-09-18",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-117_3HF_Boston_routine_2023-10-15.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "5",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 41.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 300.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 6.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 141.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 208.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-117",
+  "bin": "3HF",
+  "town": "Boston",
+  "structure_no": "B161173HFDOT634",
+  "date": "2023-10-15",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-117_3HF_Boston_special_2023-12-03.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "5",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier 1 cap: large spall with exposed and section-lost rebar; bearing seat cracked. Not consistent with routine report rating.",
+    "qty": 45.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address piers - Pier 1 cap: large spall with exposed and section-lost rebar; bearing seat cracked. Not consistent with routine report ra",
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Special Member",
+  "bdept": "B-16-117",
+  "bin": "3HF",
+  "town": "Boston",
+  "structure_no": "B161173HFDOT634",
+  "date": "2023-12-03",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-126_3FH_Boston_routine_2024-12-04.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "6",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 140.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 348.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 39.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 62.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-126",
+  "bin": "3FH",
+  "town": "Boston",
+  "structure_no": "B161263FHDOTNBI",
+  "date": "2024-12-04",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-129_4VM_Boston_routine_2020-04-18.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "3",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 154.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 11.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 11.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 86.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 195.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address diaphragms - Diaphragm connections with rusted-through bolts",
+   "ASAP: address beams/girders - Section loss on bottom flanges near bearings",
+   "ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams",
+   "Continue inspections at the current frequency of 6 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-129",
+  "bin": "4VM",
+  "town": "Boston",
+  "structure_no": "B161294VMMBTNBI",
+  "date": "2020-04-18",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-177_2KY_Boston_routine_2024-11-23.pdf",
+  "ratings": {
+   "58": "N",
+   "59": "6",
+   "60": "6",
+   "61": "6",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 90.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 268.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "qty": 38.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-177",
+  "bin": "2KY",
+  "town": "Boston",
+  "structure_no": "B161772KYDOTNBI",
+  "date": "2024-11-23",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-181_4EN_Boston_routine_2024-07-16.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "5",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 188.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 375.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 462.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 35.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 512.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 137.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 283.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+   "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+   "ASAP: address wingwalls - Wingwall rotation and open joint",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-181",
+  "bin": "4EN",
+  "town": "Boston",
+  "structure_no": "B161814ENDOTNBI",
+  "date": "2024-07-16",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-365_4FD_Boston_routine_2023-06-20.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "5",
+   "60": "4",
+   "61": "6",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 122.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 435.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 120.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 39.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 23.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 492.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 392.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 489.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 558.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings",
+   "ASAP: address wearing surface - Potholes and delaminated patches",
+   "ASAP: address deck - Map cracking and efflorescence on underside",
+   "ASAP: address piers - Pier cap spalling with exposed rebar",
+   "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+   "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-365",
+  "bin": "4FD",
+  "town": "Boston",
+  "structure_no": "B163654FDDOTNBI",
+  "date": "2023-06-20",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-385_4VW_Boston_routine_2022-09-20.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 389.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 9.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 169.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-385",
+  "bin": "4VW",
+  "town": "Boston",
+  "structure_no": "B163854VWMBTNBI",
+  "date": "2022-09-20",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-457_4EE_Boston_routine_2022-05-13.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "5",
+   "60": "5",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 267.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 53.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 127.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 33.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 24.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 54.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 307.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address deck - Spalls with exposed rebar in wheel paths",
+   "ASAP: address deck - Map cracking and efflorescence on underside",
+   "ASAP: address wearing surface - Potholes and delaminated patches",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-457",
+  "bin": "4EE",
+  "town": "Boston",
+  "structure_no": "B164574EEMDCNBI",
+  "date": "2022-05-13",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-558_A8U_Boston_routine_2023-09-25.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "6",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 360.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 20.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 112.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-558",
+  "bin": "A8U",
+  "town": "Boston",
+  "structure_no": "B16558A8UMPANBI",
+  "date": "2023-09-25",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-562_9GV_Boston_routine_2023-09-09.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 344.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 455.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 338.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-562",
+  "bin": "9GV",
+  "town": "Boston",
+  "structure_no": "B165629GVMPANBI",
+  "date": "2023-09-09",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-586_58K_Boston_routine_2023-03-13.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 258.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 26.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 43.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Signs",
+    "description": "Graffiti on east parapet; object marker sign faded.",
+    "qty": 2.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Immediate: address signs - Graffiti on east parapet; object marker sign faded.",
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-586",
+  "bin": "58K",
+  "town": "Boston",
+  "structure_no": "B1658658KMPANBI",
+  "date": "2023-03-13",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-590_57V_Boston_routine_2023-02-06.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 573.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 19.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 491.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-590",
+  "bin": "57V",
+  "town": "Boston",
+  "structure_no": "B1659057VMPANBI",
+  "date": "2023-02-06",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-596_5VR_Boston_routine_2024-05-25.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 397.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 33.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 584.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-596",
+  "bin": "5VR",
+  "town": "Boston",
+  "structure_no": "B165965VRDOTNBI",
+  "date": "2024-05-25",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-611_8Y3_Boston_routine_2022-09-17.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 62.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 17.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 429.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-611",
+  "bin": "8Y3",
+  "town": "Boston",
+  "structure_no": "B166118Y3DOTNBI",
+  "date": "2022-09-17",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-645_7LF_Boston_routine_2023-02-16.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 278.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 242.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 436.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-645",
+  "bin": "7LF",
+  "town": "Boston",
+  "structure_no": "B166457LFDOTNBI",
+  "date": "2023-02-16",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-649_91G_Boston_routine_2024-12-14.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 34.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 24.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 98.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-649",
+  "bin": "91G",
+  "town": "Boston",
+  "structure_no": "B1664991GDOTNBI",
+  "date": "2024-12-14",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-659_8MD_Boston_routine_2022-01-17.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 430.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 581.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 122.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-659",
+  "bin": "8MD",
+  "town": "Boston",
+  "structure_no": "B166598MDDOTNBI",
+  "date": "2022-01-17",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-667_9QP_Boston_routine_2023-04-12.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 537.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 22.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 344.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-667",
+  "bin": "9QP",
+  "town": "Boston",
+  "structure_no": "B166679QPDOTNBI",
+  "date": "2023-04-12",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-16-671_8TL_Boston_routine_2024-09-05.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 233.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 28.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 394.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-671",
+  "bin": "8TL",
+  "town": "Boston",
+  "structure_no": "B166718TLDOTNBI",
+  "date": "2024-09-05",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/B-28-004_0KH_Buckland_routine_2024-08-15.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "5",
+   "60": "6",
+   "61": "5",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 234.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 437.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 108.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 20.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 416.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 25.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "qty": 18.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 216.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address wearing surface - Potholes and delaminated patches",
+   "ASAP: address deck - Spalls with exposed rebar in wheel paths",
+   "ASAP: address railing - Railing posts loose; section collision-damaged",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-28-004",
+  "bin": "0KH",
+  "town": "Buckland",
+  "structure_no": "B280040KHDOTNBI",
+  "date": "2024-08-15",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/C-01-031_4DR_Cambridge_routine_2025-02-07.pdf",
+  "ratings": {
+   "58": "3",
+   "59": "3",
+   "60": "5",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 69.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 266.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 74.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 23.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 528.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 28.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 471.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 519.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address wearing surface - Potholes and delaminated patches",
+   "ASAP: address deck - Map cracking and efflorescence on underside",
+   "ASAP: address railing - Railing posts loose; section collision-damaged",
+   "ASAP: address diaphragms - Diaphragm connections with rusted-through bolts",
+   "ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams",
+   "ASAP: address bearings - Bearings frozen and tipped; masonry plate corroded",
+   "Continue inspections at the current frequency of 6 months."
+  ],
+  "type": "Routine",
+  "bdept": "C-01-031",
+  "bin": "4DR",
+  "town": "Cambridge",
+  "structure_no": "C010314DRDOTNBI",
+  "date": "2025-02-07",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/C-01-039_4DN_Cambridge_routine_2024-06-03.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "5",
+   "60": "5",
+   "61": "7",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 410.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 563.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 176.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 21.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 441.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 276.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 464.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "qty": 14.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address wearing surface - Potholes and delaminated patches",
+   "ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings",
+   "ASAP: address deck - Map cracking and efflorescence on underside",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "C-01-039",
+  "bin": "4DN",
+  "town": "Cambridge",
+  "structure_no": "C010394DNDOTNBI",
+  "date": "2024-06-03",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/C-10-003_03H_Cheshire_routine_2024-07-01.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "5",
+   "60": "5",
+   "61": "4",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 578.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 559.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 63.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 18.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 299.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 83.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 70.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 480.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "qty": 28.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 360.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address deck - Map cracking and efflorescence on underside",
+   "ASAP: address deck - Spalls with exposed rebar in wheel paths",
+   "ASAP: address joints - Joint seal torn; debris-filled; leaking onto bearings",
+   "ASAP: address scour - Undermining at abutment footing",
+   "ASAP: address channel - Debris accumulation at upstream face",
+   "ASAP: address channel - Bank erosion near abutment",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "C-10-003",
+  "bin": "03H",
+  "town": "Cheshire",
+  "structure_no": "C1000303HMUNNBI",
+  "date": "2024-07-01",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/C-15-003_042_Clarksburg_routine_2023-08-17.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "5",
+   "60": "4",
+   "61": "7",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 577.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 474.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 214.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 304.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 35.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 576.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 409.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 318.0,
+    "unit": "SF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 558.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address deck - Spalls with exposed rebar in wheel paths",
+   "ASAP: address wearing surface - Potholes and delaminated patches",
+   "ASAP: address deck - Map cracking and efflorescence on underside",
+   "ASAP: address wingwalls - Wingwall rotation and open joint",
+   "ASAP: address abutments - Vertical cracks with efflorescence at abutment stem",
+   "ASAP: address abutments - Spalled bridge seat; bearing area reduced",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "C-15-003",
+  "bin": "042",
+  "town": "Clarksburg",
+  "structure_no": "C15003042MUNNBI",
+  "date": "2023-08-17",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/C-18-036_0GE_Colrain_routine_2024-08-14.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "6",
+   "61": "5",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 314.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 5.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 180.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 153.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 518.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "C-18-036",
+  "bin": "0GE",
+  "town": "Colrain",
+  "structure_no": "C180360GEMUNNBI",
+  "date": "2024-08-14",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/C-20-004_0F1_Conway_routine_2025-02-07.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "2",
+   "60": "5",
+   "61": "4",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 241.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 5.0,
+    "unit": "EA",
+    "severity": "Critical",
+    "urgency": "Immediate",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 37.0,
+    "unit": "EA",
+    "severity": "Critical",
+    "urgency": "Immediate",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 25.0,
+    "unit": "EA",
+    "severity": "Critical",
+    "urgency": "Immediate",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 65.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 485.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 370.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "qty": 21.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 547.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Immediate: address diaphragms - Diaphragm connections with rusted-through bolts",
+   "Immediate: address beams/girders - Section loss on bottom flanges near bearings",
+   "Immediate: address bearings - Bearings frozen and tipped; masonry plate corroded",
+   "ASAP: address channel - Bank erosion near abutment",
+   "ASAP: address channel - Debris accumulation at upstream face",
+   "ASAP: address scour - Undermining at abutment footing",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "C-20-004",
+  "bin": "0F1",
+  "town": "Conway",
+  "structure_no": "C200040F1MUNNBI",
+  "date": "2025-02-07",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/H-05-010_010_Hancock_routine_2024-02-13.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "6",
+   "60": "7",
+   "61": "6",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 163.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 25.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 74.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 484.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "H-05-010",
+  "bin": "010",
+  "town": "Hancock",
+  "structure_no": "H05010010DOTNBI",
+  "date": "2024-02-13",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/N-05-009_0A1_New_Ashford_routine_2023-11-12.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "6",
+   "60": "5",
+   "61": "7",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 496.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 434.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 336.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 298.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 424.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 301.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "N-05-009",
+  "bin": "0A1",
+  "town": "New Ashford",
+  "structure_no": "N050090A1DOTNBI",
+  "date": "2023-11-12",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/N-08-005_06B_New_Marlborough_routine_2024-06-13.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "4",
+   "60": "6",
+   "61": "5",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 348.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 219.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 324.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 24.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 24.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 255.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Debris accumulation at upstream face",
+    "qty": 25.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 202.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams",
+   "ASAP: address diaphragms - Diaphragm connections with rusted-through bolts",
+   "ASAP: address bearings - Bearings frozen and tipped; masonry plate corroded",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "N-08-005",
+  "bin": "06B",
+  "town": "New Marlborough",
+  "structure_no": "N0800506BMUNNBI",
+  "date": "2024-06-13",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/N-14-007_01G_North_Adams_routine_2023-09-09.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "2",
+   "60": "6",
+   "61": "8",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 478.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 17.0,
+    "unit": "EA",
+    "severity": "Critical",
+    "urgency": "Immediate",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 31.0,
+    "unit": "EA",
+    "severity": "Critical",
+    "urgency": "Immediate",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 518.0,
+    "unit": "LF",
+    "severity": "Critical",
+    "urgency": "Immediate",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 460.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Immediate: address bearings - Bearings frozen and tipped; masonry plate corroded",
+   "Immediate: address diaphragms - Diaphragm connections with rusted-through bolts",
+   "Immediate: address beams/girders - Paint system failed; active corrosion at fascia beams",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "N-14-007",
+  "bin": "01G",
+  "town": "North Adams",
+  "structure_no": "N1400701GMUNNBI",
+  "date": "2023-09-09",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/P-10-060_079_Pittsfield_routine_2025-01-18.pdf",
+  "ratings": {
+   "58": "8",
+   "59": "8",
+   "60": "6",
+   "61": "8",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 252.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "P-10-060",
+  "bin": "079",
+  "town": "Pittsfield",
+  "structure_no": "P10060079MUNNBI",
+  "date": "2025-01-18",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/P-10-065_0B3_Pittsfield_routine_2024-09-18.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "5",
+   "61": "5",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 216.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 20.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 370.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 562.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 311.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 172.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "P-10-065",
+  "bin": "0B3",
+  "town": "Pittsfield",
+  "structure_no": "P100650B3DOTNBI",
+  "date": "2024-09-18",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/S-03-002_02B_Sandisfield_routine_2024-10-11.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "5",
+   "60": "6",
+   "61": "6",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 104.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 24.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 368.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 481.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 531.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-03-002",
+  "bin": "02B",
+  "town": "Sandisfield",
+  "structure_no": "S0300202BMUNNBI",
+  "date": "2024-10-11",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/S-10-034_09Q_Sheffield_routine_2024-05-19.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "5",
+   "60": "6",
+   "61": "6",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 458.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 32.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 7.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 485.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 261.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-10-034",
+  "bin": "09Q",
+  "town": "Sheffield",
+  "structure_no": "S1003409QDOTNBI",
+  "date": "2024-05-19",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/S-17-009_3G6_Somerville_routine_2022-11-12.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "5",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 320.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 43.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 407.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 453.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-17-009",
+  "bin": "3G6",
+  "town": "Somerville",
+  "structure_no": "S170093G6DOT634",
+  "date": "2022-11-12",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/S-17-011_AW2_Somerville_routine_2022-10-17.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 365.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 39.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 64.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-17-011",
+  "bin": "AW2",
+  "town": "Somerville",
+  "structure_no": "S17011AW2DOT634",
+  "date": "2022-10-17",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/S-17-012_AE7_Somerville_routine_2023-10-17.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "5",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 260.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 13.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 203.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 445.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-17-012",
+  "bin": "AE7",
+  "town": "Somerville",
+  "structure_no": "S17012AE7DOT634",
+  "date": "2023-10-17",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/S-17-019_3GC_Somerville_routine_2024-05-09.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "6",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 199.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 28.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 549.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-17-019",
+  "bin": "3GC",
+  "town": "Somerville",
+  "structure_no": "S170193GCDOT634",
+  "date": "2024-05-09",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/S-17-036_3BK_Somerville_routine_2024-05-20.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "4",
+   "60": "5",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 29.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 248.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 28.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 162.0,
+    "unit": "LF",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 37.0,
+    "unit": "EA",
+    "severity": "Severe",
+    "urgency": "ASAP",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 309.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 456.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address bearings - Bearings frozen and tipped; masonry plate corroded",
+   "ASAP: address beams/girders - Paint system failed; active corrosion at fascia beams",
+   "ASAP: address beams/girders - Section loss on bottom flanges near bearings",
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-17-036",
+  "bin": "3BK",
+  "town": "Somerville",
+  "structure_no": "S170363BKDOTNBI",
+  "date": "2024-05-20",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/S-17-039_4E6_Somerville_routine_2024-05-11.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "5",
+   "60": "5",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 580.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 18.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 236.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 27.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 260.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-17-039",
+  "bin": "4E6",
+  "town": "Somerville",
+  "structure_no": "S170394E6DOTNBI",
+  "date": "2024-05-11",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/S-26-015_4H2_Stockbridge_routine_2023-04-11.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "5",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 263.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 17.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 7.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 440.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-26-015",
+  "bin": "4H2",
+  "town": "Stockbridge",
+  "structure_no": "S260154H2DOTNBI",
+  "date": "2023-04-11",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/W-09-009_BU0_Washington_routine_2023-11-13.pdf",
+  "ratings": {
+   "58": "N",
+   "59": "N",
+   "60": "N",
+   "61": "7",
+   "62": "3"
+  },
+  "deficiencies": [
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 362.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CULVERT",
+    "element": "Culvert barrel",
+    "description": "Invert section loss and perforations",
+    "qty": 444.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CULVERT",
+    "element": "Culvert barrel",
+    "description": "Invert rusted through over 12 LF; voids forming in the roadway embankment above. Condition has dropped sharply since the 2023 inspection.",
+    "qty": 12.0,
+    "unit": "LF",
+    "severity": "Critical",
+    "urgency": "ASAP",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "ASAP: address culvert barrel - Invert rusted through over 12 LF; voids forming in the roadway embankment above. Condition has dropped sharply since the",
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "W-09-009",
+  "bin": "BU0",
+  "town": "Washington",
+  "structure_no": "W09009BU0MUNNBI",
+  "date": "2023-11-13",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports/W-22-007_AUH_West_Stockbridge_routine_2024-06-15.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "8",
+   "60": "7",
+   "61": "8",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 339.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 90.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "W-22-007",
+  "bin": "AUH",
+  "town": "West Stockbridge",
+  "structure_no": "W22007AUHDOTNBI",
+  "date": "2024-06-15",
+  "cycle": "latest"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/A-13-014_0FN_Ashfield_routine_2021-08-19.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "6",
+   "60": "7",
+   "61": "5",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 554.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 19.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 31.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "A-13-014",
+  "bin": "0FN",
+  "town": "Ashfield",
+  "structure_no": "A130140FNMUNNBI",
+  "date": "2021-08-19",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/A-13-027_0FP_Ashfield_routine_2021-06-28.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "5",
+   "60": "7",
+   "61": "5",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 318.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 23.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 8.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "A-13-027",
+  "bin": "0FP",
+  "town": "Ashfield",
+  "structure_no": "A130270FPMUNNBI",
+  "date": "2021-06-28",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-016_37R_Boston_routine_2022-02-10.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 555.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 9.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 32.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-016",
+  "bin": "37R",
+  "town": "Boston",
+  "structure_no": "B1601637RMUNNBI",
+  "date": "2022-02-10",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-044_4TE_Boston_routine_2019-11-17.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "6",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 19.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Replace 4 elastomeric bearings; jack superstructure.",
+    "qty": 4.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-044",
+  "bin": "4TE",
+  "town": "Boston",
+  "structure_no": "B160444TEDOTNBI",
+  "date": "2019-11-17",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-052_4FE_Boston_routine_2022-07-27.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "4",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [],
+  "recommendations": [
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-052",
+  "bin": "4FE",
+  "town": "Boston",
+  "structure_no": "B160524FEDOTNBI",
+  "date": "2022-07-27",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-061_4RM_Boston_routine_2022-04-20.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "5",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 596.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 5.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 27.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-061",
+  "bin": "4RM",
+  "town": "Boston",
+  "structure_no": "B160614RMDOTNBI",
+  "date": "2022-04-20",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-068_3GW_Boston_routine_2019-11-20.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "5",
+   "60": "5",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 254.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 171.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 14.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-068",
+  "bin": "3GW",
+  "town": "Boston",
+  "structure_no": "B160683GWDOT634",
+  "date": "2019-11-20",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-080_4RQ_Boston_routine_2019-11-15.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "6",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 27.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-080",
+  "bin": "4RQ",
+  "town": "Boston",
+  "structure_no": "B160804RQDOTNBI",
+  "date": "2019-11-15",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-097_4VE_Boston_routine_2020-08-27.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 35.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 39.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 187.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-097",
+  "bin": "4VE",
+  "town": "Boston",
+  "structure_no": "B160974VEMBTNBI",
+  "date": "2020-08-27",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-129_4VM_Boston_routine_2018-05-11.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "3",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 154.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 195.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 6 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-129",
+  "bin": "4VM",
+  "town": "Boston",
+  "structure_no": "B161294VMMBTNBI",
+  "date": "2018-05-11",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-181_4EN_Boston_routine_2022-08-11.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "5",
+   "60": "4",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 188.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 375.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 462.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-181",
+  "bin": "4EN",
+  "town": "Boston",
+  "structure_no": "B161814ENDOTNBI",
+  "date": "2022-08-11",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-365_4FD_Boston_routine_2021-06-02.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "5",
+   "60": "4",
+   "61": "6",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 39.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 23.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 558.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-365",
+  "bin": "4FD",
+  "town": "Boston",
+  "structure_no": "B163654FDDOTNBI",
+  "date": "2021-06-02",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-385_4VW_Boston_routine_2020-10-20.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 389.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 9.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 169.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-385",
+  "bin": "4VW",
+  "town": "Boston",
+  "structure_no": "B163854VWMBTNBI",
+  "date": "2020-10-20",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-596_5VR_Boston_routine_2022-05-22.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 397.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 33.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 584.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-596",
+  "bin": "5VR",
+  "town": "Boston",
+  "structure_no": "B165965VRDOTNBI",
+  "date": "2022-05-22",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-611_8Y3_Boston_routine_2020-08-31.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 62.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 17.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 429.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-611",
+  "bin": "8Y3",
+  "town": "Boston",
+  "structure_no": "B166118Y3DOTNBI",
+  "date": "2020-08-31",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/B-16-645_7LF_Boston_routine_2021-02-18.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "7",
+   "60": "7",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 278.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 242.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 436.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "B-16-645",
+  "bin": "7LF",
+  "town": "Boston",
+  "structure_no": "B166457LFDOTNBI",
+  "date": "2021-02-18",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/C-01-039_4DN_Cambridge_routine_2022-05-13.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "5",
+   "60": "5",
+   "61": "7",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 21.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 441.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 276.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "C-01-039",
+  "bin": "4DN",
+  "town": "Cambridge",
+  "structure_no": "C010394DNDOTNBI",
+  "date": "2022-05-13",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/C-10-003_03H_Cheshire_routine_2022-06-15.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "6",
+   "61": "4",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUPER",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "qty": 18.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 299.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Vertical cracks with efflorescence at abutment stem",
+    "qty": 83.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "C-10-003",
+  "bin": "03H",
+  "town": "Cheshire",
+  "structure_no": "C1000303HMUNNBI",
+  "date": "2022-06-15",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/C-15-003_042_Clarksburg_routine_2021-07-31.pdf",
+  "ratings": {
+   "58": "4",
+   "59": "5",
+   "60": "4",
+   "61": "7",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 304.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 35.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "CHANNEL",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "qty": 558.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 12 months."
+  ],
+  "type": "Routine",
+  "bdept": "C-15-003",
+  "bin": "042",
+  "town": "Clarksburg",
+  "structure_no": "C15003042MUNNBI",
+  "date": "2021-07-31",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/C-18-036_0GE_Colrain_routine_2022-08-12.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "7",
+   "60": "6",
+   "61": "6",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 314.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 5.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 180.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "C-18-036",
+  "bin": "0GE",
+  "town": "Colrain",
+  "structure_no": "C180360GEMUNNBI",
+  "date": "2022-08-12",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/H-05-010_010_Hancock_routine_2022-01-23.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "6",
+   "60": "7",
+   "61": "6",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 163.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 25.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 74.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "H-05-010",
+  "bin": "010",
+  "town": "Hancock",
+  "structure_no": "H05010010DOTNBI",
+  "date": "2022-01-23",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/N-05-009_0A1_New_Ashford_routine_2021-10-21.pdf",
+  "ratings": {
+   "58": "5",
+   "59": "6",
+   "60": "5",
+   "61": "7",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 496.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 434.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 336.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "N-05-009",
+  "bin": "0A1",
+  "town": "New Ashford",
+  "structure_no": "N050090A1DOTNBI",
+  "date": "2021-10-21",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/P-10-060_079_Pittsfield_routine_2023-01-18.pdf",
+  "ratings": {
+   "58": "8",
+   "59": "8",
+   "60": "7",
+   "61": "8",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "SUB",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "qty": 252.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "P-10-060",
+  "bin": "079",
+  "town": "Pittsfield",
+  "structure_no": "P10060079MUNNBI",
+  "date": "2023-01-18",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/P-10-065_0B3_Pittsfield_routine_2022-09-17.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "5",
+   "61": "5",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "qty": 216.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 20.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "qty": 370.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "P-10-065",
+  "bin": "0B3",
+  "town": "Pittsfield",
+  "structure_no": "P100650B3DOTNBI",
+  "date": "2022-09-17",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/S-03-002_02B_Sandisfield_routine_2022-10-13.pdf",
+  "ratings": {
+   "58": "8",
+   "59": "6",
+   "60": "6",
+   "61": "6",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "qty": 104.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 24.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 368.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-03-002",
+  "bin": "02B",
+  "town": "Sandisfield",
+  "structure_no": "S0300202BMUNNBI",
+  "date": "2022-10-13",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/S-17-012_AE7_Somerville_routine_2021-11-10.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "6",
+   "60": "5",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Map cracking and efflorescence on underside",
+    "qty": 260.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "qty": 13.0,
+    "unit": "EA",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 203.0,
+    "unit": "SF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-17-012",
+  "bin": "AE7",
+  "town": "Somerville",
+  "structure_no": "S17012AE7DOT634",
+  "date": "2021-11-10",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/S-17-039_4E6_Somerville_routine_2022-06-07.pdf",
+  "ratings": {
+   "58": "6",
+   "59": "5",
+   "60": "6",
+   "61": "N",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Wearing surface",
+    "description": "Potholes and delaminated patches",
+    "qty": 580.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "qty": 18.0,
+    "unit": "EA",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   },
+   {
+    "component": "SUPER",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "qty": 236.0,
+    "unit": "LF",
+    "severity": "Moderate",
+    "urgency": "Prioritize",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "S-17-039",
+  "bin": "4E6",
+  "town": "Somerville",
+  "structure_no": "S170394E6DOTNBI",
+  "date": "2022-06-07",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/W-09-009_BU0_Washington_routine_2021-11-27.pdf",
+  "ratings": {
+   "58": "N",
+   "59": "N",
+   "60": "N",
+   "61": "7",
+   "62": "6"
+  },
+  "deficiencies": [
+   {
+    "component": "CHANNEL",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "qty": 362.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "CULVERT",
+    "element": "Culvert barrel",
+    "description": "Invert section loss and perforations",
+    "qty": 444.0,
+    "unit": "LF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "W-09-009",
+  "bin": "BU0",
+  "town": "Washington",
+  "structure_no": "W09009BU0MUNNBI",
+  "date": "2021-11-27",
+  "cycle": "prior"
+ },
+ {
+  "file": "docs/SIMULATED_inspection_reports_prior/W-22-007_AUH_West_Stockbridge_routine_2022-06-24.pdf",
+  "ratings": {
+   "58": "7",
+   "59": "8",
+   "60": "7",
+   "61": "8",
+   "62": "N"
+  },
+  "deficiencies": [
+   {
+    "component": "DECK",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "qty": 339.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   },
+   {
+    "component": "SUB",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "qty": 90.0,
+    "unit": "SF",
+    "severity": "Minor",
+    "urgency": "Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   "Continue inspections at the current frequency of 24 months."
+  ],
+  "type": "Routine",
+  "bdept": "W-22-007",
+  "bin": "AUH",
+  "town": "West Stockbridge",
+  "structure_no": "W22007AUHDOTNBI",
+  "date": "2022-06-24",
+  "cycle": "prior"
+ }
+]
