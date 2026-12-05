@@ -14,6 +14,16 @@ MassDOT has more bridges needing repair than money, and a backlog of inspection 
 
 All weights live in [bridge_risk/config.json](bridge_risk/config.json) (versioned, with a changelog and a fingerprint shown in the UI). Details: [bridge_risk/README.md](bridge_risk/README.md).
 
+## Auditing at every step
+
+Grout proposes and an engineer decides. Each bridge has an **Auditing** tab:
+
+1. **Extracted findings.** Approve or reject each Grok finding against its quote and page. Approved findings feed the risk model (`llm/review.py`, `/api/review`).
+2. **Flags.** 3. **Risk score.** 4. **Cost estimate.** 5. **Crew and schedule.** Approve, edit (with a corrected value or a note) or reject (with a reason). These are recorded for accountability and don't change the model's rank. An edited score shows as the engineer's priority.
+6. **Sign-off.** Allowed only once steps 1–5 are reviewed. The server enforces this too. The reviewer's name goes on the work request.
+
+Everything is appended to `review/decisions.jsonl` (findings) and `review/steps.jsonl` (steps 2–6). Neither file is ever edited. The **Audit trail** panel shows both and can copy them as CSV, and `python3 pipeline/steps.py log` prints the trail. With `./serve.sh`, reviews go to the shared log. When the page is opened as a file or from GitHub Pages, it runs in demo mode and keeps reviews in that browser only. The queue's **Needs audit** filter lists High and Act-now bridges that aren't signed off yet.
+
 ## Where Grok is used (and checked)
 
 | Task | Model | Guardrail |
