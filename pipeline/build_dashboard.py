@@ -23,6 +23,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "bridge_risk"))
+sys.path.insert(0, str(ROOT / "pipeline"))
+import steps as steps_mod  # noqa: E402
 from model import DATA_DIR, MA_COUNTIES, inspection_date, load_config, config_hash, number, rating, read_csv  # noqa: E402
 
 OUT = ROOT / "output"
@@ -116,7 +118,12 @@ def extraction_index() -> dict[str, dict]:
 FILENAME_ID = re.compile(r"([A-Z]-\d\d-\d\d\d)_(\w{3})_")
 
 
+STEP_LOG: dict = {}
+
+
 def main() -> None:
+    global STEP_LOG
+    STEP_LOG = steps_mod.latest_steps()
     cfg = load_config()
     scores = load_json(OUT / "risk_scores.json", None)
     if not scores:
@@ -321,6 +328,8 @@ def main() -> None:
 
         exp = explanations.get(sid)
         out.append({
+            "steps": {k: {kk: v.get(kk) for kk in ("decision", "by", "note", "value", "at")}
+                      for k, v in STEP_LOG.get(sid, {}).items()},
             "id": sid, "bdept": bdept, "bin": m["bin"], "town": m["town"], "cluster": m["cluster"],
             "district": m["district"], "county": county.title(), "carried": m["carries"], "crosses": m["crosses"],
             "lat": lat, "lon": lon, "year_built": facts["year_built"],
@@ -377,6 +386,7 @@ def main() -> None:
         "markup": MARKUP, "n": len(out),
         "nbi_cost_total": sum((b["nbi_cost"] or {}).get("total", 0) for b in out),
         "nbi_cost_n": sum(1 for b in out if b["nbi_cost"]), "documents": catalog,
+        "audit": steps_mod.audit_trail(1000),
     }
     WEB.mkdir(exist_ok=True)
     (WEB / "data.js").write_text("window.GROUT=" + json.dumps({"meta": meta, "bridges": out}, separators=(",", ":"), default=str) + ";")

@@ -89,7 +89,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:18px;
   <div class="tools">
     <input id="q" type="search" placeholder="Search town, road, river or BR. DEPT. NO." aria-label="Search bridges">
     <div class="seg" role="group" aria-label="Region"><button data-cl="" aria-pressed="true">All</button><button data-cl="Greater Boston" aria-pressed="false">Boston</button><button data-cl="Western MA" aria-pressed="false">Western MA</button></div>
-    <div class="seg" role="group" aria-label="Priority"><button data-t="0" aria-pressed="true">All</button><button data-t="2" aria-pressed="false">High+</button><button data-t="3" aria-pressed="false">Act now</button></div>
+    <div class="seg" role="group" aria-label="Priority"><button data-t="0" aria-pressed="true">All</button><button data-t="2" aria-pressed="false">High+</button><button data-t="3" aria-pressed="false">Act now</button><button data-t="-1" aria-pressed="false">Needs audit</button></div>
   </div>
   <ul class="list" id="list" role="listbox" aria-label="Ranked bridges"></ul>
   <div class="count" id="count"></div>
@@ -105,11 +105,11 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:18px;
 .fx{animation:fx .35s ease}@keyframes fx{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .top2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;padding:16px 20px;border-bottom:1px solid var(--line);align-items:center}
 @media(max-width:560px){.top2{grid-template-columns:minmax(0,1fr)}}
-.score b{font:800 64px/1 "Inter Tight",sans-serif}.score span{display:block;font-weight:600;margin-top:4px}.score small{color:var(--mute)}
+.score>b{font:800 64px/1 "Inter Tight",sans-serif}.score span{display:block;font-weight:600;margin-top:4px}.score small{color:var(--mute)}
 .loc{position:relative;height:150px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}.loc svg{position:absolute;inset:0;width:100%;height:100%}
 .pulse{animation:pl 1.6s ease-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pl{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.4)}}
 .tabs{display:flex;gap:4px;padding:8px 14px 0;border-bottom:1px solid var(--line);overflow-x:auto}
-.tabs button{height:42px;padding:0 12px;border:0;background:none;cursor:pointer;color:var(--mute);font-weight:500;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button{flex:0 0 auto;height:42px;padding:0 10px;border:0;background:none;cursor:pointer;color:var(--mute);font-weight:500;border-bottom:2px solid transparent;white-space:nowrap}
 .tabs button[aria-selected=true]{color:var(--ink);border-color:var(--teal)}
 .tp{padding:16px 20px}
 .tp h3{font-size:15px;margin:18px 0 10px}.tp h3:first-child{margin-top:0}
@@ -135,6 +135,13 @@ blockquote{margin:6px 0 4px;padding:6px 10px;border-left:3px solid var(--teal);b
 .rv{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.rv input{flex:1 1 160px;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 10px;font-size:14px}
 .rv .btn{height:36px;padding:0 12px;font-size:13.5px}.btn.r{background:var(--red)}
 .who{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 10px;font-size:13.5px}.who input{height:36px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 10px;font-size:14px;flex:0 1 220px}
+.step{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}.step h4{margin:0 0 2px;font:600 14.5px "Inter Tight",sans-serif;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.step .q{font-size:13px;color:var(--mute)}.step .s{font-size:13.5px;margin-top:4px}
+.sv{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.sv button{height:36px;padding:0 11px;border-radius:8px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:13.5px}
+.sv button:hover{border-color:var(--teal)}.sv input{height:36px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 9px;font-size:14px;flex:1 1 170px}
+.sv input.v{flex:0 0 130px}
+.log{font-size:12.5px;max-height:260px;overflow:auto}.log div{padding:5px 0;border-top:1px dashed var(--line)}
+.rvb{font-size:11px;font-weight:600;padding:1px 7px;border-radius:10px;margin-left:6px}
 .ai{border:1px dashed var(--teal);border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0}.ai small{display:block;color:var(--mute);margin-top:4px}
 </style>
 <aside class="panel" id="file" aria-live="polite"></aside>
@@ -159,6 +166,7 @@ details{border-top:1px solid var(--line);padding:8px 0}details summary{cursor:po
 <section class="foot">
   <div class="panel" id="method"></div>
   <div class="panel" id="library"></div>
+  <div class="panel" id="audit" style="grid-column:1/-1"></div>
 </section>
 <p class="disc">Hackathon exercise on public and simulated data (Grok Bot Hackathon, Dec 5, 2026). Not an official MassDOT inspection or work order. NBI ratings, NOAA storms, bid prices and the nine town reports are real public data; other reports, work orders and crew calendars are synthetic stand-ins.</p>
 
@@ -185,21 +193,36 @@ const DIST={'01':'District 1','04':'District 4','06':'District 6'};
 let SERVER=false,LLM=false;
 const api=async(path,body)=>{const r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({error:'Bad response'}));if(!r.ok)throw new Error(j.error||r.statusText);return j};
 
+// ---- engineer review of every step (flags, score, cost, crew, sign-off). Findings are step 1, reviewed one by one.
+// Server mode records to review/steps.jsonl via /api/step; opened as a file or on the web, reviews stay in this browser.
+const STEPS=[['flags','2 · Flags','Are the issues Grout raised real?'],['score','3 · Risk score','Is the priority right?'],['cost','4 · Cost estimate','Is the planning estimate reasonable?'],['crew','5 · Crew & schedule','Right crew, right date?'],['signoff','6 · Engineer sign-off','Release the work request with your name on it']];
+const DN={approve:'Approved',edit:'Edited',reject:'Rejected'};
+let LS={},LA=[];try{LS=JSON.parse(localStorage.getItem('grout.steps')||'{}');LA=JSON.parse(localStorage.getItem('grout.audit')||'[]')}catch(e){}
+const lsave=()=>{try{localStorage.setItem('grout.steps',JSON.stringify(LS));localStorage.setItem('grout.audit',JSON.stringify(LA))}catch(e){}};
+const stepsOf=b=>SERVER?(b.steps||{}):{...(b.steps||{}),...(LS[b.id]||{})};
+const fstat=b=>{const c={approve:0,reject:0,pending:0};b.findings.forEach(f=>c[f.decision]=(c[f.decision]||0)+1);return c};
+const doneN=b=>{const st=stepsOf(b);return (fstat(b).pending===0?1:0)+STEPS.filter(([k])=>st[k]).length};
+const signed=b=>stepsOf(b).signoff?.decision==='approve';
+const engScore=b=>{const s=stepsOf(b).score;return s&&s.decision==='edit'&&s.value!==''&&s.value!=null?+s.value:null};
+const touched=b=>Object.keys(stepsOf(b)).length>0||b.findings.some(f=>f.decision!=='pending');
+const rvBadge=b=>signed(b)?'<span class="rvb st ok">Signed off</span>':touched(b)?`<span class="rvb st wait">Review ${doneN(b)}/6</span>`:'';
+const whenTxt=t=>{if(!t)return '';const d=new Date(t);return isNaN(d)?t:d.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})};
+
 const act=B.filter(b=>b.tier==='Immediate'),disc=B.filter(b=>b.flags.some(f=>/report rates/.test(f.text)));
 const X=M.extraction,docs=M.documents;
-$('asof').innerHTML=`Data as of ${esc(fd(M.generated))} · model v${esc(M.model.version)}<br>${X.extracted} of ${X.reports_total} reports read by ${esc(X.models.join(', ')||'Grok')}`;
+$('asof').innerHTML=`Data as of ${esc(fd(M.generated))}`;
 $('headline').textContent=`${act.length} bridges need action now${disc.length?`, and ${disc.length} inspection report${disc.length>1?'s show':' shows'} worse condition than the official rating`:''}`;
 $('subline').textContent=`Grout ranks all ${B.length} bridges with a transparent risk model (safety gates, then likelihood × consequence). Grok reads the inspection reports; every finding carries its quote and page, and only findings an engineer approves change the ranking.`;
 const kpi=()=>{$('kpis').innerHTML=[[act.length,'Act now (safety gate)','hot'],[disc.length,'Reports ≠ official rating'],[X.pending,'Findings awaiting review'],[money(B.reduce((a,b)=>a+b.repair_estimate,0)),'Repair backlog (planning)']]
  .map(([v,l,c])=>`<div class="kpi ${c||''}"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')};kpi();
 
 let sel=null,cl='',lvl=0,tab='overview';
-const vis=()=>{const q=$('q').value.toLowerCase().trim();return B.filter(b=>(!cl||b.cluster===cl)&&BAND[b.band].lv>=lvl&&(!q||[b.town,b.carried,b.crosses,b.bdept,b.bin].join(' ').toLowerCase().includes(q)))};
+const vis=()=>{const q=$('q').value.toLowerCase().trim();return B.filter(b=>(!cl||b.cluster===cl)&&(lvl===-1?(BAND[b.band].lv>=2&&!signed(b)):BAND[b.band].lv>=lvl)&&(!q||[b.town,b.carried,b.crosses,b.bdept,b.bin].join(' ').toLowerCase().includes(q)))};
 function list(){const L=vis();
  $('list').innerHTML=L.map(b=>{const pend=b.findings.filter(f=>f.decision==='pending').length;return `<li class="row${b.id===sel?' sel':''}" role="option" aria-selected="${b.id===sel}" tabindex="0" data-id="${esc(b.id)}">
   <span class="rk" style="background:${bc(b)}">${b.rank}</span>
-  <span class="nm"><b>${esc(nice(name(b)))}<span class="viewing">● Viewing</span></b><small>${esc(b.town)} · ${esc(b.bdept)}${b.tier==='Immediate'?' · <span style="color:var(--red)">safety gate</span>':b.flags.some(f=>f.level==='high')?' · <span style="color:var(--red)">needs attention</span>':''}${pend?` · ${pend} to review`:''}</small></span>
-  <span class="sc"><b class="num">${b.score.toFixed(1)}</b><small>${esc(b.band)}</small><div class="meter" style="width:60px"><i style="width:${b.score}%;background:${bc(b)}"></i></div></span></li>`}).join('')||'<li class="count">No bridges match.</li>';
+  <span class="nm"><b>${esc(nice(name(b)))}<span class="viewing">● Viewing</span></b><small>${esc(b.town)} · ${esc(b.bdept)}${b.tier==='Immediate'?' · <span style="color:var(--red)">safety gate</span>':b.flags.some(f=>f.level==='high')?' · <span style="color:var(--red)">needs attention</span>':''}${pend?` · ${pend} to review`:''}${rvBadge(b)}</small></span>
+  <span class="sc"><b class="num">${b.score.toFixed(1)}</b>${engScore(b)!=null?`<small title="Engineer's priority">eng. ${engScore(b)}</small>`:''}<small>${esc(b.band)}</small><div class="meter" style="width:60px"><i style="width:${b.score}%;background:${bc(b)}"></i></div></span></li>`}).join('')||'<li class="count">No bridges match.</li>';
  $('count').textContent=`${L.length} of ${B.length} bridges · safety-gated bridges first, then by risk score`;}
 $('q').addEventListener('input',list);
 document.querySelectorAll('[data-cl]').forEach(x=>x.onclick=()=>{cl=x.dataset.cl;document.querySelectorAll('[data-cl]').forEach(y=>y.setAttribute('aria-pressed',y===x));list()});
@@ -233,12 +256,12 @@ function locator(b){const s=$('locsvg');if(!s)return;const draw=()=>{const Wd=s.
 function file(b){
  const pend=b.findings.filter(f=>f.decision==='pending').length;
  $('file').innerHTML=`<div class="fx">
- <div class="fhead"><span class="pill">Viewing #${b.rank} of ${B.length} · #${b.rank_district} in ${esc(DIST[b.district]||'District '+b.district)}</span>
+ <div class="fhead"><span class="pill">Viewing #${b.rank} of ${B.length} · #${b.rank_district} in ${esc(DIST[b.district]||'District '+b.district)}</span> <span class="st ${signed(b)?'ok':'wait'}">${signed(b)?'Signed off by '+esc(stepsOf(b).signoff.by):'Auditing '+doneN(b)+'/6'}</span>
   <h2>${esc(nice(name(b)))}</h2>
   <div class="sub">${esc(b.town)}, ${esc(b.county)} County · ${esc(b.bdept)} · BIN ${esc(b.bin)} · built ${b.year_built}${b.year_rebuilt?', rebuilt '+b.year_rebuilt:''} · ${esc(b.status_txt)} · <a href="https://www.google.com/maps?q=${b.lat},${b.lon}" target="_blank" rel="noopener">Google Maps ↗</a></div></div>
- <div class="top2"><div class="score"><b style="color:${bc(b)}">${b.score.toFixed(1)}</b><span>${esc(b.band)}</span><small>${b.tier==='Immediate'?'Safety gate: ranked ahead of all scored bridges':'risk score out of 100 = 100 × likelihood × consequence'}</small></div>
+ <div class="top2"><div class="score"><b style="color:${bc(b)}">${b.score.toFixed(1)}</b><span>${esc(b.band)}</span><small>${b.tier==='Immediate'?'Safety gate: ranked ahead of all scored bridges':'risk score out of 100 = 100 × likelihood × consequence'}${engScore(b)!=null?`<br><b style="color:var(--ink)">Engineer's priority: ${engScore(b)}</b> (${esc(stepsOf(b).score.by)})`:''}</small></div>
   <div class="loc"><svg id="locsvg" role="img" aria-label="Where this bridge is among all 200"></svg></div></div>
- <div class="tabs" role="tablist">${[['overview','Why it ranks here'],['findings',`Findings${pend?' ('+pend+' to review)':''}`],['plan','Cost & crew'],['docs','Documents']].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
+ <div class="tabs" role="tablist">${[['overview','Why it ranks'],['findings',`Findings${pend?' ('+pend+')':''}`],['plan','Cost & crew'],['review',`Auditing ${doneN(b)}/6`],['docs','Documents']].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
  <div class="tp" id="tp"></div></div>`;
  document.querySelectorAll('[data-tab]').forEach(x=>x.onclick=()=>{tab=x.dataset.tab;document.querySelectorAll('[data-tab]').forEach(y=>y.setAttribute('aria-selected',y===x));pane(b);try{history.replaceState(null,'','#'+b.bdept.replace(/-/g,'')+b.bin+(tab!=='overview'?'/'+tab:''))}catch(e){}});
  locator(b);pane(b);}
@@ -292,6 +315,38 @@ function pane(b){const P=$('tp');
   <h3>MassDOT improvement estimate · ${b.nbi_cost?money(b.nbi_cost.total):'not reported'}</h3>${b.nbi_cost?`<div class="box">${b.nbi_cost.work?`<b>${esc(b.nbi_cost.work)}</b> (NBI work code ${esc(b.nbi_cost.work_code)})<br>`:''}Bridge work ${money(b.nbi_cost.bridge)} · roadway work ${money(b.nbi_cost.roadway)} · total incl. engineering ${money(b.nbi_cost.total)}<br><small class="mute">MassDOT's own estimate in the 2025 National Bridge Inventory (Items 75A, 94–97, estimated ${esc(b.nbi_cost.year)}). It prices the full proposed improvement, often a rehabilitation or replacement, so it is usually far larger than the repair estimate above. Shown for context; doesn't affect the risk score.</small></div>`:'<p class="mute">The NBI record has no improvement cost for this bridge.</p>'}
   <h3>Open work orders (${b.open_work_orders.length})</h3>${b.open_work_orders.map(w=>`<div class="cl"><span>${esc(w.type)}<br><small>${esc(w.id)} · ${esc(w.crew)}</small></span><span class="mute">${esc(w.status)}</span></div>`).join('')||'<p class="mute">None open.</p>'}`;
   $('memo').onclick=async()=>{const t=memo(b);try{await navigator.clipboard.writeText(t);$('msg').textContent='Copied. Paste it into an email or the work-order system.'}catch(e){$('msg').innerHTML='<textarea style="width:100%;height:170px;font-size:13px">'+esc(t)+'</textarea>'}};}
+ if(tab==='review'){const st=stepsOf(b),fc=fstat(b),who=localStorage.getItem('grout.reviewer')||'';
+  const fl=b.flags.filter(f=>f.level!=='info');
+  const sum={flags:fl.length?fl.map(f=>'• '+esc(f.text)).join('<br>'):'No flags raised.',
+   score:`Model: <b>${b.score.toFixed(1)}</b> (${esc(b.band)}${b.tier==='Immediate'?', safety gate':''}), rank ${b.rank}. Edit to record your own priority (0–100); it shows beside the model's score and does not change the model's rank.`,
+   cost:`${money(b.repair_estimate)} planning estimate from ${b.cost_lines.length} priced line(s). Edit to record your own figure in dollars.`,
+   crew:b.crew?`${esc(b.crew.crew)}, earliest ${fd(b.crew.start)}${b.crew.note?' — '+esc(b.crew.note):''}. Edit to set another start date.`:'No crew proposed (no findings to schedule).',
+   signoff:'Unlocks when steps 1–5 are reviewed.'};
+  const val={score:'<input class="v" type="number" min="0" max="100" step="0.1" placeholder="Your score" aria-label="Engineer score">',cost:'<input class="v" type="number" min="0" step="1000" placeholder="Estimate $" aria-label="Engineer estimate">',crew:'<input class="v" type="date" aria-label="Start date">'};
+  const blocked=fc.pending>0||['flags','score','cost','crew'].some(k=>!st[k]);
+  const mine=[...(M.audit||[]),...(SERVER?[]:LA)].filter(a=>a.bridge===b.bdept||a.bridge===b.id).sort((x,y)=>String(y.at).localeCompare(String(x.at)));
+  P.innerHTML=`<div class="who"><label for="sname"><b>Reviewing as</b></label><input id="sname" placeholder="Your name (required)" value="${esc(who)}"><span class="mute">${SERVER?'Recorded to the shared audit log (review/steps.jsonl).':'Demo mode: saved in this browser only. Run <code>./serve.sh</code> to record to the shared log.'}</span></div>
+  <p class="mute" style="font-size:13.5px;margin:0">Grout proposes; an engineer decides. Approve, edit (with a corrected value or note) or reject (with a reason). Every action is logged with name and time.</p>
+  <div class="step"><h4><span>1 · Extracted findings</span><span class="st ${fc.pending?'wait':'ok'}">${fc.pending?fc.pending+' pending':'All reviewed'}</span></h4><div class="q">Did Grok read the reports correctly?</div>
+   <div class="s">${b.findings.length?`${fc.approve} approved · ${fc.reject} rejected · ${fc.pending} awaiting review. Each finding is checked against its quote and page in the Findings tab.`:'No extracted findings for this bridge.'}</div>
+   ${b.findings.length?`<div class="sv"><button data-go="findings">Review findings →</button></div>`:''}</div>
+  ${STEPS.map(([k,t,q])=>{const c=st[k],lock=k==='signoff'&&blocked&&!c;return `<div class="step" data-step="${k}"><h4><span>${t}</span><span class="st ${c?(c.decision==='reject'?'no':c.decision==='edit'?'wait':'ok'):''}">${c?DN[c.decision]+(c.value?': '+esc(c.value):'')+' · '+esc(c.by):'Pending'}</span></h4>
+   <div class="q">${q}</div><div class="s">${sum[k]}</div>${c?`<div class="s mute">${c.note?'Note: '+esc(c.note)+' · ':''}${esc(whenTxt(c.at))}</div>`:''}
+   ${lock?`<p class="mute" style="font-size:13px;margin:6px 0 0">Waiting on: ${[fc.pending?fc.pending+' pending finding(s)':'',...['flags','score','cost','crew'].filter(x=>!st[x]).map(x=>STEPS.find(s=>s[0]===x)[1].slice(4))].filter(Boolean).join(', ')}.</p>`:
+    `<div class="sv">${val[k]||''}<input class="n" placeholder="Note for the audit trail" aria-label="Note"><button data-d="approve">✓ Approve</button>${k!=='signoff'?'<button data-d="edit">✎ Edit</button>':''}<button data-d="reject">✕ Reject</button></div>`}
+   <p class="mute msg" style="font-size:13px;margin:4px 0 0"></p></div>`}).join('')}
+  <h3>Audit trail for this bridge (${mine.length})</h3><div class="log">${mine.map(a=>`<div><b>${esc(whenTxt(a.at))}</b> · ${esc(a.by)} · ${esc(a.what)} → ${esc(DN[a.decision]||a.decision)}${a.value?' ('+esc(a.value)+')':''}${a.note?' — '+esc(a.note):''}</div>`).join('')||'<span class="mute">No actions yet.</span>'}</div>`;
+  const nm=$('sname');nm.oninput=()=>{try{localStorage.setItem('grout.reviewer',nm.value.trim())}catch(e){}};
+  P.querySelectorAll('[data-go]').forEach(x=>x.onclick=()=>{tab=x.dataset.go;file(b)});
+  P.querySelectorAll('[data-step]').forEach(el=>el.querySelectorAll('[data-d]').forEach(btn=>btn.onclick=async()=>{
+   const k=el.dataset.step,d=btn.dataset.d,msg=el.querySelector('.msg'),by=nm.value.trim(),note=el.querySelector('.n').value.trim(),value=(el.querySelector('.v')?.value||'').trim();
+   if(!by){msg.textContent='Enter your name above first.';nm.focus();return}
+   if(d==='reject'&&!note){msg.textContent='Say why you are rejecting it.';return}
+   if(d==='edit'&&!note&&!value){msg.textContent='An edit needs a corrected value or a note.';return}
+   if(SERVER){el.querySelectorAll('button').forEach(x=>x.disabled=true);msg.textContent='Saving…';
+    try{await api('/api/step',{id:b.id,step:k,decision:d,by,note,value:d==='edit'?value:''});location.reload()}catch(err){msg.textContent=err.message;el.querySelectorAll('button').forEach(x=>x.disabled=false)}}
+   else{const e={decision:d,by,note,value:d==='edit'?value:'',at:new Date().toISOString()};(LS[b.id]=LS[b.id]||{})[k]=e;
+    LA.push({at:e.at,by,bridge:b.bdept,what:STEPS.find(s=>s[0]===k)[1].slice(4),decision:d,value:e.value,note});lsave();list();file(b);audit()}}));}
  if(tab==='docs'){
   P.innerHTML=`<h3>Documents for this bridge (${b.reports.length})</h3>`+(b.reports.map(r=>`<div class="doc"><span>${link(r.file,0,r.file.split('/').pop())}<br><small>${esc(r.label)}${r.scan?' · scanned':''}${r.date?' · '+fd(r.date):''}</small></span><small class="num">${esc(r.status)}</small></div>`).join('')||'<p class="mute">No inspection documents in the pack for this bridge.</p>')+
   `<p class="mute" style="font-size:13px">Also used for every bridge: NBI 2025 record and history, element data, NOAA storms, bid prices, work orders and crew calendars.</p>`;}
@@ -303,6 +358,7 @@ Why: ${b.reasons.slice(0,4).join('; ')}
 Findings: ${(fs.length?fs:b.findings.slice(0,3)).map(f=>`${f.element||f.component}: ${f.description} (${f.quantity||''}, ${f.severity}/${f.urgency}; ${f.decision==='approve'?'approved by '+f.decided_by:'NOT YET REVIEWED'}; ${f.file.split('/').pop()} p.${f.page})`).join('\n  ')||'none on file'}
 Estimate: ${money(b.repair_estimate)} planning-level (2026 MassDOT bid prices).${b.nbi_cost?` MassDOT NBI improvement estimate: ${money(b.nbi_cost.total)}${b.nbi_cost.work?' ('+b.nbi_cost.work+')':''}.`:''}
 Proposed crew: ${b.crew?b.crew.crew+', earliest '+b.crew.start+(b.crew.note?' — '+b.crew.note:''):'n/a'}
+Auditing: findings ${fstat(b).approve} approved / ${fstat(b).reject} rejected / ${fstat(b).pending} pending; ${STEPS.map(([k,t])=>{const c=stepsOf(b)[k];return t.slice(4)+': '+(c?DN[c.decision]+' by '+c.by+(c.value?' ('+c.value+')':''):'pending')}).join('; ')}
 Hackathon demo — not an official MassDOT work order.`;}
 function hist(b){const s=$('hs');if(!s)return;if(histObs)histObs.disconnect();histObs=new ResizeObserver(()=>{
  const Wd=s.clientWidth,H=s.clientHeight,p={l:22,r:8,t:18,b:20},h=b.history.filter(x=>x.year>=1997);if(!h.length||!Wd){s.innerHTML='';return}
@@ -326,6 +382,14 @@ const groups={};docs.forEach(d=>(groups[d.group]=groups[d.group]||[]).push(d));
 $('library').innerHTML=`<h3>Document library · ${docs.length} files</h3><p class="mute" style="margin:0 0 6px">Every file in the Track 2 data pack and what Grout did with it.</p>`+
  Object.entries(groups).map(([g,a])=>`<details><summary>${esc(g)} (${a.length})</summary><div class="lib">${a.map(d=>`<div><code>${link(d.file,0,d.file.split('/').pop())}</code><span class="mute">${esc(d.status)}</span></div>`).join('')}</div></details>`).join('');
 
+// ---- audit trail (finding decisions + step reviews)
+function audit(){const all=[...(M.audit||[]),...(SERVER?[]:LA)].sort((x,y)=>String(y.at).localeCompare(String(x.at)));
+ $('audit').innerHTML=`<h3>Audit trail · ${all.length} engineer action${all.length===1?'':'s'}</h3><p class="mute" style="margin:0 0 8px">Every approval, edit and rejection of Grout's output, newest first: findings (step 1) and flags, score, cost, crew and sign-off (steps 2–6).${SERVER?'':' Actions taken in demo mode are kept in this browser.'}</p>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><button class="btn g" id="cplog" style="height:38px">Copy as CSV</button></div>
+ <div class="log">${all.slice(0,300).map(a=>`<div><b>${esc(a.bridge)}</b> · ${esc(whenTxt(a.at))} · ${esc(a.by)} · ${esc(a.what)} → ${esc(DN[a.decision]||a.decision)}${a.value?' ('+esc(a.value)+')':''}${a.note?' — '+esc(a.note):''}</div>`).join('')||'<span class="mute">No reviews yet. Open a bridge and use the Auditing tab.</span>'}</div><p id="logmsg" class="mute" style="font-size:13px"></p>`;
+ $('cplog').onclick=async()=>{const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const csv=['time,reviewer,bridge,item,decision,value,note',...all.map(a=>[a.at,a.by,a.bridge,a.what,a.decision,a.value,a.note].map(q).join(','))].join('\n');
+  try{await navigator.clipboard.writeText(csv);$('logmsg').textContent='Copied '+all.length+' rows.'}catch(e){$('logmsg').innerHTML='<textarea style="width:100%;height:140px">'+esc(csv)+'</textarea>'}};}
+
 // ---- ask the data
 function askPanel(){
  $('ask').innerHTML=`<h3>Ask the data</h3><p class="mute" style="margin:4px 0 0">Grok turns your question into one read-only database query, shown in full. The answer comes from the database, not from the AI.</p>
@@ -337,10 +401,10 @@ function askPanel(){
    R.innerHTML=`<p style="margin:6px 0 0">${esc(a.explanation)}</p><pre>${esc(a.sql)}</pre><div class="tw"><table><thead><tr>${a.columns.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${a.rows.map(r=>`<tr>${r.map(v=>`<td>${esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="mute" style="font-size:12.5px">${a.rows.length} row(s)${a.truncated?' (limit reached)':''}. Answer = query result from the database; check the query above.</p>`}
   catch(err){R.innerHTML=`<p class="mute">${esc(err.message)}</p>`}}}
 
-list();askPanel();
+list();askPanel();audit();
 const [hb,ht]=location.hash.slice(1).split('/');if(ht)tab=ht;
 open((B.find(b=>(b.bdept.replace(/-/g,'')+b.bin)===hb)||B[0]).id,false);
-if(location.protocol.startsWith('http'))fetch('/api/health').then(r=>r.ok?r.json():null).then(h=>{if(!h)return;SERVER=true;LLM=!!h.llm;askPanel();if(sel)file(B.find(b=>b.id===sel))}).catch(()=>{});
+if(location.protocol.startsWith('http'))fetch('/api/health').then(r=>r.ok?r.json():null).then(h=>{if(!h)return;SERVER=true;LLM=!!h.llm;askPanel();audit();list();if(sel)file(B.find(b=>b.id===sel))}).catch(()=>{});
 }
 </script>
 </body>

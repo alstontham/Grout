@@ -7,6 +7,9 @@ Endpoints (localhost only):
   POST /api/review  {finding_id, decision: approve|reject, by, note}
                                    -> logs to review/decisions.jsonl, then re-runs checks, the risk model and the
                                       dashboard build, so the ranking updates immediately
+  POST /api/step    {id, step: flags|score|cost|crew|signoff, decision: approve|edit|reject, by, note, value}
+                                   -> logs to review/steps.jsonl (audit trail), rebuilds the dashboard data; does not
+                                      change the model's score or rank
   POST /api/explain {id}           -> Grok plain-English explanation, numbers checked against the model's facts
   POST /api/ask     {question}     -> Grok writes one read-only SQL query; the database answers
 
@@ -34,6 +37,7 @@ import checks  # noqa: E402
 import explain as explain_mod  # noqa: E402
 import review  # noqa: E402
 import run as run_model  # noqa: E402
+import steps as steps_mod  # noqa: E402
 from grok_client import GrokError  # noqa: E402
 
 LOCK = threading.Lock()  # one rebuild at a time
@@ -106,6 +110,28 @@ class Handler(SimpleHTTPRequestHandler):
                     log = rebuild()
                 print(log, file=sys.stderr)
                 return self._json(200, {"ok": True, "decision": entry["decision"], "by": entry["by"], "at": entry["at"]})
+            if self.path == "/api/step":
+                sid = str(data.get("id", ""))
+                if not re.match(r"^[A-Z0-9]{9,15}$", sid):
+                    raise ValueError("Bad bridge id.")
+                step = str(data.get("step", ""))
+                if step == "signoff" and str(data.get("decision", "")) == "approve":
+                    scores = json.loads((ROOT / "output" / "risk_scores.json").read_text())["bridges"]
+                    if not any(x["structure_number"] == sid for x in scores):
+                        raise ValueError("Unknown bridge.")
+                    done = steps_mod.latest_steps().get(sid, {})
+                    missing = [steps_mod.STEP_NAMES[k] for k in ("flags", "score", "cost", "crew") if k not in done]
+                    pend = [r for r in review.load().values() if r.get("structure_number") == sid
+                            and r.get("report_status") == "current" and r.get("decision") == "pending"]
+                    if missing or pend:
+                        raise ValueError("Sign-off needs every step reviewed first: " +
+                                         ", ".join(missing + ([f"{len(pend)} pending finding(s)"] if pend else [])))
+                with LOCK:
+                    entry = steps_mod.record_step(sid, step, str(data.get("decision", "")), str(data.get("by", "")),
+                                                  str(data.get("note", "")), str(data.get("value", "")))
+                    with redirect_stdout(io.StringIO()):
+                        build_dashboard.main()
+                return self._json(200, {"ok": True, **entry})
             if self.path == "/api/explain":
                 sid = str(data.get("id", ""))
                 scores = json.loads((ROOT / "output" / "risk_scores.json").read_text())["bridges"]
