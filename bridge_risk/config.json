@@ -1,0 +1,83 @@
+{
+  "version": "0.3.0",
+  "_about": "All weights for the deterministic bridge risk model. Changing any value is a policy decision: bump 'version' and note why in 'changelog'.",
+  "changelog": [
+    {"version": "0.1.0", "date": "2026-12-05", "note": "Initial weights for the hackathon. Starting points, to be reviewed by a bridge engineer."},
+    {"version": "0.2.0", "date": "2026-12-05", "note": "Added report_findings: engineer-approved findings from inspection reports can raise a component's severity or trigger the Immediate tier. No change to scores until a finding is approved."},
+    {"version": "0.3.0", "date": "2026-12-05", "note": "Immediate-urgency gate now needs Moderate severity or worse; a Minor item marked Immediate is flagged as a likely data-entry error (rule adopted from the Grout pipeline)."}
+  ],
+
+  "as_of_date": "2026-12-05",
+
+  "gates": {
+    "_about": "Any of these puts a bridge in the Immediate tier, ahead of all scored bridges. Not weighed against anything.",
+    "closed_or_shored_codes": ["K", "D", "E"],
+    "critical_rating_at_or_below": 2,
+    "scour_critical_at_or_below": 3
+  },
+
+  "condition": {
+    "_about": "NBI rating (0-9) -> severity (0-1). Non-linear: each step down matters more near failure.",
+    "severity_by_rating": {"9": 0.0, "8": 0.05, "7": 0.1, "6": 0.2, "5": 0.4, "4": 0.7, "3": 0.9, "2": 1.0, "1": 1.0, "0": 1.0},
+    "component_weights": {
+      "deck": 0.8,
+      "superstructure": 1.0,
+      "substructure": 1.0,
+      "channel": 0.9,
+      "culvert": 1.0
+    }
+  },
+
+  "decline": {
+    "_about": "Expected severity increase over the horizon, from rating transitions counted in DERIVED_rating_history.csv.",
+    "horizon_years": 2,
+    "recent_drop_window_years": 4,
+    "_recent_drop_note": "Checked in the data: a recent drop does NOT raise the chance of another drop (ratings rebound or get repaired), so the pooled rate is used and a recent drop is shown as a fact only.",
+    "min_samples": 30,
+    "weight": 1.0
+  },
+
+  "modifiers": {
+    "_about": "Added to likelihood. Each is a separate, visible line in the breakdown.",
+    "scour_monitor": 0.08,
+    "scour_critical": 0.2,
+    "flood_since_inspection": 0.07,
+    "load_posted": 0.08,
+    "open_pending_action": 0.05,
+    "fracture_critical": 0.05,
+    "element_poor_share_weight": 0.2,
+    "element_poor_share_cap": 0.1
+  },
+
+  "report_findings": {
+    "_about": "Findings from inspection reports, used ONLY after an engineer approves them (review/decisions.jsonl). A finding sets a minimum severity for its component; an approved finding marked Immediate puts the bridge in the Immediate tier.",
+    "severity_floor": {"critical": 0.9, "severe": 0.7, "moderate": 0.0, "minor": 0.0, "not_stated": 0.0},
+    "component_weight_other": 0.8,
+    "asap_bonus": 0.05,
+    "immediate_urgency_gate": true,
+    "immediate_gate_severities": ["moderate", "severe", "critical"],
+    "_immediate_note": "A Minor (or unrated) item marked Immediate is treated as a likely data-entry error: flagged for the inspector, not gated."
+  },
+
+  "consequence": {
+    "_about": "Exposure = daily traffic x detour km (extra vehicle-km driven per day if the bridge closes), on a log scale.",
+    "log10_low": 2.0,
+    "log10_high": 6.0,
+    "min_detour_km": 0.5,
+    "no_detour_code_km": 199,
+    "no_detour_equivalent_km": 50,
+    "no_detour_bonus": 0.1,
+    "truck_weight": 0.1,
+    "truck_pct_cap": 25,
+    "nhs_bonus": 0.05,
+    "strahnet_bonus": 0.05,
+    "floor": 0.2
+  },
+
+  "sensitivity": {
+    "trials": 300,
+    "perturbation": 0.2,
+    "seed": 42,
+    "top_n": 10
+  }
+}

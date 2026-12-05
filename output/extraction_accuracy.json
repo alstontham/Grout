@@ -1,0 +1,41 @@
+{
+ "summary": {
+  "text": {
+   "reports": 2,
+   "bridge_id": "100% (2/2)",
+   "date": "100% (2/2)",
+   "ratings": "100% (10/10)",
+   "findings_found (recall)": "100% (10/10)",
+   "extra_findings": 0,
+   "severity_correct": "100% (10/10)",
+   "urgency_correct": "100% (10/10)"
+  },
+  "scan": {
+   "reports": 1,
+   "bridge_id": "100% (1/1)",
+   "date": "100% (1/1)",
+   "ratings": "100% (5/5)",
+   "findings_found (recall)": "100% (6/6)",
+   "extra_findings": 0,
+   "severity_correct": "100% (6/6)",
+   "urgency_correct": "100% (6/6)"
+  }
+ },
+ "per_report": [
+  {
+   "report": "A-13-001_0KB_Ashfield_special_2026-08-07.pdf",
+   "found": "5/5",
+   "missed": []
+  },
+  {
+   "report": "A-13-014_0FN_Ashfield_routine_2023-07-25_SCANNED.pdf",
+   "found": "6/6",
+   "missed": []
+  },
+  {
+   "report": "B-16-017_4X2_Boston_routine_2023-11-21.pdf",
+   "found": "5/5",
+   "missed": []
+  }
+ ]
+}

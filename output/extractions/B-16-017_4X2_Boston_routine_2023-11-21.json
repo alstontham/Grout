@@ -1,0 +1,139 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/B-16-017_4X2_Boston_routine_2023-11-21.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "91393c6f86b9ff51a39160a16006bc1bc04e61552ed84a137c1756794bb0a91d",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:04:36+00:00",
+ "usage": {
+  "prompt_tokens": 3727,
+  "completion_tokens": 616,
+  "total_tokens": 6969,
+  "prompt_tokens_details": {
+   "text_tokens": 3727,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2626,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 251780000
+ },
+ "est_cost_usd": 0.01115,
+ "result": {
+  "bridge": {
+   "bdept": "B-16-017",
+   "bin": "4X2",
+   "structure_number": "B160174X2DOTNBI",
+   "town": "BOSTON",
+   "facility_carried": "US 1 SB/TOLL UPPR"
+  },
+  "inspection": {
+   "date": "2023-11-21",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 5 FAIR"
+   },
+   "channel": {
+    "value": "N",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Diaphragms",
+    "description": "Diaphragm connections with rusted-through bolts",
+    "quantity": "39 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Diaphragm connections with rusted-through bolts 39 EA Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Paint system failed; active corrosion at fascia beams",
+    "quantity": "141 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Paint system failed; active corrosion at fascia beams 141 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "242 SF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Pier cap spalling with exposed rebar 242 SF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Wingwalls",
+    "description": "Wingwall rotation and open joint",
+    "quantity": "494 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Wingwall rotation and open joint 494 LF Moderate Prioritize",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Railing",
+    "description": "Railing posts loose; section collision-damaged",
+    "quantity": "559 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Railing posts loose; section collision-damaged 559 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nROUTINE INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nB-16-017 4X2 BOSTON B160174X2DOTNBI NOV 21, 2023 06\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nUS  1 SB/TOLL UPPR US  1 NB/TOLL PLAZA LOWR 1950 - Steel Girder and floorbeam system\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 37289 9 8 A N\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nK. Byrne D. Ferreira Pioneer Valley Structures LLC (fictional) Sunny 54 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 6 SATISFACTORY\n59 SUPERSTRUCTURE 5 FAIR\n60 SUBSTRUCTURE 5 FAIR\n61 CHANNEL & CHANNEL PROTECTION N NOT APPLICABLE\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Railing Railing posts loose; section collision-damaged 559 LF Minor Schedule\n2 SUPER / Diaphragms Diaphragm connections with rusted-through bolts 39 EA Moderate Prioritize\n3 SUPER / Beams/girders Paint system failed; active corrosion at fascia beams 141 LF Moderate Prioritize\n4 SUB / Piers Pier cap spalling with exposed rebar 242 SF Moderate Prioritize\n5 SUB / Wingwalls Wingwall rotation and open joint 494 LF Moderate Prioritize\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in satisfactory condition.\nRailing: Railing posts loose; section collision-damaged (approximately 559 LF).\nSUPERSTRUCTURE: Overall the superstructure is in fair condition. Diaphragms: Diaphragm connections with rusted-through bolts\n(approximately 39 EA). Beams/girders: Paint system failed; active corrosion at fascia beams (approximately 141 LF).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in fair condition.\nPiers: Pier cap spalling with exposed rebar (approximately 242 SF). Wingwalls: Wingwall rotation and open joint (approximately 494\nLF).\nRECOMMENDATIONS\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of us 1 sb/toll uppr looking south.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Railing: Railing posts loose; section collision-damaged\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Diaphragms: Diaphragm connections with rusted-through bolts\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Beams/girders: Paint system failed; active corrosion at fascia beams",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Piers: Pier cap spalling with exposed rebar\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Wingwalls: Wingwall rotation and open joint",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by K. Byrne for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "config_version": "0.3.0",
+ "sanity": {
+  "mean_score_by_condition": {
+   "F": 25.4,
+   "G": 9.0,
+   "P": 52.0
+  },
+  "poor_in_top_quarter": "24/30",
+  "good_in_top_quarter": "0/49",
+  "posted_in_top_half": "14/20",
+  "immediate_tier": 13
+ },
+ "sufficiency_agreement": {
+  "spearman": 0.62,
+  "n": 178,
+  "sr_year_mode": 2018
+ },
+ "sensitivity": {
+  "rank_correlation_mean": 0.995,
+  "rank_correlation_min": 0.984,
+  "districts": {
+   "01": {
+    "top_n": 10,
+    "overlap_mean": 0.934,
+    "overlap_min": 0.7,
+    "stable_in_90pct": [
+     "N-05-009/0A1 New Ashford",
+     "B-28-004/0KH Buckland",
+     "W-37-005/0AB Williamstown",
+     "B-03-052/0DA Becket",
+     "C-15-003/042 Clarksburg",
+     "P-10-054/021 Pittsfield",
+     "S-10-005/09R Sheffield",
+     "N-05-006/0A3 New Ashford"
+    ],
+    "share_of_trials_in_top": {
+     "N-05-009/0A1 New Ashford": 1.0,
+     "B-28-004/0KH Buckland": 1.0,
+     "W-37-005/0AB Williamstown": 1.0,
+     "B-03-052/0DA Becket": 1.0,
+     "C-15-003/042 Clarksburg": 1.0,
+     "P-10-054/021 Pittsfield": 1.0,
+     "S-10-005/09R Sheffield": 1.0,
+     "N-05-006/0A3 New Ashford": 1.0,
+     "S-26-015/4H2 Stockbridge": 0.63,
+     "S-10-034/09Q Sheffield": 0.71
+    }
+   },
+   "04": {
+    "top_n": 3,
+    "overlap_mean": 1.0,
+    "overlap_min": 1.0,
+    "stable_in_90pct": [
+     "S-17-036/3BK Somerville",
+     "S-17-029/3BN Somerville",
+     "S-17-018/3GD Somerville"
+    ],
+    "share_of_trials_in_top": {
+     "S-17-036/3BK Somerville": 1.0,
+     "S-17-029/3BN Somerville": 1.0,
+     "S-17-018/3GD Somerville": 1.0
+    }
+   },
+   "06": {
+    "top_n": 10,
+    "overlap_mean": 0.869,
+    "overlap_min": 0.7,
+    "stable_in_90pct": [
+     "C-01-031/4DR Cambridge",
+     "B-16-017/4WY Boston",
+     "B-16-032/38A Boston",
+     "B-16-054/4T2 Boston",
+     "B-16-052/4FE Boston",
+     "C-01-008/4DM Cambridge",
+     "B-16-013/4ET Boston"
+    ],
+    "share_of_trials_in_top": {
+     "C-01-031/4DR Cambridge": 1.0,
+     "B-16-017/4WY Boston": 1.0,
+     "B-16-032/38A Boston": 0.98,
+     "B-16-054/4T2 Boston": 1.0,
+     "B-16-052/4FE Boston": 1.0,
+     "C-01-008/4DM Cambridge": 0.96,
+     "B-16-013/4ET Boston": 0.91,
+     "B-16-250/3D1 Boston": 0.86,
+     "B-16-050/4T6 Boston": 0.51,
+     "B-16-049/4T8 Boston": 0.47
+    }
+   }
+  }
+ }
+}

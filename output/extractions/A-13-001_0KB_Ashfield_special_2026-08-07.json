@@ -1,0 +1,144 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_inspection_reports/A-13-001_0KB_Ashfield_special_2026-08-07.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "eb6e10370e4381b4d5e5c35fd6423a9a3e6d0bcf38d4343d46e6d558ecfb7955",
+ "is_scan": false,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:05:46+00:00",
+ "usage": {
+  "prompt_tokens": 3800,
+  "completion_tokens": 733,
+  "total_tokens": 10514,
+  "prompt_tokens_details": {
+   "text_tokens": 3800,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5981,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 461560000
+ },
+ "est_cost_usd": 0.012,
+ "result": {
+  "bridge": {
+   "bdept": "A-13-001",
+   "bin": "0KB",
+   "structure_number": "A130010KBDOTNBI",
+   "town": "ASHFIELD",
+   "facility_carried": "ST112 ASHFIELD MT"
+  },
+  "inspection": {
+   "date": "2026-08-07",
+   "type": "post_flood"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "6",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 6 SATISFACTORY"
+   },
+   "substructure": {
+    "value": "4",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 4 POOR"
+   },
+   "channel": {
+    "value": "3",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 3 SERIOUS"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "channel",
+    "element": "Scour",
+    "description": "Following the July 29, 2026 flood, undermining up to 2 ft deep beneath the west abutment footing; riprap displaced downstream.",
+    "quantity": "18 LF",
+    "severity": "critical",
+    "urgency": "immediate",
+    "quote": "Following the July 29, 2026 flood, undermining up to 2 ft deep beneath the west abutment footing; riprap displaced downstream.",
+    "page": 2
+   },
+   {
+    "component": "deck",
+    "element": "Deck",
+    "description": "Spalls with exposed rebar in wheel paths",
+    "quantity": "183 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "1 DECK / Deck Spalls with exposed rebar in wheel paths 183 SF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "18 EA",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "2 SUPER / Beams/girders Section loss on bottom flanges near bearings 18 EA Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Abutments",
+    "description": "Spalled bridge seat; bearing area reduced",
+    "quantity": "143 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "3 SUB / Abutments Spalled bridge seat; bearing area reduced 143 SF Minor Schedule",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "quantity": "365 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "4 CHANNEL / Channel Bank erosion near abutment 365 LF Minor Schedule",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Immediate: address scour - Following the July 29, 2026 flood, undermining up to 2 ft deep beneath the west abutment footing; riprap displaced downs",
+    "urgency": "immediate",
+    "page": 2
+   },
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Synthetic/simulated hackathon report. P.2 scour recommendation truncated at 'riprap displaced downs'. Scour Critical/Immediate is deficiency #5 on p.1; description quote is the continuous p.2 sentence. Channel NBI 3 and substructure NBI 4, while bank erosion and abutment spall rows are listed Minor."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 1\nMASSACHUSETTS DEPARTMENT OF TRANSPORTATION - STRUCTURES INSPECTION FIELD REPORT (SIMULATED\nFORMAT)\nSPECIAL (POST-FLOOD) INSPECTION\nBR. DEPT. NO. B.I.N. CITY/TOWN 8 - STRUCTURE NO. INSPECTION DATE 2 - DIST\nA-13-001 0KB ASHFIELD A130010KBDOTNBI AUG 07, 2026 01\n07 - FACILITY CARRIED 06 - FEATURES INTERSECTED 27 - YR BUILT 106 - YR REBUILT43 - STRUCTURE TYPE\nST112 ASHFIELD MT WATER CLESSON BROOK 1900 1952 Concrete Tee beam\n22 - OWNER 29 - ADT 109 - % TRUCKS 19 - DETOUR (km) 41 - STATUS 113 - SCOUR CRIT.\nState Highway Agency 3376 6 10 A 8\nTEAM LEADER INSPECTOR CONSULTANT / UNIT WEATHER TEMP (air)\nK. Byrne J. Okafor, P.E. Northgate Bridge Engineers (fictional) Clear 73 F\nCONDITION RATINGS (NBI 0-9)\nITEM COMPONENT RATING CONDITION\n58 DECK 6 SATISFACTORY\n59 SUPERSTRUCTURE 6 SATISFACTORY\n60 SUBSTRUCTURE 4 POOR\n61 CHANNEL & CHANNEL PROTECTION 3 SERIOUS\n62 CULVERT N NOT APPLICABLE\nDEFICIENCY SUMMARY\n# COMPONENT / ELEMENT DESCRIPTION QTY SEVERITY URGENCY\n1 DECK / Deck Spalls with exposed rebar in wheel paths 183 SF Minor Schedule\n2 SUPER / Beams/girders Section loss on bottom flanges near bearings 18 EA Minor Schedule\n3 SUB / Abutments Spalled bridge seat; bearing area reduced 143 SF Minor Schedule\n4 CHANNEL / Channel Bank erosion near abutment 365 LF Minor Schedule\n5 CHANNEL / Scour Following the July 29, 2026 flood, undermining up to 2 ft deep beneath\nthe west abutment footing; riprap displaced downstream.\n18 LF Critical Immediate\nSeverity: Minor / Moderate / Severe / Critical. Urgency: Immediate (I) - act now, notify District Bridge Engineer; ASAP (A) - within weeks; Prioritize (P) - next\nmaintenance cycle; Schedule (S) - routine maintenance.",
+  "2": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 2\nREMARKS\nDECK: The deck is a reinforced concrete deck with a bituminous wearing surface. Overall the deck is in satisfactory condition. Deck:\nSpalls with exposed rebar in wheel paths (approximately 183 SF).\nSUPERSTRUCTURE: Overall the superstructure is in satisfactory condition. Beams/girders: Section loss on bottom flanges near\nbearings (approximately 18 EA).\nSUBSTRUCTURE: The abutments are reinforced concrete with wingwalls at each corner. Overall the substructure is in poor\ncondition. Abutments: Spalled bridge seat; bearing area reduced (approximately 143 SF).\nCHANNEL: Overall the channel is in serious condition. Channel: Bank erosion near abutment (approximately 365 LF). Scour:\nFollowing the July 29, 2026 flood, undermining up to 2 ft deep beneath the west abutment footing; riprap displaced downstream.\n(approximately 18 LF).\nRECOMMENDATIONS\n\u007f Immediate: address scour - Following the July 29, 2026 flood, undermining up to 2 ft deep beneath the west abutment footing;\nriprap displaced downs\n\u007f Continue inspections at the current frequency of 24 months.",
+  "3": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 3\nPHOTO LOG\n[Photo 1 - image not included in hackathon dataset]\nPhoto 1: General view of st112 ashfield mt looking north.\n[Photo 2 - image not included in hackathon dataset]\nPhoto 2: Elevation view from the upstream side.\n[Photo 3 - image not included in hackathon dataset]\nPhoto 3: Deck: Spalls with exposed rebar in wheel paths\n[Photo 4 - image not included in hackathon dataset]\nPhoto 4: Beams/girders: Section loss on bottom flanges near bearings\n[Photo 5 - image not included in hackathon dataset]\nPhoto 5: Abutments: Spalled bridge seat; bearing area reduced",
+  "4": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 4\n[Photo 6 - image not included in hackathon dataset]\nPhoto 6: Channel: Bank erosion near abutment\n[Photo 7 - image not included in hackathon dataset]\nPhoto 7: Scour: Following the July 29, 2026 flood, undermining up to 2 ft deep beneath the west abutment footing; riprap displ",
+  "5": "SYNTHETIC - NOT A REAL INSPECTION\nSIMULATED report for the Agents for Owners hackathon (Dec 5, 2026). Bridge identity and NBI ratings are real; findings and narrative are synthetic. PAGE 5\nSKETCHES\nSketch 1: Bridge orientation and span layout (not included). Sketch 2: Location of deficiencies (not included).\nReport prepared by K. Byrne for the District Bridge Inspection Engineer. Reviewed: ________ Date: ________"
+ }
+}

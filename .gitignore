@@ -1,0 +1,11 @@
+# Data pack (76 MB, incl. PDFs): copy from the Grokathon repo, see README
+data/
+# Python
+.venv/
+__pycache__/
+*.pyc
+# Offline test fixtures and per-call logs
+output/mock_extractions/
+output/llm_log.jsonl
+.DS_Store
+.claude/

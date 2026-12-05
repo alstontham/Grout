@@ -1,0 +1,13 @@
+{
+ "A130010KBDOTNBI": {
+  "text": "The bridge ranks 27th in the district with a 19.2 risk score mainly because of 3,376 vehicles/day and a 10 km detour that would create 33,760 extra vehicle-km/day if closed. The superstructure (the beams that carry the deck) is rated 6, as are the deck, substructure, and channel. Five flood events have occurred in Franklin County since the last inspection.",
+  "source": "llm",
+  "rejected_text": null,
+  "unsupported_numbers": [],
+  "label": "AI-generated summary: verify before use",
+  "model": "grok-4.3",
+  "prompt_version": "explain-v1",
+  "generated_at": "2026-12-05T18:30:27+00:00",
+  "facts": "{\"bridge\": \"A-13-001 (BIN 0KB), Ashfield\", \"carries\": \"ST112 ASHFIELD MT\", \"condition_ratings_0_to_9\": {\"channel\": 6, \"deck\": 6, \"substructure\": 6, \"superstructure\": 6}, \"consequence_0_to_1\": 0.66, \"crosses\": \"WATER CLESSON BROOK\", \"daily_traffic\": 3376, \"data_flags\": [], \"detour_km\": 10.0, \"district\": \"District 1 (Western MA)\", \"immediate_reasons\": [], \"likelihood_0_to_1\": 0.29, \"rank_in_district\": 27, \"reasons_ranked_by_weight\": [\"3,376 vehicles/day, 10 km detour (33,760 extra vehicle-km/day if closed)\", \"Superstructure rated 6 (satisfactory)\", \"5 flood event(s) in Franklin County since last inspection (latest Jul 2026)\"], \"risk_score_out_of_100\": 19.2, \"tier\": \"Ranked\", \"truck_percent\": 6.0}"
+ }
+}

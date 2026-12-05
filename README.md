@@ -2,64 +2,62 @@
 
 **Team Grout** · Grok Bot Hackathon: Massachusetts Infrastructure · Track 2: Bridges · Dec 5, 2026
 
-MassDOT has more bridges needing repair than money, and a backlog of inspection reports that nobody has time to read. Grout reads them. It joins every report finding to the official NBI ratings, 30 years of rating history, NOAA floods, 2026 MassDOT bid prices, open work orders and crew calendars. The output is one ranked list that says **which bridge first, why, what it costs, and who can fix it when**. Every number links back to the file and page it came from.
+MassDOT has more bridges needing repair than money, and a backlog of inspection reports nobody has time to read. Grout ranks all 200 bridges with a transparent, deterministic risk model, uses Grok to read the inspection reports, and lets an engineer approve or reject every finding before it can change the ranking. The output is one ranked list that says **which bridge first, why, what it costs, and who can fix it when**. Every number links back to the file and page it came from.
 
-## What it found in the hackathon data
+## How it ranks (deterministic, no AI in the score)
 
-- **5 bridges need action now.** Example: A-13-001 (Route 112 over Clesson Brook, Ashfield). The post-flood special inspection on Aug 7, 2026 found the west abutment footing undermined up to 2 ft deep. The NBI file still rates the bridge 6, "satisfactory".
-- **7 reports disagree with the official ratings.** Example: B-16-061 (I-90 WB over Parsons St, 66,000 vehicles/day) has 100% bottom-flange section loss on fascia beam 1, but superstructure is still rated 5. B-16-081's report says a load posting is required, yet NBI shows the bridge open with no posting.
-- **Possible data-entry errors get flagged, not scored.** Example: graffiti marked "Immediate" urgency on B-16-586. Grout doesn't let it raise the score. It asks someone to confirm with the inspector.
-- **51 water crossings have flooded since their last inspection.** Grout recommends a post-flood scour check for each.
-- **Planning-level repair backlog: $22.4M** for the 60 bridges with reports. It's built line by line from report quantities × 2026 MassDOT pay items.
-- **Winter rules are respected.** Deck and joint work can't be scheduled Dec 1 – Mar 31, so it goes to April. Structural and immediate work goes to the district's on-call contractor.
+1. **Safety gates go first.** Closed, shored or temporary bridges (NBI item 41), any component rated 2 or lower, critical scour with a flood since the last inspection, and *approved* report findings marked Immediate (Moderate severity or worse). Nothing outranks a gate.
+2. **Everything else: score = 100 × Likelihood × Consequence.**
+   - *Likelihood*: worst component condition, plus the chance it drops a rating level in the next 2 years (learned from 30 years of NBI rating history), plus scour, floods since inspection, load posting, fracture-critical members, element condition states, and approved report findings.
+   - *Consequence*: traffic × detour length (log scale), truck share, National Highway System and STRAHNET routes.
+3. **Validated**: Good/Fair/Poor bridges score in the right order; Spearman 0.62 against the FHWA sufficiency rating; moving every weight ±20% in 300 random trials keeps the whole-list rank correlation ≥ 0.98.
 
-## Every document in the data pack is imported (129 files)
+All weights live in [bridge_risk/config.json](bridge_risk/config.json) (versioned, with a changelog and a fingerprint shown in the UI). Details: [bridge_risk/README.md](bridge_risk/README.md).
 
-| Group | Files | What Grout does |
+## Where Grok is used (and checked)
+
+| Task | Model | Guardrail |
 |---|---|---|
-| Simulated inspection reports | 61 + 29 prior | Parses deficiency tables, ratings, recommendations page by page; compares cycles for growth |
-| Real town inspection reports | 9 | Reads ratings and the inspector's item-by-item remarks (7 of them match bridges in the 200) |
-| Scanned reports | 10 | OCR (tesseract) every page and checks the text against the digital copy: 36/36 findings recognised |
-| Bid tabulations, handbook, coding guide, Small Bridge Program, schedule templates, town assessment | 10 | Prices, severity/urgency codes, eligibility flags, replacement timeline (~44 months to construction NTP) |
-| Data tables (NBI, history, elements, storms, work orders, crews, projects, unit costs, statewide stretch files) | 10 | Joined on structure number; statewide files kept for a scale test |
+| Read inspection reports (text and scanned PDFs) into findings | grok-4.7 | Strict JSON schema; every quote verified against the PDF text and page; bridge resolved by BR. DEPT. NO. + BIN; superseded and duplicate reports marked |
+| Plain-English explanation of a bridge's rank | grok-4.3 | Every number in the text must appear in the model's facts, or it falls back to a template |
+| "Ask the data" questions | grok-4.3 | Grok writes one SQL query; a read-only SQLite connection with an authorizer runs it; the query is shown |
 
-The dashboard's footer lists every file and what was done with it.
-
-## Risk score (0–100, fully explained in the UI)
-
-| Component | Points | Source |
-|---|---|---|
-| Condition: lowest rating on record (newer report beats 2025 NBI) | 30 | NBI items 58–62, inspection reports |
-| Report findings: worst severity × urgency | 25 | Parsed deficiency tables |
-| Deterioration: rating drop per decade since 2015 | 15 | NBI history 1992–2025 |
-| Consequence: traffic, trucks, detour length | 15 | NBI items 29, 109, 19 |
-| Hydraulic: scour code + floods since last inspection | 10 | NBI item 113, NOAA Storm Events |
-| Status: posted, shored, temporary, closed | 5 | NBI item 41 |
-
-**Safety overrides.** Any Immediate finding of Moderate severity or worse sets a floor of 90. Any Critical finding sets a floor of 80. An inspector's urgency call is never outranked by arithmetic.
+**Human sign-off**: findings start as *pending* and don't affect the score. An engineer approves or rejects each one (name required; rejecting, or approving a flagged item, needs a note). Decisions are appended to `review/decisions.jsonl`, and the ranking is rebuilt immediately. All Grok calls are logged with model, prompt version and token cost. Details: [llm/README.md](llm/README.md).
 
 ## Run it
 
 ```bash
-# needs python3, pandas, numpy, poppler-utils (pdftotext), tesseract (for the scanned reports)
-git clone https://github.com/Enlaye/Grokathon.git
-./run.sh ../Grokathon/data/bridges     # writes web/data.js and build/bridges_ranked.csv
-open web/index.html                    # no server needed
+scripts/get_data.sh      # fetch the hackathon data pack into data/bridges (not committed)
+./run.sh                 # checks -> risk model -> validation -> web/data.js (no API calls)
+./serve.sh               # http://127.0.0.1:8000 with review, explain and ask
+```
+
+`web/index.html` also opens directly from disk as a read-only dashboard.
+
+Grok features need an xAI key in the `XAI_API_KEY` environment variable of the terminal that runs `./serve.sh` (see [llm/README.md](llm/README.md); never paste the key into code or chat). To read more reports with Grok:
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install pypdf pillow
+.venv/bin/python llm/extract.py --all     # ~109 reports, about $2; cached by file hash
+./run.sh
 ```
 
 ## Layout
 
 ```
-pipeline/parse_reports.py   PDF → findings (page-level, with source file + page)
-pipeline/parse_public_and_scans.py  real town reports, OCR of scans, reference documents
-pipeline/build.py           joins, scoring, flags, costs, crew scheduling → web/data.js
-web/index.html              dashboard (ranked list + bridge file + methodology)
-build/bridges_ranked.csv    flat export of the ranking
+bridge_risk/            deterministic risk model, config, validation
+llm/                    Grok client, prompts, extraction, checks, review, explain, ask
+pipeline/build_dashboard.py   joins model + findings + costs + crews -> web/data.js
+pipeline/server.py      local server (127.0.0.1 only): /api/review, /api/explain, /api/ask
+web/index.html          dashboard (ranked list, bridge file, findings review, methodology)
+output/                 ranked_bridges.csv, risk_scores.json, findings.csv, validation.json, Grok extractions
+legacy/grout_pipeline/  the earlier regex parser and 100-point score, kept for reference
 ```
 
 ## Limits (said out loud)
 
-- Costs are planning-level. Where no 2026 bid item matches, the rate is an assumption, and the UI labels it.
-- Real town reports have no severity column, so Grout treats remarks that mention section loss, undermining or severe loss as Severe/ASAP and flags them for review.
+- Only reports Grok has read show findings; the header says how many (currently 3 of 109).
+- Costs are planning-level (2026 MassDOT bid items × 1.30 markup) and don't affect the score.
 - "Past due" inspections are judged against the data on file. MassDOT may have inspected since.
+- The server is a single-user local demo: no login, bound to localhost.
 - Hackathon exercise on public and simulated data. Not an official MassDOT inspection or work order.

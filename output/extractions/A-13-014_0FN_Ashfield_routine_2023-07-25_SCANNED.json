@@ -1,0 +1,149 @@
+{
+ "source_file": "data/bridges/docs/SIMULATED_scanned/A-13-014_0FN_Ashfield_routine_2023-07-25_SCANNED.pdf",
+ "source_label": "SIMULATED",
+ "source_sha256": "b118eaa2476e61ca24e90758178e40b6f25d1e222528fe07c9e13031ffa5f575",
+ "is_scan": true,
+ "prompt_version": "extract-v1",
+ "model": "grok-4.7",
+ "temperature": 0,
+ "extracted_at": "2026-12-05T18:07:48+00:00",
+ "usage": {
+  "prompt_tokens": 8450,
+  "completion_tokens": 626,
+  "total_tokens": 19118,
+  "prompt_tokens_details": {
+   "text_tokens": 2740,
+   "audio_tokens": 0,
+   "image_tokens": 5710,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10042,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 791800000
+ },
+ "est_cost_usd": 0.02066,
+ "result": {
+  "bridge": {
+   "bdept": "A-13-014",
+   "bin": "0FN",
+   "structure_number": "A130140FNMUNNBI",
+   "town": "ASHFIELD",
+   "facility_carried": "HWY APPLE VALLEY"
+  },
+  "inspection": {
+   "date": "2023-07-25",
+   "type": "routine"
+  },
+  "ratings": {
+   "deck": {
+    "value": "6",
+    "page": 1,
+    "quote": "58 DECK 6 SATISFACTORY"
+   },
+   "superstructure": {
+    "value": "5",
+    "page": 1,
+    "quote": "59 SUPERSTRUCTURE 5 FAIR"
+   },
+   "substructure": {
+    "value": "7",
+    "page": 1,
+    "quote": "60 SUBSTRUCTURE 7 GOOD"
+   },
+   "channel": {
+    "value": "5",
+    "page": 1,
+    "quote": "61 CHANNEL & CHANNEL PROTECTION 5 FAIR"
+   },
+   "culvert": {
+    "value": "N",
+    "page": 1,
+    "quote": "62 CULVERT N NOT APPLICABLE"
+   }
+  },
+  "findings": [
+   {
+    "component": "superstructure",
+    "element": "Bearings",
+    "description": "Bearings frozen and tipped; masonry plate corroded",
+    "quantity": "19 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Bearings frozen and tipped; masonry plate corroded",
+    "page": 1
+   },
+   {
+    "component": "superstructure",
+    "element": "Beams/girders",
+    "description": "Section loss on bottom flanges near bearings",
+    "quantity": "31 EA",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Section loss on bottom flanges near bearings",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Scour",
+    "description": "Undermining at abutment footing",
+    "quantity": "279 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Undermining at abutment footing",
+    "page": 1
+   },
+   {
+    "component": "channel",
+    "element": "Channel",
+    "description": "Bank erosion near abutment",
+    "quantity": "294 LF",
+    "severity": "moderate",
+    "urgency": "prioritize",
+    "quote": "Bank erosion near abutment",
+    "page": 1
+   },
+   {
+    "component": "deck",
+    "element": "Joints",
+    "description": "Joint seal torn; debris-filled; leaking onto bearings",
+    "quantity": "554 LF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Joint seal torn; debris-filled; leaking onto bearings",
+    "page": 1
+   },
+   {
+    "component": "substructure",
+    "element": "Piers",
+    "description": "Pier cap spalling with exposed rebar",
+    "quantity": "217 SF",
+    "severity": "minor",
+    "urgency": "schedule",
+    "quote": "Pier cap spalling with exposed rebar",
+    "page": 1
+   }
+  ],
+  "recommendations": [
+   {
+    "text": "Continue inspections at the current frequency of 24 months.",
+    "urgency": "not_stated",
+    "page": 2
+   }
+  ],
+  "document_is_synthetic": true,
+  "notes": "Labeled SIMULATED FORMAT. Footer states findings and narrative are synthetic; bridge identity and NBI ratings are real. Photos and sketches not included. Consultant/unit marked fictional."
+ },
+ "raw_if_unparsed": null,
+ "pages_text": {
+  "1": "",
+  "2": "",
+  "3": "",
+  "4": "",
+  "5": ""
+ }
+}

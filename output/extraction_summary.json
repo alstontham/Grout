@@ -1,0 +1,45 @@
+{
+ "reports": 3,
+ "unparsed": 0,
+ "findings": 16,
+ "quote_checks": {
+  "verified": 10,
+  "scan_check_visually": 6
+ },
+ "rating_mismatches": 2,
+ "mismatch_kinds": {
+  "report newer and WORSE: NBI record may be out of date": 2
+ },
+ "pending_review": 16,
+ "decided": 0,
+ "est_llm_cost_usd": 0.044,
+ "reports_detail": [
+  {
+   "report": "A-13-001_0KB_Ashfield_special_2026-08-07.pdf",
+   "bridge": "A130010KBDOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Synthetic/simulated hackathon report. P.2 scour recommendation truncated at 'riprap displaced downs'. Scour Critical/Immediate is deficiency #5 on p.1; description quote is the continuous p.2 sentence. Channel NBI 3 and substructure NBI 4, while bank erosion and abutment spall rows are listed Minor."
+  },
+  {
+   "report": "A-13-014_0FN_Ashfield_routine_2023-07-25_SCANNED.pdf",
+   "bridge": "A130140FNMUNNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 6,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Labeled SIMULATED FORMAT. Footer states findings and narrative are synthetic; bridge identity and NBI ratings are real. Photos and sketches not included. Consultant/unit marked fictional."
+  },
+  {
+   "report": "B-16-017_4X2_Boston_routine_2023-11-21.pdf",
+   "bridge": "B160174X2DOTNBI",
+   "matched_by": "report content (BR. DEPT. NO. + BIN)",
+   "findings": 5,
+   "flags": [],
+   "synthetic": true,
+   "notes": "Header states SYNTHETIC/SIMULATED; identity and NBI ratings described as real, findings and narrative as synthetic. Photos and sketches not included."
+  }
+ ]
+}

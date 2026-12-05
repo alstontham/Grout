@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
-# Usage: ./run.sh <path-to-Grokathon/data/bridges>
+# Rebuild everything the dashboard shows. No API calls: uses cached Grok extractions.
+# Usage: ./run.sh            (data pack in data/bridges; get it with scripts/get_data.sh)
 set -euo pipefail
-DATA="${1:-../Grokathon/data/bridges}"
 cd "$(dirname "$0")"
-mkdir -p build web
-python3 pipeline/parse_reports.py "$DATA" build/reports.json
-python3 pipeline/parse_public_and_scans.py "$DATA" .
-python3 pipeline/build.py "$DATA" .
-echo "Open web/index.html"
+[ -f data/bridges/DERIVED_bridges.csv ] || { echo "No data pack. Run: scripts/get_data.sh"; exit 1; }
+python3 llm/checks.py            # verify Grok findings, apply review decisions
+python3 bridge_risk/run.py       # risk model: gates, likelihood x consequence, approved findings
+python3 bridge_risk/validate.py  # sanity checks + sensitivity test
+python3 pipeline/build_dashboard.py
+echo "Open web/index.html (read-only), or run ./serve.sh to review findings and ask questions."

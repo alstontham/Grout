@@ -1,0 +1,3 @@
+structure_number,bdept,bin,report,report_date,nbi_inspection,component,report_rating,nbi_rating,kind,page,quote_check,source_label
+A130010KBDOTNBI,A-13-001,0KB,A-13-001_0KB_Ashfield_special_2026-08-07.pdf,2026-08-07,2024-09-01,substructure,4,6,report newer and WORSE: NBI record may be out of date,1,verified,SIMULATED
+A130010KBDOTNBI,A-13-001,0KB,A-13-001_0KB_Ashfield_special_2026-08-07.pdf,2026-08-07,2024-09-01,channel,3,6,report newer and WORSE: NBI record may be out of date,1,verified,SIMULATED
