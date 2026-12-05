@@ -38,6 +38,11 @@ BANDS = [  # label, minimum score (Immediate tier is always "Act now", whatever 
     ("High", 50), ("Watch", 30), ("Routine", 0)]
 
 # Planning-level cost rules from the Grout pipeline: (regex on description, $/unit, basis). None = derived below.
+# NBI Item 75A: type of work proposed (FHWA Recording and Coding Guide)
+WORK_75A = {"31": "Replace bridge (load capacity or geometry)", "32": "Replace bridge (road relocation)",
+            "33": "Widen bridge", "34": "Widen and rehabilitate or replace deck", "35": "Rehabilitate bridge (deterioration or strength)",
+            "36": "Rehabilitate deck (incidental widening)", "37": "Replace deck", "38": "Other structural work"}
+
 COST_RULES = [
     (r"undermining|scour", None, "156.1 Crushed stone for bridge foundations @ ${p156}/TON x 2 TON/LF + assumed $300/LF placement"),
     (r"invert rusted through|voids", 2500, "Assumed $2,500/LF emergency invert repair + void fill"),
@@ -285,6 +290,12 @@ def main() -> None:
                                        "status": f["decision"]})
                     break
         repair = round(sum(c["amount"] for c in cost_lines) * MARKUP)
+        # MassDOT's own improvement estimate from the NBI (Items 94-97, reported in $1,000s): every bridge, no report needed
+        k = lambda col: round(number(row.get(col)) or 0) * 1000
+        nbi_cost = ({"total": k("TOTAL_IMP_COST_096"), "bridge": k("BRIDGE_IMP_COST_094"), "roadway": k("ROADWAY_IMP_COST_095"),
+                     "year": row.get("YEAR_OF_IMP_097") or "", "work_code": row.get("WORK_PROPOSED_075A") or "",
+                     "work": WORK_75A.get(row.get("WORK_PROPOSED_075A") or "", "")}
+                    if k("TOTAL_IMP_COST_096") else None)
         crew_out = None
         if active or m["tier"] == "Immediate":
             prefix = "D6" if m["cluster"] == "Greater Boston" else "D1"
@@ -332,7 +343,7 @@ def main() -> None:
             "overdue_days": max(overdue, 0),
             "recent_floods": sorted(floods.get(county, []), key=lambda x: x["date"], reverse=True)[:5],
             "open_work_orders": work.get(sid, []), "emergency_wo_2y": emergencies.get(sid, 0),
-            "repair_estimate": repair, "cost_lines": cost_lines, "crew": crew_out,
+            "repair_estimate": repair, "cost_lines": cost_lines, "nbi_cost": nbi_cost, "crew": crew_out,
         })
     out.sort(key=lambda x: x["rank"])
 
@@ -363,7 +374,9 @@ def main() -> None:
                        "rejected": status_counts.get("reject", 0), "accuracy": accuracy,
                        "cost_usd": round(sum(e["cost"] for e in extracted.values()), 3),
                        "models": sorted({e["model"] for e in extracted.values() if e["model"]})},
-        "markup": MARKUP, "n": len(out), "documents": catalog,
+        "markup": MARKUP, "n": len(out),
+        "nbi_cost_total": sum((b["nbi_cost"] or {}).get("total", 0) for b in out),
+        "nbi_cost_n": sum(1 for b in out if b["nbi_cost"]), "documents": catalog,
     }
     WEB.mkdir(exist_ok=True)
     (WEB / "data.js").write_text("window.GROUT=" + json.dumps({"meta": meta, "bridges": out}, separators=(",", ":"), default=str) + ";")
