@@ -89,6 +89,31 @@ def latlon(lat, lon):
     return round(d, 5), round(-o, 5)
 
 
+def catalog(src, reports, docs, used):
+    """Every document in the data pack, with how Grout used it."""
+    cat = []
+    for r in reports:
+        cat.append({"file": r["file"], "group": "Inspection reports (simulated)" if r["cycle"] == "latest" else "Prior-cycle reports (simulated)",
+                    "status": f"Parsed: {len(r['deficiencies'])} findings, ratings, recommendations", "bridge": r["bdept"]})
+    for r in docs["public_reports"]:
+        st = (f"Parsed: ratings + {len(r['notes'])} inspector remarks" if r["notes"] else "Read: no item remarks found")
+        if r["file"] not in used:
+            st += " · bridge not among the 200"
+        cat.append({"file": r["file"], "group": "Real town inspection reports", "status": st, "bridge": r.get("bdept")})
+    for r in docs["scanned"]:
+        cat.append({"file": r["file"], "group": "Scanned reports (OCR)", "bridge": r["bdept"],
+                    "status": f"OCR'd {r['pages']} pages: {r['matched']}/{r['digital_rows']} findings recognised vs digital copy"})
+    for r in docs["reference"]:
+        cat.append({"file": r["file"], "group": "Rules, prices and templates", "status": r["use"], "bridge": None})
+    for f in sorted(src.glob("*.csv")):
+        if f.name != "SOURCES.csv":
+            cat.append({"file": f.name, "group": "Data tables", "status": "Loaded and joined on structure number", "bridge": None})
+    for f in sorted((src / "stretch").glob("*")):
+        cat.append({"file": f"stretch/{f.name}", "group": "Data tables", "bridge": None,
+                    "status": "Statewide scale test (5,311 bridges): not used in the 200-bridge demo"})
+    return cat
+
+
 def main():
     src, repo = Path(sys.argv[1]), Path(sys.argv[2])
     b = pd.read_csv(src / "DERIVED_bridges.csv", dtype=str)
@@ -101,6 +126,18 @@ def main():
     wo = pd.read_csv(src / "SIMULATED_work_orders.csv")
     crews = pd.read_csv(src / "SIMULATED_crews_calendar.csv")
     reports = json.loads((repo / "build" / "reports.json").read_text())
+    docs = json.loads((repo / "build" / "documents.json").read_text())
+    projects = pd.read_csv(src / "DERIVED_projects.csv")
+    tmpl = [d for d in docs["reference"] if d["kind"] == "template"]
+    ntp_months = max((d.get("to_construction_ntp_months") or 0) for d in tmpl) if tmpl else None
+    pub_by = {}
+    for r in docs["public_reports"]:
+        if r.get("bdept"):
+            pub_by.setdefault(r["bdept"], []).append(r)
+    scan_by = {}
+    for r in docs["scanned"]:
+        scan_by.setdefault(r["bdept"], []).append(r)
+    used_docs = set()
 
     p156 = units.loc[units.item_no.astype(str).str.startswith("156.1"), "low_bid_unit"].iloc[0]
     rules = [(re.compile(rx, re.I), rate if rate is not None else 2 * p156 + 300,
@@ -190,6 +227,10 @@ def main():
                                   f"{pd_['qty']:.0f}→{d['qty']:.0f} {d['unit']} since {prior[-1]['date'][:4]}",
                                   "file": latest_routine["file"], "page": d["page"]})
         last_insp = mmyy(row.DATE_OF_INSPECT_090)
+        for r in pub_by.get(bdept, []):
+            if r.get("date"):
+                pdt = date.fromisoformat(r["date"])
+                last_insp = max(last_insp, pdt) if last_insp else pdt
         if reps:
             rd = date.fromisoformat(reps[-1]["date"])
             last_insp = max(last_insp, rd) if last_insp else rd
@@ -217,6 +258,33 @@ def main():
         if any("posting required" in f["description"].lower() for f in findings) and status == "A":
             flags.append({"level": "high", "text": "Report says load posting required, but NBI shows bridge open without posting"})
 
+        # -- real town reports (PUBLIC) and OCR'd scans
+        public = pub_by.get(bdept, [])
+        notes = []
+        for r in public:
+            used_docs.add(r["file"])
+            rr = [nbi_int(v) for v in r["ratings"].values() if nbi_int(v) is not None]
+            if rr and r.get("date") and min(rr) < lowest:
+                lowest, rated_by = min(rr), f"Town report {r['date']}"
+            for n in r["notes"]:
+                notes.append({**n, "file": r["file"], "date": r.get("date")})
+            serious = [n for n in r["notes"] if n["item"][:2] in ("59", "60", "61") and re.search(r"undermin|section loss|severe|90% loss|perforat|exposed footing|footing (is )?exposed|scoured out", n["text"], re.I)]
+            if serious:
+                n0 = serious[0]
+                flags.append({"level": "high", "text": f"Real town inspection ({r.get('date') or 'n.d.'}), item {n0['item']}: {n0['text'][:140]}",
+                              "file": r["file"], "page": n0["page"]})
+        scans = scan_by.get(bdept, [])
+        for r in scans:
+            used_docs.add(r["file"])
+        projs = projects[projects.description.str.contains(bdept, regex=False, na=False)]
+        for pr in projs.itertuples():
+            flags.append({"level": "info", "text": f"Existing MassDOT project {pr.project_id} ({pr.project_status}): {pr.description[:90]}"})
+        span = float(row.MAX_SPAN_LEN_MT_048 or 0)
+        small_bridge = row.OWNER_022 in ("02", "03", "04") and 3.05 <= span <= 6.1
+        if small_bridge and (row.BRIDGE_CONDITION == "P" or status in ("P", "R")):
+            flags.append({"level": "info", "text": f"Town-owned {span:.1f} m span: candidate for the Municipal Small Bridge Program "
+                          "(up to $100K design + $500K construction)", "file": "rules/DERIVED_small_bridge_program.md"})
+
         # -- work orders
         w = wo[wo.STRUCTURE_NUMBER_008 == sn]
         open_wo = w[w.STATUS.isin(["Open", "Scheduled", "Deferred - winter"])]
@@ -228,6 +296,8 @@ def main():
         if findings:
             c_find = max(SEV_PTS[f["severity"]] * 0.6 + URG_PTS[f["urgency"] if f["severity"] != "Minor" else "Schedule"] * 0.4
                          for f in findings)
+        if public and any(f["level"] == "high" and "Real town" in f["text"] for f in flags):
+            c_find = max(c_find, 0.7 * 0.6 + 0.8 * 0.4)  # treated as Severe / ASAP
         c_trend = float(np.clip(drop10 / 2.5, 0, 1))
         c_cons = float(np.clip(math.log10(max(adt, 1)) / 5, 0, 1) * 0.6 + min(trucks, 15) / 15 * 0.15 + min(detour, 30) / 30 * 0.25)
         sc = nbi_int(scour)
@@ -307,7 +377,10 @@ def main():
             "score": score, "override": override, "rated_by": rated_by, "points": pts, "components": {k: round(v, 3) for k, v in comps.items()},
             "findings": findings, "reports": [{"file": r["file"], "date": r["date"], "type": r["type"], "cycle": r["cycle"],
                                                "n": len(r["deficiencies"])} for r in reps],
-            "flags": flags, "recent_floods": [{"date": f"{x.begin:%Y-%m-%d}", "type": x.EVENT_TYPE, "zone": x.CZ_NAME.title()}
+            "flags": flags, "town_notes": notes,
+            "public_reports": [{"file": r["file"], "date": r.get("date"), "ratings": r["ratings"], "pages": r["pages"]} for r in public],
+            "scans": [{"file": r["file"], "digital": r["digital_copy"], "matched": r["matched"], "of": r["digital_rows"]} for r in scans],
+            "replacement_months": ntp_months if (lowest <= 4) else None, "recent_floods": [{"date": f"{x.begin:%Y-%m-%d}", "type": x.EVENT_TYPE, "zone": x.CZ_NAME.title()}
                                               for x in cf.sort_values("begin", ascending=False).head(5).itertuples()],
             "open_work_orders": [{"id": x.WORK_ORDER_ID, "type": x.WORK_TYPE, "status": x.STATUS, "opened": x.DATE_OPENED,
                                   "crew": x.CREW} for x in open_wo.itertuples()],
@@ -321,7 +394,7 @@ def main():
     meta = {"generated": TODAY.isoformat(), "weights": WEIGHTS, "markup": MARKUP,
             "n": len(out), "n_reports": len(reports),
             "n_findings": sum(len(x["findings"]) for x in out),
-            "public_reports": sorted(p.name for p in (src / "docs" / "PUBLIC_inspection_reports").glob("*.pdf"))}
+            "documents": catalog(src, reports, docs, used_docs)}
     web = repo / "web"
     web.mkdir(exist_ok=True)
     (web / "data.js").write_text("window.GROUT=" + json.dumps({"meta": meta, "bridges": out}, separators=(",", ":")) + ";")

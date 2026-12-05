@@ -13,6 +13,18 @@ MassDOT has more bridges needing repair than money, and a backlog of inspection 
 - **Planning-level repair backlog: $22.4M** for the 60 bridges with reports. It's built line by line from report quantities × 2026 MassDOT pay items.
 - **Winter rules are respected.** Deck and joint work can't be scheduled Dec 1 – Mar 31, so it goes to April. Structural and immediate work goes to the district's on-call contractor.
 
+## Every document in the data pack is imported (129 files)
+
+| Group | Files | What Grout does |
+|---|---|---|
+| Simulated inspection reports | 61 + 29 prior | Parses deficiency tables, ratings, recommendations page by page; compares cycles for growth |
+| Real town inspection reports | 9 | Reads ratings and the inspector's item-by-item remarks (7 of them match bridges in the 200) |
+| Scanned reports | 10 | OCR (tesseract) every page and checks the text against the digital copy: 36/36 findings recognised |
+| Bid tabulations, handbook, coding guide, Small Bridge Program, schedule templates, town assessment | 10 | Prices, severity/urgency codes, eligibility flags, replacement timeline (~44 months to construction NTP) |
+| Data tables (NBI, history, elements, storms, work orders, crews, projects, unit costs, statewide stretch files) | 10 | Joined on structure number; statewide files kept for a scale test |
+
+The dashboard's footer lists every file and what was done with it.
+
 ## Risk score (0–100, fully explained in the UI)
 
 | Component | Points | Source |
@@ -29,7 +41,7 @@ MassDOT has more bridges needing repair than money, and a backlog of inspection 
 ## Run it
 
 ```bash
-# needs python3, pandas, numpy, poppler-utils (pdftotext)
+# needs python3, pandas, numpy, poppler-utils (pdftotext), tesseract (for the scanned reports)
 git clone https://github.com/Enlaye/Grokathon.git
 ./run.sh ../Grokathon/data/bridges     # writes web/data.js and build/bridges_ranked.csv
 open web/index.html                    # no server needed
@@ -39,6 +51,7 @@ open web/index.html                    # no server needed
 
 ```
 pipeline/parse_reports.py   PDF → findings (page-level, with source file + page)
+pipeline/parse_public_and_scans.py  real town reports, OCR of scans, reference documents
 pipeline/build.py           joins, scoring, flags, costs, crew scheduling → web/data.js
 web/index.html              dashboard (ranked list + bridge file + methodology)
 build/bridges_ranked.csv    flat export of the ranking
@@ -47,6 +60,6 @@ build/bridges_ranked.csv    flat export of the ranking
 ## Limits (said out loud)
 
 - Costs are planning-level. Where no 2026 bid item matches, the rate is an assumption, and the UI labels it.
-- The 9 real town reports (Ashfield, Plymouth, Pittsfield) are scanned forms. They're listed but not parsed yet. Next step: OCR them (tesseract works on the 10 `SIMULATED_scanned` test files).
+- Real town reports have no severity column, so Grout treats remarks that mention section loss, undermining or severe loss as Severe/ASAP and flags them for review.
 - "Past due" inspections are judged against the data on file. MassDOT may have inspected since.
 - Hackathon exercise on public and simulated data. Not an official MassDOT inspection or work order.

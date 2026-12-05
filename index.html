@@ -5,102 +5,145 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Grout bridge triage</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: an engineer's work queue — calm, exact, every number traceable to a file.
-   IDEA: the district bridge engineer's triage board: ranked list left, the bridge file open right.
-   PICTURE: the ranked list with stacked score bars showing WHY each bridge ranks where it does.
-   COLOUR and TYPE: Grout navy + teal (team brand), red only for act-now; Inter Tight / Inter.
-   LAYOUT: navy header band with the finding; KPIs; list + sticky detail; stacks under 1000px. */
-:root{color-scheme:light dark;--bg:light-dark(#f4f6f8,#0d1620);--card:light-dark(#fff,#142231);--ink:light-dark(#0f1b28,#e6edf3);--mute:light-dark(#5b6878,#93a3b5);--line:light-dark(#dfe5ec,#243546);--navy:#0b2236;--teal:#13877a;--red:#c8202f;--orange:#e07a1f;--amber:#d9a400;--ok:#4f8f6a}
+/* VOICE: calm engineer's work queue; few words, every number traceable.
+   IDEA: a triage board: the queue on the left, the open bridge file on the right.
+   PICTURE: the selected bridge, pinned on a locator map and named large in the file.
+   COLOUR and TYPE: Grout navy + teal from the team logo, red only for act-now; Inter Tight / Inter.
+   LAYOUT: navy bar, one-line finding + 4 figures, queue + sticky file, document library at the foot. */
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f7,#0b141d);--card:light-dark(#fff,#111d29);--ink:light-dark(#0e1a26,#e7eef4);--mute:light-dark(#5f6d7c,#93a3b4);--line:light-dark(#e2e7ec,#223243);--soft:light-dark(#eef7f5,#132b2c);--bar:light-dark(#0b2236,#2cc3ad);--navy:#0b2236;--teal:#1aa595;--teal2:#2cc3ad;--red:#d23a3a;--orange:#e8862f;--amber:#d4a514;--green:#4f9a72}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;margin:0;line-height:1.1;text-wrap:balance}
-a{color:var(--teal)}button,select,input{font:inherit;color:inherit}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px}
-.mute{color:var(--mute)}.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:var(--teal)}button,input{font:inherit;color:inherit}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}.mute{color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 
 <style>
-header{background:var(--navy);color:#e9f2f7;padding:22px max(4vw,16px) 26px}
-.brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
-.brand b{font:700 22px "Inter Tight",sans-serif;letter-spacing:.5px}.brand span{color:#9fb8c9;font-size:13px}
-header h1{font-size:clamp(26px,3.4vw,40px);max-width:900px}
-header p{color:#b9cad6;margin:8px 0 0;max-width:820px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:20px}
-.kpi{background:#12324c;border-radius:8px;padding:12px 14px}.kpi b{display:block;font:700 26px "Inter Tight",sans-serif;color:#fff}
-.kpi span{font-size:13px;color:#a9bfce}.kpi.red b{color:#ff8c8c}
+.top{background:var(--navy);color:#e8f1f6;padding:18px max(3vw,16px) 22px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1560px;margin:auto}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff}
+.logo b{display:block;font:800 34px/1 "Inter Tight",sans-serif;letter-spacing:1px}.logo small{display:block;font-size:14px;color:#cfe0ea;margin-top:3px}
+.asof{font-size:13px;color:#a8bdcc;text-align:right}
+.hero{max-width:1560px;margin:22px auto 0;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(24px,2.8vw,36px);font-weight:700}
+.hero p{margin:8px 0 0;color:#b4c7d4;max-width:680px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#1c3a52;border-radius:10px;overflow:hidden}
+.kpi{background:#102c43;padding:12px 14px}.kpi b{display:block;font:700 26px/1.1 "Inter Tight",sans-serif;color:#fff}.kpi span{font-size:12.5px;color:#a9bfce;line-height:1.3;display:block;margin-top:2px}
+.kpi.hot b{color:#ff9b9b}
+@media(max-width:520px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<header>
-  <div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#2cc3ad" stroke-width="2.5"/><path d="M5 26h30M9 26c4-9 18-9 22 0M13 26v-8m14 8v-8M20 15v11" stroke="#e9f2f7" stroke-width="2" fill="none"/></svg><b>GROUT</b><span>Bridge inspection triage agent · MassDOT Districts 1 &amp; 6</span></div>
-  <h1 id="headline">Ranking 200 Massachusetts bridges…</h1>
-  <p id="subline">Built from the 2025 National Bridge Inventory, rating history since 1992, 90 inspection reports, NOAA storms, MassDOT 2026 bid prices, work orders and crew calendars.</p>
-  <div class="kpis" id="kpis"></div>
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="#" aria-label="Grout home">
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="29.5" fill="#0b2236" stroke="#2cc3ad" stroke-width="3"/>
+        <g stroke="#fff" fill="none" stroke-linecap="round">
+          <path d="M8 36h48" stroke-width="2.4"/>
+          <path d="M19 15v21M45 15v21" stroke-width="2.6"/>
+          <path d="M9 30C14 24 17 18 19 15C23 26 29 31 32 31C35 31 41 26 45 15C47 18 50 24 55 30" stroke-width="1.6"/>
+          <path d="M23 22v14M27 27v9M32 31v5M37 27v9M41 22v14M13 27v9M51 27v9" stroke-width="1"/>
+        </g>
+        <path d="M12 43c4-3 7-3 10 0s7 3 10 0 7-3 10 0 7 3 10 0" stroke="#2cc3ad" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        <path d="M17 49c3-2.4 6-2.4 8.5 0s6 2.4 8.5 0 6-2.4 8.5 0" stroke="#2cc3ad" stroke-width="1.8" fill="none" stroke-linecap="round" opacity=".75"/>
+      </svg>
+      <span><b>GROUT</b><small>Bridge Inspection Triage Tool</small></span>
+    </a>
+    <div class="asof" id="asof">MassDOT Districts 1 &amp; 6</div>
+  </div>
+  <div class="hero">
+    <div><h1 id="headline">Ranking 200 Massachusetts bridges…</h1><p id="subline"></p></div>
+    <div class="kpis" id="kpis"></div>
+  </div>
 </header>
 
 <style>
-main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;padding:16px max(2vw,12px) 40px;max-width:1600px;margin:auto}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:18px;padding:18px max(2vw,12px) 32px;max-width:1600px;margin:auto}
 @media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}}
-.controls{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-bottom:1px solid var(--line);align-items:center}
-.controls input[type=search],.controls select{height:40px;border:1px solid var(--line);border-radius:7px;background:var(--bg);padding:0 10px;font-size:15px}
-.controls input[type=search]{flex:1 1 200px}.controls input[type=checkbox]{width:20px;height:20px;accent-color:var(--teal)}.controls label{display:flex;gap:6px;align-items:center;font-size:14px}
-.legend{display:flex;flex-wrap:wrap;gap:10px;padding:8px 12px;font-size:12.5px;color:var(--mute);border-bottom:1px solid var(--line)}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
-table{border-collapse:collapse;width:100%}th{font-size:12.5px;color:var(--mute);font-weight:500;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
-td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-tbody tr{cursor:pointer}tbody tr:hover{background:light-dark(#eef5f4,#18303b)}tbody tr.sel{background:light-dark(#dff1ee,#1b3a40);box-shadow:inset 3px 0 var(--teal)}
-.rk{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;color:#fff;font-weight:600;font-size:13px}
-.loc b{display:block;font-weight:600}.loc small{color:var(--mute)}
-.bar{display:flex;height:9px;border-radius:5px;overflow:hidden;background:var(--line);width:120px;margin-top:5px}
-.flag1{font-size:12.5px;color:var(--mute);max-width:260px}
-.pager{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 12px;font-size:14px}
-.pager button{height:36px;padding:0 14px;border:1px solid var(--line);border-radius:7px;background:var(--card);cursor:pointer}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute)}.stack td:empty{display:none}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-bottom:1px solid var(--line)}
+.tools input[type=search]{flex:1 1 220px;height:42px;border:1px solid var(--line);border-radius:9px;background:var(--bg);padding:0 12px;font-size:16px}
+.seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.seg button{height:42px;padding:0 12px;border:0;background:transparent;cursor:pointer;font-size:14px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.list{list-style:none;margin:0;padding:6px;max-height:calc(100vh - 150px);overflow:auto}
+@media(max-width:1000px){.list{max-height:70vh}}
+.row{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 12px;border-radius:10px;cursor:pointer;border:2px solid transparent;transition:background .15s,border-color .15s}
+.row:hover{background:var(--bg)}.row:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
+.row.sel{background:var(--soft);border-color:var(--teal)}
+.rk{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;color:#fff;font:600 13px Inter}
+.nm b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nm small{color:var(--mute);font-size:12.5px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc{text-align:right}.sc b{font:700 18px "Inter Tight",sans-serif}.sc small{display:block;font-size:12px;color:var(--mute)}
+.meter{height:4px;border-radius:2px;background:var(--line);margin-top:6px;overflow:hidden;margin-left:auto}.meter i{display:block;height:100%}
+.viewing{display:none;font-size:11.5px;font-weight:600;color:var(--teal);margin-left:6px}.row.sel .viewing{display:inline}
+.count{padding:10px 14px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
 </style>
 <main>
-<section class="card" aria-label="Ranked bridges">
-  <div class="controls">
-    <input id="q" type="search" placeholder="Search town, road, BR. DEPT. NO., river…" aria-label="Search">
-    <select id="cl" aria-label="Cluster"><option value="">All regions</option><option>Greater Boston</option><option>Western MA</option></select>
-    <select id="tier" aria-label="Tier"><option value="0">All scores</option><option value="80">Act now (80+)</option><option value="60">High (60+)</option><option value="40">Watch (40+)</option></select>
-    <label><input type="checkbox" id="fl"> Flags only</label>
+<section class="panel" aria-label="Bridge queue">
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search town, road, river or BR. DEPT. NO." aria-label="Search bridges">
+    <div class="seg" role="group" aria-label="Region"><button data-cl="" aria-pressed="true">All</button><button data-cl="Greater Boston" aria-pressed="false">Boston</button><button data-cl="Western MA" aria-pressed="false">Western MA</button></div>
+    <div class="seg" role="group" aria-label="Priority"><button data-t="0" aria-pressed="true">All</button><button data-t="60" aria-pressed="false">60+</button><button data-t="80" aria-pressed="false">Act now</button></div>
   </div>
-  <div class="legend" id="legend"></div>
-  <table class="stack"><thead><tr><th>#</th><th>Bridge</th><th>Condition</th><th>Risk</th><th>Top flag</th><th style="text-align:right">Repair est.</th></tr></thead><tbody id="rows"></tbody></table>
-  <div class="pager"><span id="count" class="mute"></span><span><button id="prev">Previous</button> <button id="next">Next</button></span></div>
+  <ul class="list" id="list" role="listbox" aria-label="Ranked bridges"></ul>
+  <div class="count" id="count"></div>
 </section>
 
 <style>
-#detail{align-self:start;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
-@media(max-width:1000px){#detail{position:static;max-height:none}}
-.dh{padding:18px 18px 10px;border-bottom:1px solid var(--line)}.dh h2{font-size:24px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tag{font-size:12.5px;padding:3px 8px;border-radius:20px;background:var(--bg);border:1px solid var(--line)}
-.sec{padding:14px 18px;border-bottom:1px solid var(--line)}.sec h3{font-size:15px;margin-bottom:10px}
-.big{display:flex;align-items:baseline;gap:10px}.big b{font:700 52px/1 "Inter Tight",sans-serif}
-.brk{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.5em;gap:6px 10px;align-items:center;font-size:13.5px;margin-top:12px}
-.brk .t{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.brk .t i{display:block;height:100%}
-.fl{display:grid;grid-template-columns:12px minmax(0,1fr);gap:8px;margin:7px 0;font-size:14px}.fl i{width:10px;height:10px;border-radius:50%;margin-top:6px}
-.fig{position:relative;height:200px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px 14px;font-size:13.5px}.kv span{display:block;color:var(--mute);font-size:12.5px}
-.mini td,.mini th{padding:6px 6px;font-size:13px}
-.crew{background:light-dark(#e8f5f2,#123331);border-radius:8px;padding:12px;font-size:14px}
-.btn{display:inline-flex;align-items:center;height:42px;padding:0 16px;border-radius:8px;border:0;background:var(--teal);color:#fff;font-weight:600;cursor:pointer}
-.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
-details summary{cursor:pointer;font-weight:600;font-size:14px}
+#file{align-self:start;position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto}
+@media(max-width:1000px){#file{position:static;max-height:none}}
+.fhead{padding:18px 20px 14px;border-bottom:1px solid var(--line);background:linear-gradient(var(--soft),var(--card));border-radius:14px 14px 0 0}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:20px;background:var(--teal);color:#fff}
+.fhead h2{font-size:clamp(22px,2.2vw,28px);margin:10px 0 4px}
+.fhead .sub{color:var(--mute);font-size:13.5px}
+.fx{animation:fx .35s ease}@keyframes fx{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.top2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;padding:16px 20px;border-bottom:1px solid var(--line);align-items:center}
+@media(max-width:560px){.top2{grid-template-columns:minmax(0,1fr)}}
+.score b{font:800 64px/1 "Inter Tight",sans-serif}.score span{display:block;font-weight:600;margin-top:4px}.score small{color:var(--mute)}
+.loc{position:relative;height:150px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}.loc svg{position:absolute;inset:0;width:100%;height:100%}
+.pulse{animation:pl 1.6s ease-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pl{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.4)}}
+.tabs{display:flex;gap:4px;padding:8px 14px 0;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{height:42px;padding:0 12px;border:0;background:none;cursor:pointer;color:var(--mute);font-weight:500;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--teal)}
+.tp{padding:16px 20px}
+.tp h3{font-size:15px;margin:18px 0 10px}.tp h3:first-child{margin-top:0}
+.why{display:grid;grid-template-columns:9em minmax(0,1fr) 3.6em;gap:7px 10px;align-items:center;font-size:13.5px}
+.why .t{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.why .t i{display:block;height:100%;background:var(--bar)}
+.note{display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;margin:9px 0;font-size:14px}.note i{width:9px;height:9px;border-radius:50%;margin-top:6px}
+.note a{font-size:12.5px;white-space:nowrap}
+.fig{position:relative;height:170px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.rt{display:flex;flex-wrap:wrap;gap:8px}.rt div{flex:1 1 90px;background:var(--bg);border-radius:8px;padding:8px 10px;font-size:12.5px;color:var(--mute)}.rt b{display:block;font-size:18px;color:var(--ink)}
+.fd{border-top:1px solid var(--line);padding:10px 0;font-size:14px}
+.fd small{color:var(--mute);display:block;margin-top:2px}.sev{font-size:12px;font-weight:600;padding:1px 7px;border-radius:10px;margin-right:6px;color:#fff}
+.box{background:var(--soft);border-radius:10px;padding:14px;font-size:14px}
+.btn{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:9px;border:0;background:var(--teal);color:#fff;font-weight:600;cursor:pointer}
+.btn.g{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:13.5px;border-top:1px solid var(--line);padding:8px 0}.cl small{color:var(--mute)}
+.doc{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:14px}.doc small{color:var(--mute)}
 </style>
-<aside class="card" id="detail" aria-live="polite"><div class="sec mute">Select a bridge to open its file.</div></aside>
+<aside class="panel" id="file" aria-live="polite"></aside>
 </main>
 
-<style>.foot{max-width:1600px;margin:0 auto;padding:0 max(2vw,12px) 40px;font-size:13.5px;color:var(--mute)}.foot .card{padding:16px 18px}</style>
+<style>
+.foot{max-width:1600px;margin:0 auto;padding:0 max(2vw,12px) 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:900px){.foot{grid-template-columns:minmax(0,1fr)}}
+.foot .panel{padding:18px 20px;font-size:14px}.foot h3{font-size:17px;margin-bottom:10px}
+details{border-top:1px solid var(--line);padding:8px 0}details summary{cursor:pointer;font-weight:600;padding:4px 0}
+.lib{font-size:13px}.lib div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:10px;padding:5px 0;border-top:1px dashed var(--line)}
+.lib code{overflow-wrap:anywhere;font-size:12px}
+.disc{max-width:1600px;margin:0 auto;padding:0 max(2vw,12px) 40px;font-size:13px;color:var(--mute)}
+</style>
 <section class="foot">
-  <div class="card" id="method"></div>
-  <p>Hackathon exercise using public and simulated data (Grok Bot Hackathon, Dec 5, 2026). Not an official MassDOT inspection or work order. Simulated reports, work orders and crew calendars are synthetic stand-ins; NBI ratings, storms and bid prices are real public data.</p>
+  <div class="panel" id="method"></div>
+  <div class="panel" id="library"></div>
 </section>
+<p class="disc">Hackathon exercise on public and simulated data (Grok Bot Hackathon, Dec 5, 2026). Not an official MassDOT inspection or work order. NBI ratings, NOAA storms, bid prices and the nine town reports are real public data; other reports, work orders and crew calendars are synthetic stand-ins.</p>
 
 <script src="data.js"></script>
 <script>
@@ -108,118 +151,135 @@ details summary{cursor:pointer;font-weight:600;font-size:14px}
 const D=window.GROUT,B=D.bridges,W=D.meta.weights;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-const COL={condition:'#0e4a73',findings:'#c8202f',trend:'#e07a1f',consequence:'#13877a',hydraulic:'#3a86c8',status:'#8a8f98'};
-const LBL={condition:'Condition',findings:'Report findings',trend:'Deterioration',consequence:'Traffic & detour',hydraulic:'Scour & floods',status:'Posting / status'};
-const tierC=s=>s>=80?'#c8202f':s>=60?'#e07a1f':s>=40?'#d9a400':'#4f8f6a';
-const tierT=s=>s>=80?'Act now':s>=60?'High':s>=40?'Watch':'Routine';
+const LBL={condition:'Condition',findings:'Report findings',trend:'Getting worse',consequence:'Traffic & detour',hydraulic:'Scour & floods',status:'Posting / status'};
+const tc=s=>s>=80?'var(--red)':s>=60?'var(--orange)':s>=40?'var(--amber)':'var(--green)';
+const tt=s=>s>=80?'Act now':s>=60?'High':s>=40?'Watch':'Routine';
 const money=v=>v>=1e6?'$'+(v/1e6).toFixed(1)+'M':v>=1e3?'$'+Math.round(v/1e3)+'K':v?'$'+v:'—';
 const RAT={9:'Excellent',8:'Very good',7:'Good',6:'Satisfactory',5:'Fair',4:'Poor',3:'Serious',2:'Critical',1:'Imminent failure',0:'Failed'};
 const SRC='https://github.com/Enlaye/Grokathon/blob/main/data/bridges/';
-const fmtD=s=>s?new Date(s+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'—';
+const fd=s=>s?new Date(s+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'—';
+const name=b=>`${b.carried} over ${b.crosses.replace(/^(WATER|HWY|RR|COMB|TR)\s+/,'')}`;
+const nice=s=>s.toLowerCase().replace(/\b(\w)/g,c=>c.toUpperCase()).replace(/\b(Us|St|Hwy|Rr|Mbta|Csx|Nb|Sb|Eb|Wb|I)\b/g,m=>m.toUpperCase());
+const link=(f,p,t)=>f?`<a href="${SRC+esc(f)}" target="_blank" rel="noopener">${esc(t||f.split('/').pop().replace(/\.(pdf|md)$/,''))}${p?', p. '+p:''} ↗</a>`:'';
 
-/* header */
-const act=B.filter(b=>b.score>=80),hi=B.filter(b=>b.score>=60&&b.score<80);
-const disc=B.filter(b=>b.flags.some(f=>/out of date|disagree|posting required/.test(f.text)));
-const backlog=B.reduce((a,b)=>a+b.repair_estimate,0);
-$('headline').textContent=`${act.length} bridges need action now; ${disc.length} inspection reports disagree with the official ratings`;
-$('subline').textContent=`Grout read ${D.meta.n_reports} inspection reports (${D.meta.n_findings} findings on file for current cycles), joined them to NBI ratings since 1992, NOAA floods, 2026 MassDOT bid prices and crew calendars, and ranked all ${D.meta.n} bridges. Data as of ${fmtD(D.meta.generated)}.`;
-const kp=[[act.length,'Act now (score 80+)','red'],[hi.length,'High (60–79)'],[disc.length,'Report ≠ NBI rating'],
- [B.filter(b=>b.flags.some(f=>/flood/.test(f.text))).length,'Flooded since last inspection'],[money(backlog),'Repair backlog (60 bridges w/ reports)'],
- [B.filter(b=>b.overdue_days>365).length,'Inspections >1 yr past due']];
-$('kpis').innerHTML=kp.map(([v,l,c])=>`<div class="kpi ${c||''}"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
-$('legend').innerHTML='Score built from: '+Object.keys(W).map(k=>`<span><i style="background:${COL[k]}"></i>${LBL[k]} ${W[k]}</span>`).join('');
+const act=B.filter(b=>b.score>=80),disc=B.filter(b=>b.flags.some(f=>/out of date|disagree|posting required/.test(f.text)));
+const docs=D.meta.documents;
+$('asof').innerHTML=`Data as of ${esc(fd(D.meta.generated))}<br>${docs.length} documents imported`;
+$('headline').textContent=`${act.length} bridges need action now, and ${disc.length} inspection reports contradict the official ratings`;
+$('subline').textContent=`Grout read every report in the data pack, including real town inspections and OCR of scanned copies, and ranked all ${B.length} bridges by risk. Click any bridge to open its file.`;
+$('kpis').innerHTML=[[act.length,'Act now','hot'],[disc.length,'Reports ≠ official rating'],[B.filter(b=>b.flags.some(f=>/flood/.test(f.text))).length,'Flooded since last inspection'],[money(B.reduce((a,b)=>a+b.repair_estimate,0)),'Repair backlog on file']]
+ .map(([v,l,c])=>`<div class="kpi ${c||''}"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
 
-/* list */
-let page=0,sel=null;const PER=25;
-function filtered(){const q=$('q').value.toLowerCase().trim(),cl=$('cl').value,t=+$('tier').value,f=$('fl').checked;
- return B.filter(b=>(!cl||b.cluster===cl)&&b.score>=t&&(!f||b.flags.some(x=>x.level!=='info'))&&
-  (!q||[b.town,b.carried,b.crosses,b.bdept,b.bin,b.id].join(' ').toLowerCase().includes(q)));}
-function bar(b){return `<div class="bar" title="${esc(Object.entries(b.points).map(([k,v])=>LBL[k]+' '+v).join(', '))}">`+
- Object.keys(W).map(k=>`<i style="width:${b.points[k]}%;background:${COL[k]}"></i>`).join('')+'</div>';}
-function renderList(){const L=filtered();page=Math.min(page,Math.max(0,Math.ceil(L.length/PER)-1));
- const P=L.slice(page*PER,page*PER+PER);
- $('rows').innerHTML=P.map(b=>{const f=b.flags.find(x=>x.level==='high')||b.flags.find(x=>x.level==='med');const ft=f?f.text.split(' — ')[0]:'';
-  return `<tr data-id="${esc(b.id)}" class="${b.id===sel?'sel':''}" tabindex="0">
-  <td><span class="rk" style="background:${tierC(b.score)}">${b.rank}</span></td>
-  <td class="loc"><b>${esc(b.carried)} over ${esc(b.crosses.replace(/^(WATER|HWY|RR|COMB|TR)\s+/,''))}</b><small>${esc(b.bdept)} · ${esc(b.town)} · ADT ${b.adt.toLocaleString()}</small></td>
-  <td><b>${b.lowest}</b> <span class="mute">${esc(RAT[b.lowest]||'')}</span>${b.rated_by!=='NBI 2025'?'<br><small style="color:var(--red)">from newer report</small>':''}</td>
-  <td><b class="num">${b.score}</b> <small class="mute">${tierT(b.score)}</small>${bar(b)}</td>
-  <td class="flag1">${esc(ft)}</td>
-  <td class="num" style="text-align:right">${money(b.repair_estimate)}</td></tr>`}).join('')||'<tr><td colspan="6" class="mute">No bridges match these filters.</td></tr>';
- $('count').textContent=`Showing ${L.length?page*PER+1:0}–${page*PER+P.length} of ${L.length} bridges`;
- $('prev').disabled=page===0;$('next').disabled=(page+1)*PER>=L.length;}
-['q','cl','tier','fl'].forEach(id=>$(id).addEventListener('input',()=>{page=0;renderList()}));
-$('prev').onclick=()=>{page--;renderList()};$('next').onclick=()=>{page++;renderList()};
-$('rows').addEventListener('click',e=>{const r=e.target.closest('tr[data-id]');if(r)open(r.dataset.id)});
-$('rows').addEventListener('keydown',e=>{if(e.key==='Enter'){const r=e.target.closest('tr[data-id]');if(r)open(r.dataset.id)}});
+let sel=null,cl='',tier=0,tab='overview';
+const vis=()=>{const q=$('q').value.toLowerCase().trim();return B.filter(b=>(!cl||b.cluster===cl)&&b.score>=tier&&(!q||[b.town,b.carried,b.crosses,b.bdept,b.bin].join(' ').toLowerCase().includes(q)))};
+function list(){const L=vis();
+ $('list').innerHTML=L.map(b=>`<li class="row${b.id===sel?' sel':''}" role="option" aria-selected="${b.id===sel}" tabindex="0" data-id="${esc(b.id)}">
+  <span class="rk" style="background:${tc(b.score)}">${b.rank}</span>
+  <span class="nm"><b>${esc(nice(name(b)))}<span class="viewing">● Viewing</span></b><small>${esc(b.town)} · ${esc(b.bdept)}${b.flags.some(f=>f.level==='high')?' · <span style="color:var(--red)">needs attention</span>':''}</small></span>
+  <span class="sc"><b class="num">${b.score}</b><small>${money(b.repair_estimate)}</small><div class="meter" style="width:60px"><i style="width:${b.score}%;background:${tc(b.score)}"></i></div></span></li>`).join('')||'<li class="count">No bridges match.</li>';
+ $('count').textContent=`${L.length} of ${B.length} bridges · sorted by risk score`;}
+$('q').addEventListener('input',list);
+document.querySelectorAll('[data-cl]').forEach(x=>x.onclick=()=>{cl=x.dataset.cl;document.querySelectorAll('[data-cl]').forEach(y=>y.setAttribute('aria-pressed',y===x));list()});
+document.querySelectorAll('[data-t]').forEach(x=>x.onclick=()=>{tier=+x.dataset.t;document.querySelectorAll('[data-t]').forEach(y=>y.setAttribute('aria-pressed',y===x));list()});
+$('list').addEventListener('click',e=>{const r=e.target.closest('[data-id]');if(r)open(r.dataset.id,true)});
+$('list').addEventListener('keydown',e=>{const r=e.target.closest('[data-id]');if(!r)return;
+ if(e.key==='Enter'||e.key===' '){e.preventDefault();open(r.dataset.id,true)}
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const n=e.key==='ArrowDown'?r.nextElementSibling:r.previousElementSibling;if(n&&n.dataset.id){open(n.dataset.id,false);const m=document.querySelector(`.row[data-id="${CSS.escape(n.dataset.id)}"]`);if(m)m.focus()}}});
 
-/* detail */
-function open(id){sel=id;const b=B.find(x=>x.id===id);renderList();renderDetail(b);
- try{history.replaceState(null,'','#'+b.bdept.replace(/-/g,'')+b.bin)}catch(e){}
- if(innerWidth<1000)$('detail').scrollIntoView({behavior:'smooth'});}
-const fileLink=(f,p)=>f?` <a href="${SRC+esc(f)}" target="_blank" rel="noopener">${esc(f.split('/').pop().replace('.pdf',''))}${p?', p. '+p:''}</a>`:'';
-function renderDetail(b){
- const hist=b.history.filter(h=>h.year>=1997);
- const flags=b.flags.length?b.flags.map(f=>`<div class="fl"><i style="background:${f.level==='high'?'var(--red)':f.level==='med'?'var(--orange)':'var(--mute)'}"></i><div>${esc(f.text)}${fileLink(f.file,f.page)}</div></div>`).join(''):'<p class="mute">No flags.</p>';
- const fnd=b.findings.length?`<div style="overflow-x:auto"><table class="mini"><thead><tr><th>Element</th><th>Finding</th><th>Qty</th><th>Severity</th><th>Source</th></tr></thead><tbody>${
-   b.findings.map(f=>`<tr><td>${esc(f.element||f.component)}</td><td>${esc(f.description)}</td><td class="num">${f.qty} ${esc(f.unit)}</td><td style="color:${/Crit|Sev/.test(f.severity)?'var(--red)':'inherit'}">${esc(f.severity)}<br><small class="mute">${esc(f.urgency)}</small></td><td><a href="${SRC+esc(f.file)}" target="_blank" rel="noopener">${esc(f.report_type)} ${esc(f.report_date)}, p. ${f.page}</a></td></tr>`).join('')}</tbody></table></div>`
-   :'<p class="mute">No inspection report on file for this bridge; ranked on NBI data only.</p>';
- const cost=b.cost_lines.length?`<details><summary>How ${money(b.repair_estimate)} is built (${b.cost_lines.length} lines + ${Math.round((D.meta.markup-1)*100)}% mobilization, traffic control, contingency)</summary><table class="mini"><tbody>${
-   b.cost_lines.map(c=>`<tr><td>${esc(c.item)}<br><small class="mute">${esc(c.basis)}</small></td><td class="num" style="text-align:right">${c.qty} ${esc(c.unit)} × $${c.rate.toLocaleString()}<br><b>$${c.amount.toLocaleString()}</b></td></tr>`).join('')}</tbody></table></details>`:'';
- const crew=b.crew?`<div class="crew"><b>Recommended: ${esc(b.crew.crew)}</b> (${b.crew.size}-person crew) · earliest start <b>${fmtD(b.crew.start)}</b>${b.crew.note?'<br>'+esc(b.crew.note):''}<br><small class="mute">Can do: ${esc(b.crew.can_do)}</small></div>`:'<p class="mute">No findings to schedule.</p>';
- const wo=b.open_work_orders.length?`<table class="mini"><tbody>${b.open_work_orders.map(w=>`<tr><td>${esc(w.id)}</td><td>${esc(w.type)}</td><td>${esc(w.status)}</td><td class="num">${esc(w.opened)}</td></tr>`).join('')}</tbody></table>`:'<p class="mute">None open.</p>';
- const el=b.elements.length?b.elements.map(e=>{const t=e.cs.reduce((a,c)=>a+c,0)||1;return `<div style="display:grid;grid-template-columns:minmax(0,1fr) 140px;gap:8px;font-size:13px;margin:4px 0"><span>${esc(e.name)}</span><span class="bar" style="width:140px;margin:4px 0 0">${e.cs.map((c,i)=>`<i style="width:${c/t*100}%;background:${['#4f8f6a','#d9a400','#e07a1f','#c8202f'][i]}"></i>`).join('')}</span></div>`}).join('')+'<p class="mute" style="font-size:12px">Condition states: good · fair · poor · severe (AASHTO element data)</p>':'<p class="mute">No element-level data (non-NHS bridge).</p>';
- $('detail').innerHTML=`
- <div class="dh"><div class="mute" style="font-size:13px">#${b.rank} of ${B.length} · ${esc(b.bdept)} · BIN ${esc(b.bin)} · NBI ${esc(b.id)}</div>
-  <h2>${esc(b.carried)} over ${esc(b.crosses)}</h2>
-  <div class="tags"><span class="tag">${esc(b.town)}, ${esc(b.county)} County</span><span class="tag">District ${+b.district}</span><span class="tag">Built ${b.year_built}${b.year_rebuilt?' · rebuilt '+b.year_rebuilt:''}</span><span class="tag">${esc(b.status_txt)}</span><a class="tag" href="https://www.google.com/maps?q=${b.lat},${b.lon}" target="_blank" rel="noopener">Map ↗</a></div></div>
- <div class="sec"><div class="big"><b style="color:${tierC(b.score)}">${b.score}</b><span><b>${tierT(b.score)}</b><br><span class="mute">risk score / 100</span></span></div>
-  ${b.override?`<p style="margin:8px 0 0;color:var(--red);font-size:13.5px">Safety override: ${esc(b.override)} (arithmetic alone gave ${Math.round(Object.values(b.points).reduce((a,c)=>a+c,0))}).</p>`:''}
-  <div class="brk">${Object.keys(W).map(k=>`<span>${LBL[k]}</span><span class="t"><i style="width:${b.components[k]*100}%;background:${COL[k]}"></i></span><span class="num mute">${b.points[k]} / ${W[k]}</span>`).join('')}</div></div>
- <div class="sec"><h3>What Grout noticed</h3>${flags}</div>
- <div class="sec"><h3>Condition ratings · lowest ${b.lowest} (${esc(b.rated_by)})</h3>
-  <div class="kv">${[['Deck',b.ratings.deck],['Superstructure',b.ratings.super],['Substructure',b.ratings.sub],['Channel',b.ratings.channel],['Culvert',b.ratings.culvert]].map(([k,v])=>`<div><span>${k} (NBI)</span><b>${esc(v)}</b> ${esc(RAT[v]||'n/a')}</div>`).join('')}</div>
-  <div class="fig" id="hfig" style="margin-top:12px"><svg id="hs" role="img" aria-label="NBI rating history"></svg></div>
-  <p class="mute" style="font-size:12.5px;margin:4px 0 0">NBI ratings 1997–2025, 0 failed … 9 excellent. Trend: ${b.trend_per_decade>0?'−'+b.trend_per_decade:'no decline'} points per decade (lowest component, since 2015).</p></div>
- <div class="sec"><h3>Findings from inspection reports</h3>${fnd}</div>
- <div class="sec"><h3>Estimated repair: ${money(b.repair_estimate)}</h3><p class="mute" style="font-size:13px;margin:0 0 6px">Planning-level, from report quantities × 2026 MassDOT bid prices where a matching pay item exists.${b.nbi_improvement_cost?` NBI improvement estimate on file: ${money(b.nbi_improvement_cost)}.`:''}</p>${cost}</div>
- <div class="sec"><h3>Next step</h3>${crew}
-  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn" id="memo">Copy work request</button><button class="btn ghost" id="rev">Flag for engineering review</button></div><p id="msg" class="mute" style="font-size:13px"></p></div>
- <div class="sec"><h3>Exposure</h3><div class="kv"><div><span>Daily traffic</span><b class="num">${b.adt.toLocaleString()}</b></div><div><span>Trucks</span><b>${b.trucks_pct}%</b></div><div><span>Detour if closed</span><b>${b.detour_km} km</b></div><div><span>Scour code (113)</span><b>${esc(b.scour)}</b></div><div><span>Last inspection</span><b>${fmtD(b.last_inspection)}</b></div><div><span>Cycle</span><b>${b.freq_months} months</b></div></div>
-  ${b.recent_floods.length?`<p style="font-size:13px;margin:10px 0 0"><b>Recent floods, ${esc(b.county)} County (NOAA):</b> ${b.recent_floods.map(f=>esc(fmtD(f.date)+' '+f.type)).join(' · ')}</p>`:''}</div>
- <div class="sec"><h3>Open work orders (${b.open_work_orders.length}) · emergency calls since Dec 2024: ${b.emergency_wo_2y}</h3>${wo}</div>
- <div class="sec"><h3>Element condition</h3>${el}</div>`;
- drawHist(b);
- $('memo').onclick=async()=>{const t=memo(b);try{await navigator.clipboard.writeText(t);$('msg').textContent='Work request copied. Paste it into an email or the work-order system.'}catch(e){$('msg').innerHTML='<textarea style="width:100%;height:160px">'+esc(t)+'</textarea>'}};
- $('rev').onclick=()=>{$('msg').textContent=`${b.bdept} marked for District ${+b.district} Bridge Engineer review in this session (demo; not sent anywhere).`};
+function open(id,user){sel=id;const b=B.find(x=>x.id===id);list();file(b);
+ const r=document.querySelector(`.row[data-id="${CSS.escape(id)}"]`);if(r){const L=$('list');const top=r.offsetTop-L.offsetTop;if(top<L.scrollTop||top>L.scrollTop+L.clientHeight-r.offsetHeight)L.scrollTop=top-L.clientHeight/3}
+ $('file').scrollTop=0;try{history.replaceState(null,'','#'+b.bdept.replace(/-/g,'')+b.bin)}catch(e){}
+ if(user&&innerWidth<1000)$('file').scrollIntoView({behavior:'smooth',block:'start'});}
+
+const regions={'Western MA':B.filter(b=>b.cluster==='Western MA'),'Greater Boston':B.filter(b=>b.cluster==='Greater Boston')};
+let locObs=null;
+function locator(b){const s=$('locsvg');if(!s)return;const draw=()=>{const Wd=s.clientWidth,H=s.clientHeight;if(!Wd)return;
+ const half=Wd/2,pad=14;let g='';
+ Object.entries(regions).forEach(([nm,arr],i)=>{const la=arr.map(x=>x.lat),lo=arr.map(x=>x.lon);
+  const a0=Math.min(...la),a1=Math.max(...la),o0=Math.min(...lo),o1=Math.max(...lo);
+  const x0=i*half+pad,w=half-pad*2,y0=pad+16,h=H-pad*2-16;
+  const X=o=>x0+(o1===o0?w/2:(o-o0)/(o1-o0)*w),Y=a=>y0+(a1===a0?h/2:(a1-a)/(a1-a0)*h);
+  g+=`<text x="${x0}" y="${pad+2}" font-size="11" fill="var(--mute)">${nm}</text>`;
+  if(i)g+=`<line x1="${half}" x2="${half}" y1="8" y2="${H-8}" stroke="var(--line)"/>`;
+  arr.forEach(x=>{if(x.id!==b.id)g+=`<circle cx="${X(x.lon)}" cy="${Y(x.lat)}" r="2.6" fill="${x.score>=60?tc(x.score):'var(--mute)'}" opacity="${x.score>=60?.8:.35}"/>`});
+  if(b.cluster===nm){const cx=X(b.lon),cy=Y(b.lat);
+   g+=`<circle class="pulse" cx="${cx}" cy="${cy}" r="8" fill="none" stroke="${tc(b.score)}" stroke-width="2"/><circle cx="${cx}" cy="${cy}" r="6" fill="${tc(b.score)}" stroke="#fff" stroke-width="2"/>`;
+   const lx=Math.min(Math.max(cx,x0+34),x0+w-34);g+=`<text x="${lx}" y="${cy>y0+22?cy-12:cy+22}" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--ink)" paint-order="stroke" stroke="var(--bg)" stroke-width="3">#${b.rank} ${esc(b.town)}</text>`;}
+ });s.innerHTML=g;};if(locObs)locObs.disconnect();locObs=new ResizeObserver(draw);locObs.observe(s);}
+
+function file(b){
+ const raw=Math.round(Object.values(b.points).reduce((a,c)=>a+c,0));
+ $('file').innerHTML=`<div class="fx">
+ <div class="fhead"><span class="pill">Viewing #${b.rank} of ${B.length}</span>
+  <h2>${esc(nice(name(b)))}</h2>
+  <div class="sub">${esc(b.town)}, ${esc(b.county)} County · ${esc(b.bdept)} · BIN ${esc(b.bin)} · built ${b.year_built}${b.year_rebuilt?', rebuilt '+b.year_rebuilt:''} · ${esc(b.status_txt)} · <a href="https://www.google.com/maps?q=${b.lat},${b.lon}" target="_blank" rel="noopener">Google Maps ↗</a></div></div>
+ <div class="top2"><div class="score"><b style="color:${tc(b.score)}">${b.score}</b><span>${tt(b.score)}</span><small>risk score out of 100${b.override?` · safety floor applied (formula gave ${raw})`:''}</small></div>
+  <div class="loc"><svg id="locsvg" role="img" aria-label="Where this bridge is among all 200"></svg></div></div>
+ <div class="tabs" role="tablist">${[['overview','Why it ranks here'],['findings','Findings'],['plan','Cost & crew'],['docs','Documents']].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
+ <div class="tp" id="tp"></div></div>`;
+ document.querySelectorAll('[data-tab]').forEach(x=>x.onclick=()=>{tab=x.dataset.tab;document.querySelectorAll('[data-tab]').forEach(y=>y.setAttribute('aria-selected',y===x));pane(b)});
+ locator(b);pane(b);}
+
+let histObs=null;
+function pane(b){const P=$('tp');
+ if(tab==='overview'){
+  const fl=b.flags.filter(f=>f.level!=='info'),info=b.flags.filter(f=>f.level==='info');
+  P.innerHTML=`<h3>What Grout noticed</h3>${fl.length?fl.map(f=>`<div class="note"><i style="background:${f.level==='high'?'var(--red)':'var(--orange)'}"></i><div>${esc(f.text)} ${link(f.file,f.page,'source')}</div></div>`).join(''):'<p class="mute">Nothing unusual.</p>'}
+  ${info.map(f=>`<div class="note"><i style="background:var(--teal)"></i><div class="mute">${esc(f.text)}</div></div>`).join('')}
+  <h3>Score breakdown</h3><div class="why">${Object.keys(W).map(k=>`<span>${LBL[k]}</span><span class="t"><i style="width:${b.components[k]*100}%"></i></span><span class="num mute">${b.points[k]}/${W[k]}</span>`).join('')}</div>
+  <h3>Condition · lowest ${b.lowest} ${esc(RAT[b.lowest]||'')} <span class="mute" style="font-weight:400">(${esc(b.rated_by)})</span></h3>
+  <div class="rt">${[['Deck',b.ratings.deck],['Superstructure',b.ratings.super],['Substructure',b.ratings.sub],['Channel',b.ratings.channel],['Culvert',b.ratings.culvert]].filter(([,v])=>v!=='N').map(([k,v])=>`<div>${k}<b>${esc(v)}</b>${esc(RAT[v]||'')}</div>`).join('')}</div>
+  <div class="fig" style="margin-top:12px"><svg id="hs" role="img" aria-label="Rating history 1997 to 2025"></svg></div>
+  <p class="mute" style="font-size:12.5px;margin:4px 0 0">Official NBI ratings 1997–2025 (9 excellent … 0 failed). ${b.trend_per_decade>0?`Falling ${b.trend_per_decade} points per decade since 2015.`:'No decline since 2015.'} ${b.adt.toLocaleString()} vehicles/day, ${b.trucks_pct}% trucks, ${b.detour_km} km detour if closed.</p>`;
+  hist(b);}
+ if(tab==='findings'){
+  const sv=s=>({Critical:'var(--red)',Severe:'var(--orange)',Moderate:'var(--amber)',Minor:'var(--green)'}[s]);
+  P.innerHTML=(b.findings.length?`<h3>From MassDOT-format inspection reports</h3>`+b.findings.map(f=>`<div class="fd"><span class="sev" style="background:${sv(f.severity)}">${esc(f.severity)}</span><b>${esc(f.element||f.component)}</b> · ${esc(f.description)}<small>${f.qty} ${esc(f.unit)} · urgency ${esc(f.urgency)} · ${link(f.file,f.page,f.report_type+' '+f.report_date)}</small></div>`).join(''):'')+
+  (b.town_notes.length?`<h3>From the real town inspection report</h3>`+b.town_notes.map(n=>`<div class="fd"><b>Item ${esc(n.item)}</b><br>${esc(n.text)}<small>${link(n.file,n.page,'Town report '+(n.date||''))}</small></div>`).join(''):'')+
+  (!b.findings.length&&!b.town_notes.length?'<p class="mute">No inspection report in the data pack for this bridge, so it is ranked on official NBI data, history, floods and traffic only.</p>':'');}
+ if(tab==='plan'){
+  P.innerHTML=`<h3>Recommended next step</h3>${b.crew?`<div class="box"><b>${esc(b.crew.crew)}</b> · ${b.crew.size}-person crew · earliest start <b>${fd(b.crew.start)}</b>${b.crew.note?'<br>'+esc(b.crew.note):''}<br><small class="mute">${esc(b.crew.can_do)}</small></div>`:'<p class="mute">No findings to schedule; keep on the routine inspection cycle.</p>'}
+  ${b.replacement_months?`<p style="font-size:14px">If this bridge goes to replacement, MassDOT's standard project schedule takes about <b>${b.replacement_months} months</b> from approval to a construction contract. ${link('templates/PUBLIC_massdot_schedule_templates/typical_bridge_state_ROW.pdf',0,'schedule template')}</p>`:''}
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0"><button class="btn" id="memo">Copy work request</button><button class="btn g" id="rev">Flag for engineer review</button></div><p id="msg" class="mute" style="font-size:13px;margin:0"></p>
+  <h3>Estimated repair · ${money(b.repair_estimate)}</h3><p class="mute" style="font-size:13px;margin:0 0 6px">Report quantities × 2026 MassDOT bid prices, plus ${Math.round((D.meta.markup-1)*100)}% for mobilization, traffic control and contingency. Planning-level only.</p>
+  ${b.cost_lines.map(c=>`<div class="cl"><span>${esc(c.item)}<br><small>${esc(c.basis)}</small></span><span class="num" style="text-align:right">${c.qty} ${esc(c.unit)}<br><b>$${c.amount.toLocaleString()}</b></span></div>`).join('')||'<p class="mute">No priced findings.</p>'}
+  <h3>Open work orders (${b.open_work_orders.length})</h3>${b.open_work_orders.map(w=>`<div class="cl"><span>${esc(w.type)}<br><small>${esc(w.id)} · ${esc(w.crew)}</small></span><span class="mute">${esc(w.status)}</span></div>`).join('')||'<p class="mute">None open.</p>'}`;
+  $('memo').onclick=async()=>{const t=memo(b);try{await navigator.clipboard.writeText(t);$('msg').textContent='Copied. Paste it into an email or the work-order system.'}catch(e){$('msg').innerHTML='<textarea style="width:100%;height:170px;font-size:13px">'+esc(t)+'</textarea>'}};
+  $('rev').onclick=()=>{$('msg').textContent=`${b.bdept} flagged for District ${+b.district} Bridge Engineer review (demo: stays in this page).`};}
+ if(tab==='docs'){
+  const rows=[...b.reports.map(r=>[r.file,`${r.type} inspection · ${fd(r.date)}${r.cycle==='prior'?' (previous cycle)':''}`,`${r.n} findings parsed`]),
+   ...b.public_reports.map(r=>[r.file,`Real town inspection · ${fd(r.date)}`,`${r.pages} pages, ratings + remarks`]),
+   ...b.scans.map(s=>[s.file,'Scanned copy (OCR)',`${s.matched}/${s.of} findings recognised`])];
+  P.innerHTML=`<h3>Documents for this bridge (${rows.length})</h3>`+(rows.map(([f,t,s])=>`<div class="doc"><span>${link(f,0,t)}<br><small>${esc(f.split('/').pop())}</small></span><small class="num">${esc(s)}</small></div>`).join('')||'<p class="mute">No inspection documents in the pack for this bridge.</p>')+
+  `<p class="mute" style="font-size:13px">Also used for every bridge: NBI 2025 record and history, element data, NOAA storms, bid prices, work orders and crew calendars.</p>`;}
 }
 function memo(b){const top=b.findings.filter(f=>f.severity!=='Minor').slice(0,5);
- return `WORK REQUEST (draft for engineer review) — ${b.bdept} / BIN ${b.bin}, ${b.carried} over ${b.crosses}, ${b.town}
-Grout risk score ${b.score}/100 (${tierT(b.score)}), rank ${b.rank} of ${B.length}.
+ return `WORK REQUEST (draft for engineer review) — ${b.bdept} / BIN ${b.bin}, ${name(b)}, ${b.town}
+Grout risk score ${b.score}/100 (${tt(b.score)}), rank ${b.rank} of ${B.length}.
 Why: ${b.flags.filter(f=>f.level!=='info').map(f=>f.text).join('; ')||'see findings'}
-Findings: ${(top.length?top:b.findings.slice(0,3)).map(f=>`${f.element||f.component}: ${f.description} (${f.qty} ${f.unit}, ${f.severity}/${f.urgency}; ${f.file.split('/').pop()} p.${f.page})`).join('\n  ')}
+Findings: ${(top.length?top:b.findings.slice(0,3)).map(f=>`${f.element||f.component}: ${f.description} (${f.qty} ${f.unit}, ${f.severity}/${f.urgency}; ${f.file.split('/').pop()} p.${f.page})`).join('\n  ')||'none on file'}
 Estimate: ${money(b.repair_estimate)} planning-level (2026 MassDOT bid prices).
 Proposed crew: ${b.crew?b.crew.crew+', earliest '+b.crew.start+(b.crew.note?' — '+b.crew.note:''):'n/a'}
 Hackathon demo — not an official MassDOT work order.`;}
-function drawHist(b){const s=$('hs');if(!s)return;const ro=new ResizeObserver(()=>{
- const Wd=s.clientWidth,H=s.clientHeight,p={l:26,r:10,t:10,b:22},h=b.history.filter(x=>x.year>=1997);if(!h.length||!Wd){s.innerHTML='';return}
- const x0=1997,x1=2025,X=y=>p.l+(y-x0)/(x1-x0)*(Wd-p.l-p.r),Y=v=>p.t+(9-v)/9*(H-p.t-p.b);
- const ser=[['deck','#0e4a73','Deck'],['super','#13877a','Super'],['sub','#e07a1f','Sub'],['channel','#3a86c8','Channel'],['culvert','#8a5cc8','Culvert']];
- let g='';for(let v=0;v<=9;v+=3)g+=`<line x1="${p.l}" x2="${Wd-p.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${p.l-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="var(--mute)">${v}</text>`;
- for(let y=2000;y<=2025;y+=Wd<420?10:5)g+=`<text x="${X(y)}" y="${H-6}" text-anchor="middle" font-size="11" fill="var(--mute)">${y}</text>`;
- let lg='',lx=p.l+4;
- for(const[k,c,n]of ser){const pts=h.filter(r=>r[k]!=null);if(!pts.length)continue;
-  g+=`<polyline fill="none" stroke="${c}" stroke-width="2" points="${pts.map(r=>X(r.year)+','+Y(r[k])).join(' ')}"/>`;
-  lg+=`<rect x="${lx}" y="${p.t}" width="9" height="9" fill="${c}"/><text x="${lx+12}" y="${p.t+8}" font-size="11" fill="var(--mute)">${n}</text>`;lx+=n.length*6.5+24;}
- s.innerHTML=g+lg;});ro.observe(s);}
+function hist(b){const s=$('hs');if(!s)return;if(histObs)histObs.disconnect();histObs=new ResizeObserver(()=>{
+ const Wd=s.clientWidth,H=s.clientHeight,p={l:22,r:8,t:18,b:20},h=b.history.filter(x=>x.year>=1997);if(!h.length||!Wd){s.innerHTML='';return}
+ const X=y=>p.l+(y-1997)/28*(Wd-p.l-p.r),Y=v=>p.t+(9-v)/9*(H-p.t-p.b);
+ const ser=[['deck','#0e4a73','Deck'],['super','#1aa595','Super'],['sub','#e8862f','Sub'],['channel','#3a86c8','Channel'],['culvert','#8a5cc8','Culvert']];
+ let g='';for(let v=0;v<=9;v+=3)g+=`<line x1="${p.l}" x2="${Wd-p.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${p.l-5}" y="${Y(v)+4}" text-anchor="end" font-size="10.5" fill="var(--mute)">${v}</text>`;
+ for(let y=2000;y<=2025;y+=Wd<420?10:5)g+=`<text x="${X(y)}" y="${H-5}" text-anchor="middle" font-size="10.5" fill="var(--mute)">${y}</text>`;
+ let lx=p.l;for(const[k,c,n]of ser){const pts=h.filter(r=>r[k]!=null);if(!pts.length)continue;
+  g+=`<polyline fill="none" stroke="${c}" stroke-width="2" points="${pts.map(r=>X(r.year)+','+Y(r[k])).join(' ')}"/><rect x="${lx}" y="2" width="9" height="9" rx="2" fill="${c}"/><text x="${lx+12}" y="10" font-size="10.5" fill="var(--mute)">${n}</text>`;lx+=n.length*6.4+22;}
+ s.innerHTML=g;});histObs.observe(s);}
 
-/* methodology */
-$('method').innerHTML=`<h3 style="font-size:16px;margin-bottom:8px">How the score works</h3>
-<p style="margin:0 0 8px">Each bridge gets up to ${Object.entries(W).map(([k,v])=>`${v} points for ${LBL[k].toLowerCase()}`).join(', ')} — 100 in all. Condition uses the newest rating on record: if an inspection report is newer than the 2025 NBI file and rates a component lower, Grout uses the report. Safety overrides: any Immediate-urgency finding of Moderate severity or worse puts a bridge at 90 or above; any Critical finding at 80 or above. A Minor item marked Immediate is flagged as a likely data-entry error instead of raising the score.</p>
-<p style="margin:0">Sources: FHWA NBI 2025 and 1992–2025 history; AASHTO element data; ${D.meta.n_reports} simulated MassDOT-format reports parsed page by page (findings link to file and page); NOAA Storm Events 2015–2026; 553 pay items from three 2026 MassDOT bridge contracts; simulated work orders and crew calendars. ${D.meta.public_reports.length} real town reports (Ashfield, Plymouth, Pittsfield) are scanned forms and are listed, not parsed.</p>`;
+$('method').innerHTML=`<h3>How the score works</h3><p style="margin:0 0 8px">${Object.entries(W).map(([k,v])=>`${LBL[k]} ${v}`).join(' · ')} = 100 points.</p>
+<p style="margin:0 0 8px">Condition uses the newest rating on record: when an inspection report is newer than the 2025 NBI file and rates a component lower, Grout uses the report. An Immediate finding of Moderate severity or worse sets a floor of 90; any Critical finding, 80. A Minor item marked Immediate is flagged as a likely data-entry error instead of raising the score.</p>
+<p style="margin:0" class="mute">Repair costs: report quantities × pay items from three 2026 MassDOT bid tabulations; where no pay item matches, the rate is an assumption and is labelled in the bridge file.</p>`;
+const groups={};docs.forEach(d=>(groups[d.group]=groups[d.group]||[]).push(d));
+$('library').innerHTML=`<h3>Document library · ${docs.length} files imported</h3><p class="mute" style="margin:0 0 6px">Every file in the Track 2 data pack and what Grout did with it.</p>`+
+ Object.entries(groups).map(([g,a])=>`<details><summary>${esc(g)} (${a.length})</summary><div class="lib">${a.map(d=>`<div><code>${link(d.file,0,d.file.split('/').pop())}</code><span class="mute">${esc(d.status)}</span></div>`).join('')}</div></details>`).join('');
 
-renderList();
-const h=location.hash.slice(1);const start=B.find(b=>(b.bdept.replace(/-/g,'')+b.bin)===h)||B[0];open(start.id);scrollTo(0,0);
+list();
+const h=location.hash.slice(1);open((B.find(b=>(b.bdept.replace(/-/g,'')+b.bin)===h)||B[0]).id,false);
 }
 </script>
 </body>
