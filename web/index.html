@@ -30,7 +30,7 @@ a{color:var(--teal)}button,input{font:inherit;color:inherit}
 .logo{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff}
 .logo b{display:block;font:800 34px/1 "Inter Tight",sans-serif;letter-spacing:1px}.logo small{display:block;font-size:14px;color:#cfe0ea;margin-top:3px}
 .asof{font-size:13px;color:#a8bdcc;text-align:right}
-.hero{max-width:1560px;margin:22px auto 0;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
+.hero{max-width:1560px;margin:18px auto 0;display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:end}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
 .hero h1{font-size:clamp(24px,2.8vw,36px);font-weight:700}
 .hero p{margin:8px 0 0;color:#b4c7d4;max-width:680px}
@@ -53,12 +53,11 @@ a{color:var(--teal)}button,input{font:inherit;color:inherit}
         <path d="M12 43c4-3 7-3 10 0s7 3 10 0 7-3 10 0 7 3 10 0" stroke="#2cc3ad" stroke-width="2.2" fill="none" stroke-linecap="round"/>
         <path d="M17 49c3-2.4 6-2.4 8.5 0s6 2.4 8.5 0 6-2.4 8.5 0" stroke="#2cc3ad" stroke-width="1.8" fill="none" stroke-linecap="round" opacity=".75"/>
       </svg>
-      <span><b>GROUT</b><small>Bridge Inspection Triage Tool</small></span>
+      <span><b>GROUT</b><small id="tagline">Bridge Inspection Triage Tool</small></span>
     </a>
     <div class="asof" id="asof">MassDOT Districts 1 &amp; 6</div>
   </div>
   <div class="hero">
-    <div><h1 id="headline">Ranking 200 Massachusetts bridges…</h1><p id="subline"></p></div>
     <div class="kpis" id="kpis"></div>
   </div>
 </header>
@@ -211,8 +210,7 @@ const whenTxt=t=>{if(!t)return '';const d=new Date(t);return isNaN(d)?t:d.toLoca
 const act=B.filter(b=>b.tier==='Immediate'),disc=B.filter(b=>b.flags.some(f=>/report rates/.test(f.text)));
 const X=M.extraction,docs=M.documents;
 $('asof').innerHTML=`Data as of ${esc(fd(M.generated))}`;
-$('headline').textContent=`${act.length} bridges need action now${disc.length?`, and ${disc.length} inspection report${disc.length>1?'s show':' shows'} worse condition than the official rating`:''}`;
-$('subline').textContent=`Grout ranks all ${B.length} bridges with a transparent risk model (safety gates, then likelihood × consequence). Grok reads the inspection reports; every finding carries its quote and page, and only findings an engineer approves change the ranking.`;
+$('tagline').textContent=`Grok read all ${X.extracted} reports · engineers approve every finding · the ranking shows its math`;
 const kpi=()=>{$('kpis').innerHTML=[[act.length,'Act now (safety gate)','hot'],[disc.length,'Reports ≠ official rating'],[X.pending,'Findings awaiting review'],[money(B.reduce((a,b)=>a+b.repair_estimate,0)),'Repair backlog (planning)']]
  .map(([v,l,c])=>`<div class="kpi ${c||''}"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')};kpi();
 
