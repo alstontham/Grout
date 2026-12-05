@@ -211,7 +211,7 @@ const act=B.filter(b=>b.tier==='Immediate'),disc=B.filter(b=>b.flags.some(f=>/re
 const X=M.extraction,docs=M.documents;
 $('asof').innerHTML=`Data as of ${esc(fd(M.generated))}`;
 $('tagline').textContent=`Grok read all ${X.extracted} reports · engineers approve every finding · the ranking shows its math`;
-const kpi=()=>{$('kpis').innerHTML=[[act.length,'Act now (safety gate)','hot'],[disc.length,'Reports ≠ official rating'],[X.pending,'Findings awaiting review'],[money(B.reduce((a,b)=>a+b.repair_estimate,0)),'Repair backlog (planning)']]
+const kpi=()=>{$('kpis').innerHTML=[[act.length,'Immediate Action Required','hot'],[disc.length,'Reports ≠ official rating'],[X.pending,'Findings awaiting review'],[money(B.reduce((a,b)=>a+b.repair_estimate,0)),'Repair backlog (planning)']]
  .map(([v,l,c])=>`<div class="kpi ${c||''}"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')};kpi();
 
 let sel=null,cl='',lvl=0,tab='overview';
@@ -219,9 +219,9 @@ const vis=()=>{const q=$('q').value.toLowerCase().trim();return B.filter(b=>(!cl
 function list(){const L=vis();
  $('list').innerHTML=L.map(b=>{const pend=b.findings.filter(f=>f.decision==='pending').length;return `<li class="row${b.id===sel?' sel':''}" role="option" aria-selected="${b.id===sel}" tabindex="0" data-id="${esc(b.id)}">
   <span class="rk" style="background:${bc(b)}">${b.rank}</span>
-  <span class="nm"><b>${esc(nice(name(b)))}<span class="viewing">● Viewing</span></b><small>${esc(b.town)} · ${esc(b.bdept)}${b.tier==='Immediate'?' · <span style="color:var(--red)">safety gate</span>':b.flags.some(f=>f.level==='high')?' · <span style="color:var(--red)">needs attention</span>':''}${pend?` · ${pend} to review`:''}${rvBadge(b)}</small></span>
+  <span class="nm"><b>${esc(nice(name(b)))}<span class="viewing">● Viewing</span></b><small>${esc(b.town)} · ${esc(b.bdept)}${b.tier==='Immediate'?' · <span style="color:var(--red)">Immediate Action Required</span>':b.flags.some(f=>f.level==='high')?' · <span style="color:var(--red)">needs attention</span>':''}${pend?` · ${pend} to review`:''}${rvBadge(b)}</small></span>
   <span class="sc"><b class="num">${b.score.toFixed(1)}</b>${engScore(b)!=null?`<small title="Engineer's priority">eng. ${engScore(b)}</small>`:''}<small>${esc(b.band)}</small><div class="meter" style="width:60px"><i style="width:${b.score}%;background:${bc(b)}"></i></div></span></li>`}).join('')||'<li class="count">No bridges match.</li>';
- $('count').textContent=`${L.length} of ${B.length} bridges · safety-gated bridges first, then by risk score`;}
+ $('count').textContent=`${L.length} of ${B.length} bridges · Immediate Action Required first, then by risk score`;}
 $('q').addEventListener('input',list);
 document.querySelectorAll('[data-cl]').forEach(x=>x.onclick=()=>{cl=x.dataset.cl;document.querySelectorAll('[data-cl]').forEach(y=>y.setAttribute('aria-pressed',y===x));list()});
 document.querySelectorAll('[data-t]').forEach(x=>x.onclick=()=>{lvl=+x.dataset.t;document.querySelectorAll('[data-t]').forEach(y=>y.setAttribute('aria-pressed',y===x));list()});
@@ -257,7 +257,7 @@ function file(b){
  <div class="fhead"><span class="pill">Viewing #${b.rank} of ${B.length} · #${b.rank_district} in ${esc(DIST[b.district]||'District '+b.district)}</span> <span class="st ${signed(b)?'ok':'wait'}">${signed(b)?'Signed off by '+esc(stepsOf(b).signoff.by):'Auditing '+doneN(b)+'/6'}</span>
   <h2>${esc(nice(name(b)))}</h2>
   <div class="sub">${esc(b.town)}, ${esc(b.county)} County · ${esc(b.bdept)} · BIN ${esc(b.bin)} · built ${b.year_built}${b.year_rebuilt?', rebuilt '+b.year_rebuilt:''} · ${esc(b.status_txt)} · <a href="https://www.google.com/maps?q=${b.lat},${b.lon}" target="_blank" rel="noopener">Google Maps ↗</a></div></div>
- <div class="top2"><div class="score"><b style="color:${bc(b)}">${b.score.toFixed(1)}</b><span>${esc(b.band)}</span><small>${b.tier==='Immediate'?'Safety gate: ranked ahead of all scored bridges':'risk score out of 100 = 100 × likelihood × consequence'}${engScore(b)!=null?`<br><b style="color:var(--ink)">Engineer's priority: ${engScore(b)}</b> (${esc(stepsOf(b).score.by)})`:''}</small></div>
+ <div class="top2"><div class="score"><b style="color:${bc(b)}">${b.score.toFixed(1)}</b><span>${esc(b.band)}</span><small>${b.tier==='Immediate'?'Immediate Action Required: ranked ahead of all scored bridges':'risk score out of 100 = 100 × likelihood × consequence'}${engScore(b)!=null?`<br><b style="color:var(--ink)">Engineer's priority: ${engScore(b)}</b> (${esc(stepsOf(b).score.by)})`:''}</small></div>
   <div class="loc"><svg id="locsvg" role="img" aria-label="Where this bridge is among all 200"></svg></div></div>
  <div class="tabs" role="tablist">${[['overview','Why it ranks'],['findings',`Findings${pend?' ('+pend+')':''}`],['plan','Cost & crew'],['review',`Auditing ${doneN(b)}/6`],['docs','Documents']].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
  <div class="tp" id="tp"></div></div>`;
@@ -273,7 +273,7 @@ let histObs=null;
 function pane(b){const P=$('tp');
  if(tab==='overview'){
   const fl=b.flags.filter(f=>f.level!=='info'),info=b.flags.filter(f=>f.level==='info');
-  P.innerHTML=`${b.gates.length?`<div class="box" style="background:#fbe5e5;color:#6b1c1c;margin-bottom:12px"><b>Safety gate</b><br>${b.gates.map(esc).join('<br>')}</div>`:''}
+  P.innerHTML=`${b.gates.length?`<div class="box" style="background:#fbe5e5;color:#6b1c1c;margin-bottom:12px"><b>Immediate Action Required</b><br>${b.gates.map(esc).join('<br>')}</div>`:''}
   <h3>What Grout noticed</h3>${fl.length?fl.map(f=>`<div class="note"><i style="background:${f.level==='high'?'var(--red)':'var(--orange)'}"></i><div>${esc(f.text)} ${link(f.file,f.page,'source')}</div></div>`).join(''):'<p class="mute">Nothing unusual.</p>'}
   ${info.map(f=>`<div class="note"><i style="background:var(--teal)"></i><div class="mute">${esc(f.text)}</div></div>`).join('')}
   <h3>Why this score</h3>
@@ -316,7 +316,7 @@ function pane(b){const P=$('tp');
  if(tab==='review'){const st=stepsOf(b),fc=fstat(b),who=localStorage.getItem('grout.reviewer')||'';
   const fl=b.flags.filter(f=>f.level!=='info');
   const sum={flags:fl.length?fl.map(f=>'• '+esc(f.text)).join('<br>'):'No flags raised.',
-   score:`Model: <b>${b.score.toFixed(1)}</b> (${esc(b.band)}${b.tier==='Immediate'?', safety gate':''}), rank ${b.rank}. Edit to record your own priority (0–100); it shows beside the model's score and does not change the model's rank.`,
+   score:`Model: <b>${b.score.toFixed(1)}</b> (${esc(b.band)}${b.tier==='Immediate'?', Immediate Action Required':''}), rank ${b.rank}. Edit to record your own priority (0–100); it shows beside the model's score and does not change the model's rank.`,
    cost:`${money(b.repair_estimate)} planning estimate from ${b.cost_lines.length} priced line(s). Edit to record your own figure in dollars.`,
    crew:b.crew?`${esc(b.crew.crew)}, earliest ${fd(b.crew.start)}${b.crew.note?' — '+esc(b.crew.note):''}. Edit to set another start date.`:'No crew proposed (no findings to schedule).',
    signoff:'Unlocks when steps 1–5 are reviewed.'};
@@ -351,7 +351,7 @@ function pane(b){const P=$('tp');
 }
 function memo(b){const fs=b.findings.filter(f=>f.decision!=='reject'&&f.severity!=='Minor').slice(0,5);
  return `WORK REQUEST (draft for engineer review) — ${b.bdept} / BIN ${b.bin}, ${name(b)}, ${b.town}
-Grout risk: ${b.band}${b.tier==='Immediate'?' (safety gate: '+b.gates.join('; ')+')':''}, score ${b.score.toFixed(1)}/100, rank ${b.rank} of ${B.length} (#${b.rank_district} in ${DIST[b.district]||b.district}).
+Grout risk: ${b.band}${b.tier==='Immediate'?' (Immediate Action Required: '+b.gates.join('; ')+')':''}, score ${b.score.toFixed(1)}/100, rank ${b.rank} of ${B.length} (#${b.rank_district} in ${DIST[b.district]||b.district}).
 Why: ${b.reasons.slice(0,4).join('; ')}
 Findings: ${(fs.length?fs:b.findings.slice(0,3)).map(f=>`${f.element||f.component}: ${f.description} (${f.quantity||''}, ${f.severity}/${f.urgency}; ${f.decision==='approve'?'approved by '+f.decided_by:'NOT YET REVIEWED'}; ${f.file.split('/').pop()} p.${f.page})`).join('\n  ')||'none on file'}
 Estimate: ${money(b.repair_estimate)} planning-level (2026 MassDOT bid prices).${b.nbi_cost?` MassDOT NBI improvement estimate: ${money(b.nbi_cost.total)}${b.nbi_cost.work?' ('+b.nbi_cost.work+')':''}.`:''}
@@ -372,7 +372,7 @@ function hist(b){const s=$('hs');if(!s)return;if(histObs)histObs.disconnect();hi
 const V=M.validation||{},S=V.sanity||{},acc=X.accuracy||{};
 const accLine=Object.entries(acc).map(([k,a])=>`${k} reports (${a.reports}): findings found ${esc(a['findings_found (recall)'])}, ratings ${esc(a.ratings)}`).join('; ');
 $('method').innerHTML=`<h3>How the ranking works</h3>
-<p style="margin:0 0 8px"><b>1. Safety gates.</b> Closed, shored or temporary bridges, any component rated 2 or lower, and approved report findings marked Immediate (Moderate severity or worse) go first. Nothing outranks them.</p>
+<p style="margin:0 0 8px"><b>1. Immediate Action Required.</b> Closed, shored or temporary bridges, any component rated 2 or lower, and approved report findings marked Immediate (Moderate severity or worse) go first. Nothing outranks them.</p>
 <p style="margin:0 0 8px"><b>2. Risk score = 100 × likelihood × consequence.</b> Likelihood is the worst weighted component rating (non-linear: a 4 counts far more than a 6), plus expected decline counted from 30 years of NBI history, plus scour, floods since the last inspection, load posting, fracture-critical members and element condition. Consequence is daily traffic × detour length on a log scale, plus trucks and network importance. Ranked within each district.</p>
 <p style="margin:0 0 8px"><b>3. Reports, read by Grok, checked by code, approved by people.</b> Every finding carries a verbatim quote and page; code checks the quote is really in the PDF and compares ratings with the NBI record by date. A finding changes the ranking only after a named engineer approves it.${accLine?` Accuracy against ground truth so far: ${accLine}.`:''}</p>
 <p style="margin:0" class="mute">Checked: Good bridges average ${S.mean_score_by_condition?.G??'—'}, Fair ${S.mean_score_by_condition?.F??'—'}, Poor ${S.mean_score_by_condition?.P??'—'}. Moving every weight ±20% in 300 trials keeps the whole-list rank correlation ≥ ${V.rank_corr_min??'—'}. Model v${esc(M.model.version)} (weights fingerprint ${esc(M.model.hash)}). Costs are planning-level and don't affect the score.</p>`;

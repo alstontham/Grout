@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:29:02+00:00",
+ "generated_at": "2026-12-05T19:34:02+00:00",
  "model": "deterministic risk = 100 x likelihood x consequence, gated",
  "config_version": "0.3.0",
  "config_hash": "6f757682d054",

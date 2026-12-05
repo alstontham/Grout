@@ -372,7 +372,7 @@ def main() -> None:
         "generated": TODAY.isoformat(), "built_at": datetime.now().isoformat(timespec="seconds"),
         "model": {"version": cfg["version"], "hash": config_hash(cfg), "formula": "Gates first; then score = 100 × likelihood × consequence",
                   "changelog": cfg.get("changelog", [])},
-        "bands": [{"label": "Act now", "rule": "Immediate tier (safety gate)"}] + [{"label": l, "rule": f"score ≥ {lo}"} for l, lo in BANDS],
+        "bands": [{"label": "Act now", "rule": "Immediate Action Required"}] + [{"label": l, "rule": f"score ≥ {lo}"} for l, lo in BANDS],
         "validation": {"sanity": validation.get("sanity"), "sufficiency": validation.get("sufficiency_agreement"),
                        "rank_corr_min": sens.get("rank_correlation_min"),
                        "districts": {d: {"top_n": v["top_n"], "overlap_mean": v["overlap_mean"], "stable": len(v["stable_in_90pct"])}

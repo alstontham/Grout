@@ -6,7 +6,7 @@ MassDOT has more bridges needing repair than money, and a backlog of inspection 
 
 ## How it ranks (deterministic, no AI in the score)
 
-1. **Safety gates go first.** Closed, shored or temporary bridges (NBI item 41), any component rated 2 or lower, critical scour with a flood since the last inspection, and *approved* report findings marked Immediate (Moderate severity or worse). Nothing outranks a gate.
+1. **Immediate Action Required goes first.** Closed, shored or temporary bridges (NBI item 41), any component rated 2 or lower, critical scour with a flood since the last inspection, and *approved* report findings marked Immediate (Moderate severity or worse). Nothing outranks a gate.
 2. **Everything else: score = 100 × Likelihood × Consequence.**
    - *Likelihood*: worst component condition, plus the chance it drops a rating level in the next 2 years (learned from 30 years of NBI rating history), plus scour, floods since inspection, load posting, fracture-critical members, element condition states, and approved report findings.
    - *Consequence*: traffic × detour length (log scale), truck share, National Highway System and STRAHNET routes.
