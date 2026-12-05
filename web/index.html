@@ -160,6 +160,15 @@ details{border-top:1px solid var(--line);padding:8px 0}details summary{cursor:po
 .askp form{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.askp input{flex:1 1 320px;height:44px;border:1px solid var(--line);border-radius:9px;background:var(--bg);padding:0 12px;font-size:15px}
 .askp pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border-radius:8px;padding:8px 10px;font-size:12.5px;margin:6px 0}
 .askp table{border-collapse:collapse;font-size:13px;width:100%}.askp th,.askp td{text-align:left;padding:5px 8px;border-top:1px solid var(--line);vertical-align:top}.tw{overflow:auto;max-height:420px}
+.loc{position:relative}.loc.has3d{cursor:pointer;outline:1px solid transparent;border-radius:12px;transition:outline-color .15s}
+.loc.has3d:hover,.loc.has3d:focus-visible{outline-color:var(--teal)}
+.m3d-hint{position:absolute;right:10px;bottom:10px;background:var(--teal);color:#04211d;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;pointer-events:none}
+#m3d{position:fixed;inset:0;z-index:1000;background:rgba(3,10,16,.78);display:flex;align-items:center;justify-content:center}
+#m3d[hidden]{display:none}
+#m3d .box{position:relative;width:94vw;height:90vh;background:#0b141d;border:1px solid #223243;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+#m3d .bar{display:flex;align-items:center;gap:12px;padding:12px 56px 12px 16px;min-height:22px;color:#e7eef4;border-bottom:1px solid #223243;font-size:14px}
+#m3d .bar span{flex:1;min-width:0}#m3d #m3dx{position:absolute;top:6px;right:8px;z-index:2;width:36px;height:36px;padding:0;border:0;border-radius:8px;background:none;color:#e7eef4;cursor:pointer;font-size:28px;line-height:1}#m3d #m3dx:hover{background:#1c2d3e}
+#m3d iframe{flex:1;width:100%;border:0;background:#000}
 </style>
 <section class="askp" aria-label="Ask the data"><div class="panel" id="ask"></div></section>
 <section class="foot">
@@ -209,6 +218,11 @@ const whenTxt=t=>{if(!t)return '';const d=new Date(t);return isNaN(d)?t:d.toLoca
 
 const act=B.filter(b=>b.tier==='Immediate'),disc=B.filter(b=>b.flags.some(f=>/report rates/.test(f.text)));
 const X=M.extraction,docs=M.documents;
+const M3D={'C-01-039':'3d/C-01-039.html'};  // 3D LiDAR models (bridge-viewer), keyed by BR. DEPT. NO.
+const open3d=bd=>{const b=B.find(x=>x.bdept===bd);if(!b||!M3D[bd])return;$('m3dt').textContent=`3D LiDAR model · ${nice(name(b))} · ${b.bdept} · USGS 3DEP 2021, findings from the inspection report`;$('m3df').src=M3D[bd];$('m3d').hidden=false;document.body.style.overflow='hidden';$('m3dx').focus()};
+const close3d=()=>{$('m3d').hidden=true;$('m3df').src='about:blank';document.body.style.overflow=''};
+document.addEventListener('click',e=>{const l=e.target.closest('.loc.has3d');if(l)open3d(l.dataset.bd);if(e.target.id==='m3dx'||e.target.id==='m3d')close3d()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('m3d').hidden)close3d();const l=e.target.closest&&e.target.closest('.loc.has3d');if(l&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open3d(l.dataset.bd)}});
 $('asof').innerHTML=`Data as of ${esc(fd(M.generated))}`;
 $('tagline').textContent=`Grok read all ${X.extracted} reports · engineers approve every finding · the ranking shows its math`;
 const kpi=()=>{$('kpis').innerHTML=[[act.length,'Immediate Action Required','hot'],[disc.length,'Reports ≠ official rating'],[X.pending,'Findings awaiting review'],[money(B.reduce((a,b)=>a+b.repair_estimate,0)),'Repair backlog (planning)']]
@@ -258,7 +272,7 @@ function file(b){
   <h2>${esc(nice(name(b)))}</h2>
   <div class="sub">${esc(b.town)}, ${esc(b.county)} County · ${esc(b.bdept)} · BIN ${esc(b.bin)} · built ${b.year_built}${b.year_rebuilt?', rebuilt '+b.year_rebuilt:''} · ${esc(b.status_txt)} · <a href="https://www.google.com/maps?q=${b.lat},${b.lon}" target="_blank" rel="noopener">Google Maps ↗</a></div></div>
  <div class="top2"><div class="score"><b style="color:${bc(b)}">${b.score.toFixed(1)}</b><span>${esc(b.band)}</span><small>${b.tier==='Immediate'?'Immediate Action Required: ranked ahead of all scored bridges':'risk score out of 100 = 100 × likelihood × consequence'}${engScore(b)!=null?`<br><b style="color:var(--ink)">Engineer's priority: ${engScore(b)}</b> (${esc(stepsOf(b).score.by)})`:''}</small></div>
-  <div class="loc"><svg id="locsvg" role="img" aria-label="Where this bridge is among all 200"></svg></div></div>
+  <div class="loc${M3D[b.bdept]?' has3d':''}" data-bd="${esc(b.bdept)}"${M3D[b.bdept]?' role="button" tabindex="0" title="Open the 3D LiDAR model of this bridge"':''}><svg id="locsvg" role="img" aria-label="Where this bridge is among all 200"></svg>${M3D[b.bdept]?'<span class="m3d-hint">View 3D model ⤢</span>':''}</div></div>
  <div class="tabs" role="tablist">${[['overview','Why it ranks'],['findings',`Findings${pend?' ('+pend+')':''}`],['plan','Cost & crew'],['review',`Auditing ${doneN(b)}/6`],['docs','Documents']].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
  <div class="tp" id="tp"></div></div>`;
  document.querySelectorAll('[data-tab]').forEach(x=>x.onclick=()=>{tab=x.dataset.tab;document.querySelectorAll('[data-tab]').forEach(y=>y.setAttribute('aria-selected',y===x));pane(b);try{history.replaceState(null,'','#'+b.bdept.replace(/-/g,'')+b.bin+(tab!=='overview'?'/'+tab:''))}catch(e){}});
@@ -405,5 +419,6 @@ open((B.find(b=>(b.bdept.replace(/-/g,'')+b.bin)===hb)||B[0]).id,false);
 if(location.protocol.startsWith('http'))fetch('/api/health').then(r=>r.ok?r.json():null).then(h=>{if(!h)return;SERVER=true;LLM=!!h.llm;askPanel();audit();list();if(sel)file(B.find(b=>b.id===sel))}).catch(()=>{});
 }
 </script>
+<div id="m3d" hidden role="dialog" aria-modal="true" aria-label="3D bridge model"><div class="box"><div class="bar"><span id="m3dt"></span><button id="m3dx" type="button" aria-label="Close" title="Close (Esc)">×</button></div><iframe id="m3df" title="3D LiDAR model" allow="fullscreen"></iframe></div></div>
 </body>
 </html>
