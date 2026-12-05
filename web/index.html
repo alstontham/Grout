@@ -219,7 +219,7 @@ const vis=()=>{const q=$('q').value.toLowerCase().trim();return B.filter(b=>(!cl
 function list(){const L=vis();
  $('list').innerHTML=L.map(b=>{const pend=b.findings.filter(f=>f.decision==='pending').length;return `<li class="row${b.id===sel?' sel':''}" role="option" aria-selected="${b.id===sel}" tabindex="0" data-id="${esc(b.id)}">
   <span class="rk" style="background:${bc(b)}">${b.rank}</span>
-  <span class="nm"><b>${esc(nice(name(b)))}<span class="viewing">● Viewing</span></b><small>${esc(b.town)} · ${esc(b.bdept)}${b.tier==='Immediate'?' · <span style="color:var(--red)">Immediate Action Required</span>':b.flags.some(f=>f.level==='high')?' · <span style="color:var(--red)">needs attention</span>':''}${pend?` · ${pend} to review`:''}${rvBadge(b)}</small></span>
+  <span class="nm"><b>${esc(nice(name(b)))}<span class="viewing">● Viewing</span></b><small>${esc(b.town)} · ${esc(b.bdept)}${b.tier==='Immediate'?' · <span style="color:var(--red)">Immediate Action Required</span>':b.flags.some(f=>f.level==='high')?' · <span style="color:var(--red)">Needs Attention</span>':''}${pend?` · ${pend} to review`:''}${rvBadge(b)}</small></span>
   <span class="sc"><b class="num">${b.score.toFixed(1)}</b>${engScore(b)!=null?`<small title="Engineer's priority">eng. ${engScore(b)}</small>`:''}<small>${esc(b.band)}</small><div class="meter" style="width:60px"><i style="width:${b.score}%;background:${bc(b)}"></i></div></span></li>`}).join('')||'<li class="count">No bridges match.</li>';
  $('count').textContent=`${L.length} of ${B.length} bridges · Immediate Action Required first, then by risk score`;}
 $('q').addEventListener('input',list);
